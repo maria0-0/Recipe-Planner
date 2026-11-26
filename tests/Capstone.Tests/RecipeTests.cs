@@ -721,6 +721,35 @@ public class RecipeTests
             if (File.Exists(tempFile)) File.Delete(tempFile);
         }
     }
+
+    [Fact]
+    public void CatalogueViewModel_filter_and_selection_work()
+    {
+        var store = new RecipeStore();
+        store.Add(new StovetopRecipe("r-1", "Pasta Carbonara"));
+        store.Add(new BakedRecipe("r-2", "Apple Crumble"));
+
+        var vm = new Capstone.Core.ViewModels.CatalogueViewModel(store);
+
+        Assert.Equal(2, vm.Count);
+        Assert.False(string.IsNullOrWhiteSpace(vm.Details));
+
+        vm.Filter = "apple";
+        Assert.Equal(1, vm.Count);
+        Assert.Equal("Apple Crumble", vm.Items.First().DisplayName);
+
+        vm.Filter = "";
+        Assert.Equal(2, vm.Count);
+
+        vm.Selected = store.FindById("r-1");
+        Assert.Contains("Carbonara", vm.Details);
+        Assert.True(vm.RemoveCommand.CanExecute(null));
+
+        vm.RemoveCommand.Execute(null);
+        Assert.Equal(1, vm.Count);
+        Assert.Null(vm.Selected);
+        Assert.False(vm.RemoveCommand.CanExecute(null));
+    }
 }
 
 

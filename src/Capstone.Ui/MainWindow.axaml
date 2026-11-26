@@ -1,0 +1,1078 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="using:Capstone.Core.ViewModels"
+        xmlns:c="using:SharpQuest.Contracts"
+        xmlns:m="using:Capstone.Core.Models"
+        xmlns:conv="using:Capstone.Ui.Converters"
+        x:Class="Capstone.Ui.MainWindow"
+        x:Name="RootWindow"
+        x:DataType="vm:CatalogueViewModel"
+        Title="Recipe Planner"
+        Width="1260" Height="820"
+        MinWidth="980" MinHeight="680"
+        WindowStartupLocation="CenterScreen"
+        Background="#F8F9FA">
+
+    <Window.Resources>
+        <Geometry x:Key="IconChefHat">M6 14C4.34 14 3 12.66 3 11C3 9.77 3.73 8.72 4.79 8.24C4.31 7.27 4.54 6.07 5.34 5.34C6.38 4.3 8.04 4.36 9 5.46C9.69 4.58 10.78 4 12 4C13.22 4 14.31 4.58 15 5.46C15.96 4.36 17.62 4.3 18.66 5.34C19.46 6.07 19.69 7.27 19.21 8.24C20.27 8.72 21 9.77 21 11C21 12.66 19.66 14 18 14H6ZM6 16H18V19H6V16Z</Geometry>
+        <Geometry x:Key="IconFridge">M7 2C5.9 2 5 2.9 5 4V19C5 20.1 5.9 21 7 21H17C18.1 21 19 20.1 19 19V4C19 2.9 18.1 2 17 2H7ZM7 4H17V9H7V4ZM7 11H17V19H7V11ZM8 6V7H10V6H8ZM8 13V15H10V13H8Z</Geometry>
+        <Geometry x:Key="IconRecipeBook">M18 2H6C4.9 2 4 2.9 4 4V20C4 21.1 4.9 22 6 22H18C19.1 22 20 21.1 20 20V4C20 2.9 19.1 2 18 2ZM6 4H11V12L8.5 10.5L6 12V4ZM18 20H6V19H18V20ZM18 17H6V4H18V17Z</Geometry>
+        <Geometry x:Key="IconPlus">M19 13H13V19H11V13H5V11H11V5H13V11H19V13Z</Geometry>
+        <Geometry x:Key="IconTrash">M6 19C6 20.1 6.9 21 8 21H16C17.1 21 18 20.1 18 19V7H6V19ZM19 4H15.5L14.5 3H9.5L8.5 4H5V6H19V4Z</Geometry>
+        <Geometry x:Key="IconDisk">M17 3H5C3.89 3 3 3.9 3 5V19C3 20.1 3.89 21 5 21H19C20.1 21 21 20.1 21 19V7L17 3ZM12 19C10.34 19 9 17.66 9 16C9 14.34 10.34 13 12 13C13.66 13 15 14.34 15 16C15 17.66 13.66 19 12 19ZM15 9H5V5H15V9Z</Geometry>
+        <Geometry x:Key="IconClock">M12 2C6.5 2 2 6.5 2 12C2 17.5 6.5 22 12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2ZM12 20C7.59 20 4 16.41 4 12C4 7.59 7.59 4 12 4C16.41 4 20 7.59 20 12C20 16.41 16.41 20 12 20ZM12.5 7H11V13L16.2 16.2L17 14.9L12.5 12.2V7Z</Geometry>
+        <Geometry x:Key="IconUsers">M16 11C17.66 11 18.99 9.66 18.99 8C18.99 6.34 17.66 5 16 5C14.34 5 13 6.34 13 8C13 9.66 14.34 11 16 11ZM8 11C9.66 11 10.99 9.66 10.99 8C10.99 6.34 9.66 5 8 5C6.34 5 5 6.34 5 8C5 9.66 6.34 11 8 11ZM8 13C5.67 13 1 14.17 1 16.5V19H15V16.5C15 14.17 10.33 13 8 13ZM16 13C15.71 13 15.38 13.02 15.03 13.05C16.19 13.89 17 15.02 17 16.5V19H23V16.5C23 14.17 18.33 13 16 13Z</Geometry>
+        <Geometry x:Key="IconFire">M13.5 5.5C13.5 5.5 13.38 4.39 12.94 3.75C12.39 2.95 11.45 2.37 10.42 2.13C10.19 2.08 9.95 2.3 10.04 2.52C10.83 4.54 9.67 6.43 9.17 7.15C7.94 8.92 7.5 11.08 8.1 13.2C8.21 13.59 8.73 13.68 8.95 13.35C9.68 12.27 10.23 10.97 10.63 9.62C10.71 9.35 11.08 9.29 11.24 9.53C12.37 11.23 13.5 12.98 13.5 15.5C13.5 16.54 13.11 17.5 12.46 18.23C12.26 18.45 12.4 18.81 12.69 18.81C15.65 18.81 18 16.46 18 13.5C18 9.5 15.5 7.5 13.5 5.5Z</Geometry>
+        <Geometry x:Key="IconCart">M7 18C5.9 18 5.01 18.9 5.01 20C5.01 21.1 5.9 22 7 22C8.1 22 9 21.1 9 20C9 18.9 8.1 18 7 18ZM17 18C15.9 18 15.01 18.9 15.01 20C15.01 21.1 15.9 22 17 22C18.1 22 19 21.1 19 20C19 18.9 18.1 18 17 18ZM7.17 14.75L7.2 14.63L8.1 13H15.55C16.3 13 16.96 12.59 17.3 11.97L21.16 4.96L19.42 4H19.41L18.31 6L15.55 11H8.53L8.4 10.73L6.16 6L5.21 4L4.27 2H1V4H3L6.6 11.59L5.25 14.04C5.09 14.32 5 14.65 5 15C5 16.1 5.9 17 7 17H19V15H7.42C7.29 15 7.17 14.89 7.17 14.75Z</Geometry>
+        <Geometry x:Key="IconLeaf">M17 8C8 10 5.9 16.17 3.82 21.34L5.71 22L6.66 19.7C7.14 19.87 7.64 20 8 20C19 20 22 3 22 3C21 5 14 5.25 9 6.25C4 7.25 2 11.5 2 13.5C2 15.5 3.75 17.25 3.75 17.25C7 11 11 9 17 8Z</Geometry>
+        <Geometry x:Key="IconCheck">M9 16.17L4.83 12L3.41 13.41L9 19L21 7L19.59 5.59L9 16.17Z</Geometry>
+        <Geometry x:Key="IconHeart">M12 21.35L10.55 20.03C5.4 15.36 2 12.28 2 8.5C2 5.42 4.42 3 7.5 3C9.24 3 10.91 3.81 12 5.09C13.09 3.81 14.76 3 16.5 3C19.58 3 22 5.42 22 8.5C22 12.28 18.6 15.36 13.45 20.04L12 21.35Z</Geometry>
+        <Geometry x:Key="IconHeartOutline">M16.5 3C14.76 3 13.09 3.81 12 5.09C10.91 3.81 9.24 3 7.5 3C4.42 3 2 5.42 2 8.5C2 12.28 5.4 15.36 10.55 20.04L12 21.35L13.45 20.03C18.6 15.36 22 12.28 22 8.5C22 5.42 19.58 3 16.5 3ZM12.1 18.55L12 18.65L11.9 18.55C7.14 14.24 4 11.39 4 8.5C4 6.5 5.5 5 7.5 5C9.04 5 10.54 5.99 11.07 7.36H12.94C13.46 5.99 14.96 5 16.5 5C18.5 5 20 6.5 20 8.5C20 11.39 16.86 14.24 12.1 18.55Z</Geometry>
+        <Geometry x:Key="IconChevronLeft">M15.41 7.41L14 6L8 12L14 18L15.41 16.59L10.83 12L15.41 7.41Z</Geometry>
+        <Geometry x:Key="IconChevronRight">M10 6L8.59 7.41L13.17 12L8.59 16.59L10 18L16 12L10 6Z</Geometry>
+    </Window.Resources>
+
+    <Window.Styles>
+        <Style Selector="NumericUpDown">
+            <Setter Property="Background" Value="#FFFFFF" />
+            <Setter Property="Foreground" Value="#111827" />
+            <Setter Property="BorderBrush" Value="#FED7AA" />
+            <Setter Property="BorderThickness" Value="1.5" />
+            <Setter Property="CornerRadius" Value="8" />
+            <Setter Property="FontWeight" Value="Bold" />
+        </Style>
+
+        <Style Selector="NumericUpDown /template/ TextBox">
+            <Setter Property="Foreground" Value="#111827" />
+            <Setter Property="FontWeight" Value="Bold" />
+            <Setter Property="FontSize" Value="13" />
+        </Style>
+
+        <Style Selector="Border.card">
+            <Setter Property="Background" Value="#FFFFFF" />
+            <Setter Property="BorderBrush" Value="#E5E7EB" />
+            <Setter Property="BorderThickness" Value="1" />
+            <Setter Property="CornerRadius" Value="16" />
+            <Setter Property="Padding" Value="18" />
+        </Style>
+
+        <Style Selector="Border.subcard">
+            <Setter Property="Background" Value="#F9FAFB" />
+            <Setter Property="BorderBrush" Value="#EEF2F6" />
+            <Setter Property="BorderThickness" Value="1" />
+            <Setter Property="CornerRadius" Value="12" />
+            <Setter Property="Padding" Value="14" />
+        </Style>
+
+        <Style Selector="TextBlock.pageTitle">
+            <Setter Property="FontSize" Value="22" />
+            <Setter Property="FontWeight" Value="ExtraBold" />
+            <Setter Property="Foreground" Value="#111827" />
+        </Style>
+
+        <Style Selector="TextBlock.sectionHeader">
+            <Setter Property="FontSize" Value="15" />
+            <Setter Property="FontWeight" Value="Bold" />
+            <Setter Property="Foreground" Value="#1F2937" />
+        </Style>
+
+        <Style Selector="TextBlock.labelMuted">
+            <Setter Property="FontSize" Value="12" />
+            <Setter Property="Foreground" Value="#6B7280" />
+        </Style>
+
+        <Style Selector="Button.primary">
+            <Setter Property="Background" Value="#FF642F" />
+            <Setter Property="Foreground" Value="#FFFFFF" />
+            <Setter Property="FontWeight" Value="Bold" />
+            <Setter Property="CornerRadius" Value="12" />
+            <Setter Property="Padding" Value="16,10" />
+            <Setter Property="BorderThickness" Value="0" />
+            <Setter Property="Cursor" Value="Hand" />
+        </Style>
+
+        <Style Selector="Button.primary:pointerover /template/ ContentPresenter">
+            <Setter Property="Background" Value="#E05220" />
+        </Style>
+
+        <Style Selector="Button.accent">
+            <Setter Property="Background" Value="#22C55E" />
+            <Setter Property="Foreground" Value="#FFFFFF" />
+            <Setter Property="FontWeight" Value="Bold" />
+            <Setter Property="CornerRadius" Value="12" />
+            <Setter Property="Padding" Value="14,9" />
+            <Setter Property="BorderThickness" Value="0" />
+            <Setter Property="Cursor" Value="Hand" />
+        </Style>
+
+        <Style Selector="Button.accent:pointerover /template/ ContentPresenter">
+            <Setter Property="Background" Value="#16A34A" />
+        </Style>
+
+        <Style Selector="Button.secondary">
+            <Setter Property="Background" Value="#F3F4F6" />
+            <Setter Property="Foreground" Value="#374151" />
+            <Setter Property="FontWeight" Value="SemiBold" />
+            <Setter Property="CornerRadius" Value="12" />
+            <Setter Property="Padding" Value="14,9" />
+            <Setter Property="BorderThickness" Value="0" />
+            <Setter Property="Cursor" Value="Hand" />
+        </Style>
+
+        <Style Selector="Button.secondary:pointerover /template/ ContentPresenter">
+            <Setter Property="Background" Value="#E5E7EB" />
+        </Style>
+
+        <Style Selector="Button.danger">
+            <Setter Property="Background" Value="#FEE2E2" />
+            <Setter Property="Foreground" Value="#DC2626" />
+            <Setter Property="FontWeight" Value="SemiBold" />
+            <Setter Property="CornerRadius" Value="12" />
+            <Setter Property="Padding" Value="12,8" />
+            <Setter Property="BorderThickness" Value="0" />
+            <Setter Property="Cursor" Value="Hand" />
+        </Style>
+
+        <Style Selector="Button.chip">
+            <Setter Property="Background" Value="#F3F4F6" />
+            <Setter Property="Foreground" Value="#1F2937" />
+            <Setter Property="BorderBrush" Value="#E5E7EB" />
+            <Setter Property="BorderThickness" Value="1" />
+            <Setter Property="CornerRadius" Value="20" />
+            <Setter Property="Padding" Value="12,6" />
+            <Setter Property="FontSize" Value="12" />
+            <Setter Property="FontWeight" Value="SemiBold" />
+            <Setter Property="Cursor" Value="Hand" />
+        </Style>
+
+        <Style Selector="Button.chip:pointerover /template/ ContentPresenter">
+            <Setter Property="Background" Value="#FFEDD5" />
+            <Setter Property="BorderBrush" Value="#FDBA74" />
+        </Style>
+
+        <Style Selector="NumericUpDown">
+            <Setter Property="Foreground" Value="#111827" />
+            <Setter Property="FontWeight" Value="Bold" />
+            <Setter Property="FontSize" Value="13" />
+        </Style>
+        <Style Selector="NumericUpDown /template/ TextBox">
+            <Setter Property="Foreground" Value="#111827" />
+            <Setter Property="FontWeight" Value="Bold" />
+        </Style>
+
+        <Style Selector="TabControl">
+            <Setter Property="Padding" Value="0" />
+        </Style>
+
+        <Style Selector="TabItem">
+            <Setter Property="FontSize" Value="14" />
+            <Setter Property="FontWeight" Value="Bold" />
+            <Setter Property="Padding" Value="20,12" />
+            <Setter Property="Foreground" Value="#6B7280" />
+        </Style>
+
+        <Style Selector="TabItem:selected">
+            <Setter Property="Foreground" Value="#FF642F" />
+        </Style>
+    </Window.Styles>
+
+    <Grid RowDefinitions="Auto,*,Auto" Margin="20" RowSpacing="16">
+        <Border Grid.Row="0" Classes="card" Padding="16,12">
+            <Grid ColumnDefinitions="Auto,*,Auto">
+                <StackPanel Grid.Column="0" Orientation="Horizontal" Spacing="14" VerticalAlignment="Center">
+                    <Border Background="#FFF1EC" CornerRadius="14" Width="48" Height="48">
+                        <PathIcon Data="{StaticResource IconChefHat}" Foreground="#FF642F" Width="26" Height="26" HorizontalAlignment="Center" VerticalAlignment="Center" />
+                    </Border>
+                    <StackPanel Spacing="2" VerticalAlignment="Center">
+                        <TextBlock Text="Recipe Planner" Classes="pageTitle" />
+                        <TextBlock Text="Cook healthy, manage your pantry, and plan delicious meals" Classes="labelMuted" />
+                    </StackPanel>
+                </StackPanel>
+
+                <StackPanel Grid.Column="2" Orientation="Horizontal" Spacing="12" VerticalAlignment="Center">
+                    <TextBox Width="320"
+                             PlaceholderText="Search name, ingredients, cuisine..."
+                             Text="{Binding Filter, Mode=TwoWay}"
+                             CornerRadius="12"
+                             Background="#F9FAFB"
+                             BorderBrush="#E5E7EB"
+                             Padding="12,8" />
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        <TabControl x:Name="MainTabs" Grid.Row="1">
+            <TabItem Header="Recipes">
+                <Grid ColumnDefinitions="3*,4*" Margin="0,14,0,0" ColumnSpacing="18">
+                    <Border Grid.Column="0" Classes="card">
+                        <Grid RowDefinitions="Auto,*,Auto" RowSpacing="12">
+                            <Border Grid.Row="0" Background="#F9FAFB" BorderBrush="#E5E7EB" BorderThickness="1" CornerRadius="12" Padding="12,10">
+                                <StackPanel Spacing="8">
+                                    <WrapPanel Orientation="Horizontal">
+                                        <CheckBox Content="Favorites Only"
+                                                  IsChecked="{Binding IsFavoritesOnlyFilter, Mode=TwoWay}"
+                                                  Margin="0,0,16,2"
+                                                  FontWeight="SemiBold"
+                                                  FontSize="12"
+                                                  Foreground="#E11D48" />
+                                        <CheckBox Content="Vegetarian Only"
+                                                  IsChecked="{Binding IsVegetarianFilter, Mode=TwoWay}"
+                                                  Margin="0,0,16,2"
+                                                  FontWeight="SemiBold"
+                                                  FontSize="12"
+                                                  Foreground="#15803D" />
+                                        <CheckBox Content="Quick (&lt;30 mins)"
+                                                  IsChecked="{Binding IsQuickFilter, Mode=TwoWay}"
+                                                  Margin="0,0,0,2"
+                                                  FontWeight="SemiBold"
+                                                  FontSize="12"
+                                                  Foreground="#D97706" />
+                                    </WrapPanel>
+
+                                    <Grid ColumnDefinitions="*,*" ColumnSpacing="8">
+                                        <ComboBox Grid.Column="0"
+                                                  ItemsSource="{Binding AvailableCuisines}"
+                                                  SelectedItem="{Binding SelectedCuisineFilter, Mode=TwoWay}"
+                                                  HorizontalAlignment="Stretch"
+                                                  CornerRadius="8"
+                                                  FontSize="12"
+                                                  ToolTip.Tip="Filter by Cuisine" />
+                                        <TextBox Grid.Column="1"
+                                                 PlaceholderText="Filter ingredient..."
+                                                 Text="{Binding IngredientFilter, Mode=TwoWay}"
+                                                 CornerRadius="8"
+                                                 Background="#FFFFFF"
+                                                 BorderBrush="#E5E7EB"
+                                                 Padding="8,6"
+                                                 FontSize="12"
+                                                 ToolTip.Tip="Search by ingredient (e.g. Eggs, Pasta)" />
+                                    </Grid>
+                                </StackPanel>
+                            </Border>
+
+                            <ListBox Grid.Row="1"
+                                     ItemsSource="{Binding Items}"
+                                     SelectedItem="{Binding Selected, Mode=TwoWay}"
+                                     Background="Transparent">
+                                <ListBox.ItemTemplate>
+                                    <DataTemplate x:DataType="m:Recipe">
+                                        <Border Margin="0,4" Padding="14,12" CornerRadius="12" Background="#F9FAFB" BorderBrush="#EEF2F6" BorderThickness="1">
+                                            <Grid ColumnDefinitions="Auto,*,Auto,Auto">
+                                                <Border Grid.Column="0" Background="#FFEFEA" CornerRadius="12" Width="48" Height="48" Margin="0,0,12,0" ClipToBounds="True">
+                                                    <Panel>
+                                                        <PathIcon Data="{StaticResource IconRecipeBook}" Width="20" Height="20" Foreground="#FF642F" HorizontalAlignment="Center" VerticalAlignment="Center" />
+                                                        <Image Source="{Binding PhotoPath, Converter={x:Static conv:RecipeImageConverter.Instance}}"
+                                                               Stretch="UniformToFill"
+                                                               IsVisible="{Binding PhotoPath, Converter={x:Static StringConverters.IsNotNullOrEmpty}}" />
+                                                    </Panel>
+                                                </Border>
+                                                <TextBlock Grid.Column="1"
+                                                           Text="{Binding DisplayName}"
+                                                           FontWeight="Bold"
+                                                           FontSize="14"
+                                                           Foreground="#111827"
+                                                           VerticalAlignment="Center"
+                                                           TextWrapping="Wrap" />
+                                                <Button Grid.Column="2"
+                                                        Background="Transparent"
+                                                        BorderThickness="0"
+                                                        Padding="6,6"
+                                                        Margin="0,0,6,0"
+                                                        VerticalAlignment="Center"
+                                                        Command="{Binding #RootWindow.((vm:CatalogueViewModel)DataContext).ToggleFavoriteCommand}"
+                                                        CommandParameter="{Binding}"
+                                                        ToolTip.Tip="Toggle favorite">
+                                                    <Panel>
+                                                        <PathIcon Data="{StaticResource IconHeart}" Width="15" Height="15" Foreground="#E11D48" IsVisible="{Binding IsFavorite}" />
+                                                        <PathIcon Data="{StaticResource IconHeartOutline}" Width="15" Height="15" Foreground="#9CA3AF" IsVisible="{Binding !IsFavorite}" />
+                                                    </Panel>
+                                                </Button>
+                                                <Button Grid.Column="3"
+                                                        Classes="secondary"
+                                                        Padding="8,6"
+                                                        VerticalAlignment="Center"
+                                                        Command="{Binding #RootWindow.((vm:CatalogueViewModel)DataContext).DeleteRecipeItemCommand}"
+                                                        CommandParameter="{Binding}"
+                                                        ToolTip.Tip="Delete this recipe">
+                                                    <PathIcon Data="{StaticResource IconTrash}" Width="14" Height="14" Foreground="#DC2626" />
+                                                </Button>
+                                            </Grid>
+                                        </Border>
+                                    </DataTemplate>
+                                </ListBox.ItemTemplate>
+                            </ListBox>
+
+                            <StackPanel Grid.Row="2" Spacing="8">
+                                <Border Background="#F9FAFB" BorderBrush="#EEF2F6" BorderThickness="1" CornerRadius="10" Padding="10,8">
+                                    <Grid ColumnDefinitions="*,*" ColumnSpacing="8">
+                                        <StackPanel Grid.Column="0" Spacing="2">
+                                            <TextBlock Text="Target Week" FontSize="11" Classes="labelMuted" />
+                                            <ComboBox ItemsSource="{Binding TargetWeekOptions}"
+                                                      SelectedIndex="{Binding SelectedTargetWeekIndex, Mode=TwoWay}"
+                                                      HorizontalAlignment="Stretch"
+                                                      FontSize="12" />
+                                        </StackPanel>
+                                        <StackPanel Grid.Column="1" Spacing="2">
+                                            <TextBlock Text="Day of Week" FontSize="11" Classes="labelMuted" />
+                                            <ComboBox ItemsSource="{Binding TargetDayOptions}"
+                                                      SelectedIndex="{Binding SelectedTargetDayIndex, Mode=TwoWay}"
+                                                      HorizontalAlignment="Stretch"
+                                                      FontSize="12" />
+                                        </StackPanel>
+                                    </Grid>
+                                </Border>
+
+                                <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
+                                    <Button Grid.Column="0"
+                                            Classes="accent"
+                                            HorizontalAlignment="Stretch"
+                                            HorizontalContentAlignment="Center"
+                                            Command="{Binding AddToMealPlanCommand}">
+                                        <StackPanel Orientation="Horizontal" Spacing="6">
+                                            <PathIcon Data="{StaticResource IconPlus}" Width="14" Height="14" Foreground="#FFFFFF" VerticalAlignment="Center" />
+                                            <TextBlock Text="Add to Plan" VerticalAlignment="Center" />
+                                        </StackPanel>
+                                    </Button>
+                                    <Button Grid.Column="1"
+                                            Classes="primary"
+                                            HorizontalAlignment="Stretch"
+                                            HorizontalContentAlignment="Center"
+                                            Click="OnNewRecipeButtonClicked">
+                                        <StackPanel Orientation="Horizontal" Spacing="6">
+                                            <PathIcon Data="{StaticResource IconPlus}" Width="14" Height="14" Foreground="#FFFFFF" VerticalAlignment="Center" />
+                                            <TextBlock Text="New Recipe" VerticalAlignment="Center" />
+                                        </StackPanel>
+                                    </Button>
+                                </Grid>
+                            </StackPanel>
+                        </Grid>
+                    </Border>
+
+                    <Border Grid.Column="1" Classes="card">
+                        <ScrollViewer>
+                            <StackPanel Spacing="16">
+                                <TextBlock Text="{Binding Details}"
+                                           FontSize="13"
+                                           Classes="labelMuted"
+                                           TextWrapping="Wrap" />
+
+                                <Separator Background="#E5E7EB" Height="1" />
+
+                                <ContentControl Content="{Binding DisplayedRecipe}">
+                                    <ContentControl.ContentTemplate>
+                                        <DataTemplate x:DataType="m:Recipe">
+                                            <StackPanel Spacing="16">
+                                                <StackPanel Spacing="10">
+                                                    <Border CornerRadius="14" ClipToBounds="True" MaxHeight="220" Margin="0,0,0,6"
+                                                            IsVisible="{Binding PhotoPath, Converter={x:Static StringConverters.IsNotNullOrEmpty}}">
+                                                        <Image Source="{Binding PhotoPath, Converter={x:Static conv:RecipeImageConverter.Instance}}"
+                                                               Stretch="UniformToFill" />
+                                                    </Border>
+                                                    <Grid ColumnDefinitions="*,Auto">
+                                                        <TextBlock Grid.Column="0" Text="{Binding DisplayName}" FontSize="26" FontWeight="ExtraBold" Foreground="#111827" VerticalAlignment="Center" />
+                                                        <Button Grid.Column="1"
+                                                                Classes="secondary"
+                                                                Padding="10,6"
+                                                                VerticalAlignment="Center"
+                                                                Command="{Binding #RootWindow.((vm:CatalogueViewModel)DataContext).ToggleFavoriteCommand}"
+                                                                CommandParameter="{Binding}"
+                                                                ToolTip.Tip="Toggle favorite">
+                                                            <StackPanel Orientation="Horizontal" Spacing="6">
+                                                                <Panel VerticalAlignment="Center">
+                                                                    <PathIcon Data="{StaticResource IconHeart}" Width="15" Height="15" Foreground="#E11D48" IsVisible="{Binding IsFavorite}" />
+                                                                    <PathIcon Data="{StaticResource IconHeartOutline}" Width="15" Height="15" Foreground="#6B7280" IsVisible="{Binding !IsFavorite}" />
+                                                                </Panel>
+                                                                <TextBlock Text="Favorite" FontWeight="Bold" FontSize="12" Foreground="#374151" VerticalAlignment="Center" />
+                                                            </StackPanel>
+                                                        </Button>
+                                                    </Grid>
+                                                    <WrapPanel Margin="0,2,0,0">
+                                                        <Border Background="#EFF6FF" CornerRadius="10" Padding="12,5" Margin="0,0,8,6">
+                                                            <TextBlock Text="{Binding Cuisine, StringFormat='Cuisine: {0}'}" FontSize="12" FontWeight="Bold" Foreground="#2563EB" />
+                                                        </Border>
+                                                        <Border Background="#FFFBEB" CornerRadius="10" Padding="12,5" Margin="0,0,8,6">
+                                                            <StackPanel Orientation="Horizontal" Spacing="5">
+                                                                <PathIcon Data="{StaticResource IconClock}" Width="13" Height="13" Foreground="#D97706" VerticalAlignment="Center" />
+                                                                <TextBlock Text="{Binding TotalTimeMinutes, StringFormat='{}{0} mins'}" FontSize="12" FontWeight="Bold" Foreground="#D97706" VerticalAlignment="Center" />
+                                                            </StackPanel>
+                                                        </Border>
+                                                        <Border Background="#F0FDF4" CornerRadius="10" Padding="12,5" Margin="0,0,8,6">
+                                                            <StackPanel Orientation="Horizontal" Spacing="5">
+                                                                <PathIcon Data="{StaticResource IconUsers}" Width="13" Height="13" Foreground="#16A34A" VerticalAlignment="Center" />
+                                                                <TextBlock Text="{Binding Servings, StringFormat='{}{0} servings'}" FontSize="12" FontWeight="Bold" Foreground="#16A34A" VerticalAlignment="Center" />
+                                                            </StackPanel>
+                                                        </Border>
+                                                        <Border Background="#FEF2F2" CornerRadius="10" Padding="12,5" Margin="0,0,8,6">
+                                                            <TextBlock Text="{Binding EstimatedCost, StringFormat='${0:F2}'}" FontSize="12" FontWeight="Bold" Foreground="#DC2626" />
+                                                        </Border>
+                                                    </WrapPanel>
+                                                </StackPanel>
+
+                                                <Border Classes="subcard" Padding="16,12" Background="#FFF7ED" BorderBrush="#FED7AA">
+                                                    <Grid ColumnDefinitions="Auto,*,Auto" VerticalAlignment="Center">
+                                                        <StackPanel Grid.Column="0" Orientation="Horizontal" Spacing="8" VerticalAlignment="Center">
+                                                            <TextBlock Text="Scale Servings:" FontWeight="Bold" FontSize="13" Foreground="#C2410C" VerticalAlignment="Center" />
+                                                            <Button Command="{Binding $parent[Window].((vm:CatalogueViewModel)DataContext).DecreaseServingsCommand}"
+                                                                    Background="#FFFFFF"
+                                                                    BorderBrush="#FB923C"
+                                                                    BorderThickness="1.5"
+                                                                    CornerRadius="8"
+                                                                    Padding="12,5"
+                                                                    Cursor="Hand"
+                                                                    ToolTip.Tip="Decrease servings by 1">
+                                                                <TextBlock Text="−" FontWeight="ExtraBold" FontSize="16" Foreground="#C2410C" HorizontalAlignment="Center" VerticalAlignment="Center" />
+                                                            </Button>
+                                                            <TextBox Text="{Binding $parent[Window].((vm:CatalogueViewModel)DataContext).ActiveServings, Mode=TwoWay}"
+                                                                     Width="65"
+                                                                     HorizontalContentAlignment="Center"
+                                                                     VerticalContentAlignment="Center"
+                                                                     FontWeight="ExtraBold"
+                                                                     FontSize="15"
+                                                                     Foreground="#111827"
+                                                                     Background="#FFFFFF"
+                                                                     BorderBrush="#FB923C"
+                                                                     BorderThickness="2"
+                                                                     CornerRadius="8"
+                                                                     Padding="6,4"
+                                                                     ToolTip.Tip="Type any number (e.g. 3) or click + / -" />
+                                                            <Button Command="{Binding $parent[Window].((vm:CatalogueViewModel)DataContext).IncreaseServingsCommand}"
+                                                                    Background="#FFFFFF"
+                                                                    BorderBrush="#FB923C"
+                                                                    BorderThickness="1.5"
+                                                                    CornerRadius="8"
+                                                                    Padding="12,5"
+                                                                    Cursor="Hand"
+                                                                    ToolTip.Tip="Increase servings by 1">
+                                                                <TextBlock Text="+" FontWeight="ExtraBold" FontSize="16" Foreground="#C2410C" HorizontalAlignment="Center" VerticalAlignment="Center" />
+                                                            </Button>
+                                                            <TextBlock Text="servings" FontWeight="Bold" FontSize="13" Foreground="#C2410C" VerticalAlignment="Center" />
+                                                        </StackPanel>
+
+                                                        <StackPanel Grid.Column="2" Orientation="Horizontal" Spacing="8" VerticalAlignment="Center">
+                                                            <Border Background="#EA580C" CornerRadius="8" Padding="10,5" IsVisible="{Binding Nutrition, Converter={x:Static ObjectConverters.IsNotNull}}">
+                                                                <StackPanel Orientation="Horizontal" Spacing="4">
+                                                                    <PathIcon Data="{StaticResource IconFire}" Width="12" Height="12" Foreground="#FFFFFF" VerticalAlignment="Center" />
+                                                                    <TextBlock Text="{Binding Nutrition.Calories, StringFormat='{}{0} kcal'}" FontWeight="Bold" FontSize="12" Foreground="#FFFFFF" VerticalAlignment="Center" />
+                                                                </StackPanel>
+                                                            </Border>
+                                                            <Border Background="#16A34A" CornerRadius="8" Padding="10,5" IsVisible="{Binding Nutrition, Converter={x:Static ObjectConverters.IsNotNull}}">
+                                                                <TextBlock Text="{Binding Nutrition.ProteinGrams, StringFormat='{}{0:F0}g P'}" FontWeight="Bold" FontSize="12" Foreground="#FFFFFF" />
+                                                            </Border>
+                                                            <Border Background="#0284C7" CornerRadius="8" Padding="10,5" IsVisible="{Binding Nutrition, Converter={x:Static ObjectConverters.IsNotNull}}">
+                                                                <TextBlock Text="{Binding Nutrition.CarbsGrams, StringFormat='{}{0:F0}g C'}" FontWeight="Bold" FontSize="12" Foreground="#FFFFFF" />
+                                                            </Border>
+                                                            <Border Background="#7C3AED" CornerRadius="8" Padding="10,5" IsVisible="{Binding Nutrition, Converter={x:Static ObjectConverters.IsNotNull}}">
+                                                                <TextBlock Text="{Binding Nutrition.FatGrams, StringFormat='{}{0:F0}g F'}" FontWeight="Bold" FontSize="12" Foreground="#FFFFFF" />
+                                                            </Border>
+                                                        </StackPanel>
+                                                    </Grid>
+                                                </Border>
+
+                                                <Border Classes="subcard">
+                                                    <StackPanel Spacing="12">
+                                                        <Grid ColumnDefinitions="*,Auto">
+                                                            <StackPanel Grid.Column="0" Orientation="Horizontal" Spacing="10" VerticalAlignment="Center">
+                                                                <Image Source="avares://Capstone.Ui/Assets/ingredients-icon.png"
+                                                                       Width="36" Height="36"
+                                                                       VerticalAlignment="Center"
+                                                                       Stretch="Uniform" />
+                                                                <TextBlock Text="Ingredients" Classes="sectionHeader" Foreground="#15803D" VerticalAlignment="Center" />
+                                                            </StackPanel>
+                                                            <Button Grid.Column="1"
+                                                                    Classes="secondary"
+                                                                    Content="Uncheck All"
+                                                                    Padding="10,5"
+                                                                    FontSize="12"
+                                                                    VerticalAlignment="Center"
+                                                                    Click="OnUncheckIngredientsClicked" />
+                                                        </Grid>
+                                                        <ItemsControl ItemsSource="{Binding Ingredients}">
+                                                            <ItemsControl.ItemTemplate>
+                                                                <DataTemplate x:DataType="m:IngredientLine">
+                                                                    <Border Margin="0,3" Padding="10,6" CornerRadius="8" Background="#F9FAFB" BorderBrush="#EEF2F6" BorderThickness="1">
+                                                                        <Grid ColumnDefinitions="Auto,*,Auto">
+                                                                            <CheckBox Grid.Column="0"
+                                                                                      IsChecked="{Binding IsChecked, Mode=TwoWay}"
+                                                                                      VerticalAlignment="Center"
+                                                                                      Margin="0,0,10,0" />
+                                                                            <TextBlock Grid.Column="1"
+                                                                                       Text="{Binding Name}"
+                                                                                       FontSize="13"
+                                                                                       FontWeight="SemiBold"
+                                                                                       Foreground="#374151"
+                                                                                       VerticalAlignment="Center" />
+                                                                            <Border Grid.Column="2" Background="#FFFFFF" BorderBrush="#E5E7EB" BorderThickness="1" CornerRadius="8" Padding="10,4">
+                                                                                <TextBlock FontSize="12" FontWeight="Bold" Foreground="#EA580C">
+                                                                                    <TextBlock.Text>
+                                                                                        <MultiBinding StringFormat="{}{0} {1}">
+                                                                                            <Binding Path="Quantity" />
+                                                                                            <Binding Path="Unit" />
+                                                                                        </MultiBinding>
+                                                                                    </TextBlock.Text>
+                                                                                </TextBlock>
+                                                                            </Border>
+                                                                        </Grid>
+                                                                    </Border>
+                                                                </DataTemplate>
+                                                            </ItemsControl.ItemTemplate>
+                                                        </ItemsControl>
+                                                    </StackPanel>
+                                                </Border>
+
+                                                <Border Classes="subcard">
+                                                    <StackPanel Spacing="12">
+                                                        <Grid ColumnDefinitions="*,Auto">
+                                                            <TextBlock Grid.Column="0" Text="Instructions" Classes="sectionHeader" Foreground="#C2410C" VerticalAlignment="Center" />
+                                                            <Button Grid.Column="1"
+                                                                    Classes="secondary"
+                                                                    Content="Uncheck All"
+                                                                    Padding="10,5"
+                                                                    FontSize="12"
+                                                                    VerticalAlignment="Center"
+                                                                    Click="OnUncheckInstructionsClicked" />
+                                                        </Grid>
+                                                        <ItemsControl ItemsSource="{Binding Steps}">
+                                                            <ItemsControl.ItemTemplate>
+                                                                <DataTemplate x:DataType="x:String">
+                                                                    <Border Margin="0,4" Padding="12,10" CornerRadius="10" Background="#FFFFFF" BorderBrush="#E5E7EB" BorderThickness="1">
+                                                                        <Grid ColumnDefinitions="Auto,*">
+                                                                            <CheckBox Grid.Column="0"
+                                                                                      VerticalAlignment="Top"
+                                                                                      Margin="0,1,10,0" />
+                                                                            <TextBlock Grid.Column="1"
+                                                                                       Text="{Binding}"
+                                                                                       TextWrapping="Wrap"
+                                                                                       FontSize="13"
+                                                                                       LineHeight="20"
+                                                                                       Foreground="#374151"
+                                                                                       VerticalAlignment="Center" />
+                                                                        </Grid>
+                                                                    </Border>
+                                                                </DataTemplate>
+                                                            </ItemsControl.ItemTemplate>
+                                                        </ItemsControl>
+                                                    </StackPanel>
+                                                </Border>
+
+                                                <Border Classes="subcard" Margin="0,6,0,0">
+                                                    <StackPanel Spacing="10">
+                                                        <TextBlock Text="Cooking Notes / Review (optional)" Classes="labelMuted" />
+                                                        <TextBox Text="{Binding #RootWindow.((vm:CatalogueViewModel)DataContext).CookingNotes, Mode=TwoWay}"
+                                                                 PlaceholderText="e.g. Extra parmesan, cooked for 20 mins instead of 25..."
+                                                                 Background="#FFFFFF"
+                                                                 BorderBrush="#E5E7EB"
+                                                                 CornerRadius="10" />
+                                                        <Button Classes="primary"
+                                                                HorizontalAlignment="Left"
+                                                                Content="Mark as Cooked Today"
+                                                                Command="{Binding #RootWindow.((vm:CatalogueViewModel)DataContext).MarkAsCookedCommand}" />
+                                                    </StackPanel>
+                                                </Border>
+                                            </StackPanel>
+                                        </DataTemplate>
+                                    </ContentControl.ContentTemplate>
+                                </ContentControl>
+                            </StackPanel>
+                        </ScrollViewer>
+                    </Border>
+                </Grid>
+            </TabItem>
+
+            <TabItem Header="Pantry &amp; Fridge">
+                <Grid ColumnDefinitions="4*,3*" Margin="0,14,0,0" ColumnSpacing="18">
+                    <Border Grid.Column="0"
+                            Background="#F0FDF4"
+                            BorderBrush="#86EFAC"
+                            BorderThickness="1.5"
+                            CornerRadius="16"
+                            Padding="18">
+                        <Grid RowDefinitions="Auto,*,Auto" RowSpacing="14">
+                            <Border Grid.Row="0" Background="#22C55E" CornerRadius="12" Padding="16,10">
+                                <Grid ColumnDefinitions="Auto,*,Auto">
+                                    <StackPanel Grid.Column="0" Orientation="Horizontal" Spacing="8">
+                                        <PathIcon Data="{StaticResource IconFridge}" Width="16" Height="16" Foreground="#FFFFFF" VerticalAlignment="Center" />
+                                        <TextBlock Text="SMART KITCHEN FRIDGE" FontWeight="ExtraBold" FontSize="13" Foreground="#FFFFFF" VerticalAlignment="Center" />
+                                    </StackPanel>
+                                    <TextBlock Grid.Column="2" Text="4°C · OPTIMAL" FontWeight="Bold" FontSize="11" Foreground="#DCFCE7" VerticalAlignment="Center" />
+                                </Grid>
+                            </Border>
+
+                            <Border Grid.Row="1" Background="#FFFFFF" CornerRadius="14" Padding="16" BorderBrush="#DCFCE7" BorderThickness="1">
+                                <ScrollViewer>
+                                    <StackPanel Spacing="16">
+                                        <StackPanel Spacing="10">
+                                            <TextBlock Text="CHILLED INGREDIENTS ON HAND" FontSize="11" FontWeight="Bold" Foreground="#15803D" LetterSpacing="0.5" />
+                                            <ItemsControl ItemsSource="{Binding FridgeItems}">
+                                                <ItemsControl.ItemsPanel>
+                                                    <ItemsPanelTemplate>
+                                                        <WrapPanel Orientation="Horizontal" />
+                                                    </ItemsPanelTemplate>
+                                                </ItemsControl.ItemsPanel>
+                                                <ItemsControl.ItemTemplate>
+                                                    <DataTemplate x:DataType="x:String">
+                                                        <Border Background="#F0FDF4" BorderBrush="#BBF7D0" BorderThickness="1.5" CornerRadius="10" Padding="12,6" Margin="4">
+                                                            <StackPanel Orientation="Horizontal" Spacing="8">
+                                                                <PathIcon Data="{StaticResource IconLeaf}" Width="12" Height="12" Foreground="#22C55E" VerticalAlignment="Center" />
+                                                                <TextBlock Text="{Binding}" FontWeight="Bold" FontSize="13" Foreground="#166534" VerticalAlignment="Center" />
+                                                                <Button Background="Transparent"
+                                                                        Padding="2,0"
+                                                                        Content="✕"
+                                                                        Foreground="#EF4444"
+                                                                        FontWeight="Bold"
+                                                                        Command="{Binding #RootWindow.((vm:CatalogueViewModel)DataContext).RemoveFridgeItemCommand}"
+                                                                        CommandParameter="{Binding}" />
+                                                            </StackPanel>
+                                                        </Border>
+                                                    </DataTemplate>
+                                                </ItemsControl.ItemTemplate>
+                                            </ItemsControl>
+                                            <Border Background="#86EFAC" Height="2" CornerRadius="1" Opacity="0.5" Margin="0,8,0,0" />
+                                        </StackPanel>
+                                    </StackPanel>
+                                </ScrollViewer>
+                            </Border>
+
+                            <StackPanel Grid.Row="2" Spacing="10">
+                                <TextBlock Text="Tap to add into your fridge:" FontSize="12" FontWeight="Bold" Foreground="#1F2937" />
+                                <WrapPanel Orientation="Horizontal">
+                                    <Button Classes="chip" Margin="3" Content="+ Eggs" Command="{Binding AddFridgeItemCommand}" CommandParameter="Eggs" />
+                                    <Button Classes="chip" Margin="3" Content="+ Bacon" Command="{Binding AddFridgeItemCommand}" CommandParameter="Bacon" />
+                                    <Button Classes="chip" Margin="3" Content="+ Pasta" Command="{Binding AddFridgeItemCommand}" CommandParameter="Pasta" />
+                                    <Button Classes="chip" Margin="3" Content="+ Cheese" Command="{Binding AddFridgeItemCommand}" CommandParameter="Cheese" />
+                                    <Button Classes="chip" Margin="3" Content="+ Tomatoes" Command="{Binding AddFridgeItemCommand}" CommandParameter="Tomatoes" />
+                                    <Button Classes="chip" Margin="3" Content="+ Banana" Command="{Binding AddFridgeItemCommand}" CommandParameter="Banana" />
+                                    <Button Classes="chip" Margin="3" Content="+ Apples" Command="{Binding AddFridgeItemCommand}" CommandParameter="Apples" />
+                                    <Button Classes="chip" Margin="3" Content="+ Milk" Command="{Binding AddFridgeItemCommand}" CommandParameter="Milk" />
+                                    <Button Classes="chip" Margin="3" Content="+ Flour" Command="{Binding AddFridgeItemCommand}" CommandParameter="Flour" />
+                                </WrapPanel>
+
+                                <Grid ColumnDefinitions="*,Auto" ColumnSpacing="8" Margin="0,4,0,0">
+                                    <TextBox Text="{Binding CustomFridgeItem, Mode=TwoWay}"
+                                             PlaceholderText="Add custom item (e.g. Avocado, Garlic, Cream)..."
+                                             Background="#FFFFFF"
+                                             BorderBrush="#E5E7EB"
+                                             CornerRadius="12" />
+                                    <Button Grid.Column="1" Classes="accent" Content="Place in Fridge" Command="{Binding AddCustomFridgeItemCommand}" />
+                                </Grid>
+                            </StackPanel>
+                        </Grid>
+                    </Border>
+
+                    <Border Grid.Column="1" Classes="card">
+                        <Grid RowDefinitions="Auto,Auto,*" RowSpacing="14">
+                            <StackPanel Grid.Row="0" Spacing="2">
+                                <TextBlock Text="Ready to Cook" Classes="sectionHeader" Foreground="#15803D" />
+                                <TextBlock Text="Dishes matching your available ingredients right now:" Classes="labelMuted" />
+                            </StackPanel>
+
+                            <Border Grid.Row="1" Classes="subcard" Padding="14,10">
+                                <Grid ColumnDefinitions="*,Auto">
+                                    <TextBlock Grid.Column="0" Text="Allowed missing items:" VerticalAlignment="Center" FontSize="13" Foreground="#374151" FontWeight="Bold" />
+                                    <NumericUpDown Grid.Column="1"
+                                                   Value="{Binding MaxMissingAllowed, Mode=TwoWay}"
+                                                   Minimum="0" Maximum="4"
+                                                   Width="96" />
+                                </Grid>
+                            </Border>
+
+                            <ScrollViewer Grid.Row="2">
+                                <StackPanel Spacing="14">
+                                    <Border Classes="subcard" BorderBrush="#BBF7D0" Background="#F0FDF4">
+                                        <StackPanel Spacing="10">
+                                            <TextBlock Text="Ready Now (All Ingredients Present)" FontWeight="Bold" Foreground="#16A34A" FontSize="13" />
+                                            <ItemsControl ItemsSource="{Binding ReadyToCookMatches}">
+                                                <ItemsControl.ItemTemplate>
+                                                    <DataTemplate x:DataType="vm:FridgeMatchItemViewModel">
+                                                        <Border Background="#FFFFFF" BorderBrush="#86EFAC" BorderThickness="1" CornerRadius="10" Padding="12,10" Margin="0,3">
+                                                            <Grid ColumnDefinitions="*,Auto">
+                                                                <StackPanel Grid.Column="0" Spacing="2">
+                                                                    <TextBlock Text="{Binding DisplayName}" FontWeight="Bold" FontSize="14" Foreground="#111827" />
+                                                                    <TextBlock Text="{Binding TotalTimeMinutes, StringFormat='Takes {0} mins · All ingredients available!'}" FontSize="12" Foreground="#16A34A" />
+                                                                </StackPanel>
+                                                                <TextBlock Grid.Column="1" Text="READY" Foreground="#16A34A" FontWeight="ExtraBold" FontSize="11" VerticalAlignment="Center" />
+                                                            </Grid>
+                                                        </Border>
+                                                    </DataTemplate>
+                                                </ItemsControl.ItemTemplate>
+                                            </ItemsControl>
+                                        </StackPanel>
+                                    </Border>
+
+                                    <Border Classes="subcard" BorderBrush="#FED7AA" Background="#FFF7ED">
+                                        <StackPanel Spacing="10">
+                                            <TextBlock Text="Missing a few items:" FontWeight="Bold" Foreground="#EA580C" FontSize="13" />
+                                            <ItemsControl ItemsSource="{Binding PartialMatches}">
+                                                <ItemsControl.ItemTemplate>
+                                                    <DataTemplate x:DataType="vm:FridgeMatchItemViewModel">
+                                                        <Border Background="#FFFFFF" BorderBrush="#FED7AA" BorderThickness="1" CornerRadius="10" Padding="12,10" Margin="0,4">
+                                                            <Grid ColumnDefinitions="*,Auto">
+                                                                <StackPanel Grid.Column="0" Spacing="2">
+                                                                    <TextBlock Text="{Binding DisplayName}" FontWeight="Bold" FontSize="14" Foreground="#111827" />
+                                                                    <TextBlock Text="{Binding MissingSummary}" Foreground="#EA580C" FontWeight="Bold" FontSize="12" />
+                                                                    <TextBlock Text="{Binding TotalTimeMinutes, StringFormat='Takes {0} mins'}" FontSize="11" Classes="labelMuted" />
+                                                                </StackPanel>
+                                                                <Button Grid.Column="1"
+                                                                        Classes="primary"
+                                                                        Padding="10,5"
+                                                                        FontSize="12"
+                                                                        Content="{Binding FirstMissingItem, StringFormat='+ Add {0}'}"
+                                                                        Command="{Binding #RootWindow.((vm:CatalogueViewModel)DataContext).AddFridgeItemCommand}"
+                                                                        CommandParameter="{Binding FirstMissingItem}"
+                                                                        ToolTip.Tip="Add this missing ingredient to fridge" />
+                                                            </Grid>
+                                                        </Border>
+                                                    </DataTemplate>
+                                                </ItemsControl.ItemTemplate>
+                                            </ItemsControl>
+                                        </StackPanel>
+                                    </Border>
+                                </StackPanel>
+                            </ScrollViewer>
+                        </Grid>
+                    </Border>
+                </Grid>
+            </TabItem>
+
+            <TabItem Header="Planner &amp; List">
+                <Grid ColumnDefinitions="*,*" Margin="0,14,0,0" ColumnSpacing="18">
+                    <Border Grid.Column="0" Classes="card">
+                        <Grid RowDefinitions="Auto,*,Auto" RowSpacing="12">
+                            <StackPanel Grid.Row="0" Spacing="8">
+                                <TextBlock Text="Weekly Meal Plan" Classes="sectionHeader" Foreground="#C2410C" />
+                                <TextBlock Text="Select a week to view and manage your scheduled dishes" Classes="labelMuted" />
+                                
+                                <Border Background="#F9FAFB" BorderBrush="#EEF2F6" BorderThickness="1" CornerRadius="10" Padding="10,8">
+                                    <Grid ColumnDefinitions="Auto,*,Auto">
+                                        <Button Grid.Column="0"
+                                                Classes="secondary"
+                                                Content="◀ Prev Week"
+                                                Padding="10,6"
+                                                FontSize="12"
+                                                Command="{Binding PreviousWeekCommand}" />
+                                        <TextBlock Grid.Column="1"
+                                                   Text="{Binding ActiveWeekDisplay}"
+                                                   FontWeight="Bold"
+                                                   FontSize="13"
+                                                   Foreground="#C2410C"
+                                                   HorizontalAlignment="Center"
+                                                   VerticalAlignment="Center" />
+                                        <Button Grid.Column="2"
+                                                Classes="secondary"
+                                                Content="Next Week ▶"
+                                                Padding="10,6"
+                                                FontSize="12"
+                                                Command="{Binding NextWeekCommand}" />
+                                    </Grid>
+                                </Border>
+                            </StackPanel>
+
+                            <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+                                <ItemsControl ItemsSource="{Binding WeekDays}">
+                                    <ItemsControl.ItemTemplate>
+                                        <DataTemplate x:DataType="vm:DayPlanViewModel">
+                                            <Border Margin="0,4" Padding="12,10" CornerRadius="10" Background="#FFFFFF" BorderBrush="#E5E7EB" BorderThickness="1">
+                                                <StackPanel Spacing="8">
+                                                    <Grid ColumnDefinitions="*,Auto">
+                                                        <StackPanel Grid.Column="0" Orientation="Horizontal" Spacing="8" VerticalAlignment="Center">
+                                                            <PathIcon Data="{StaticResource IconClock}" Width="12" Height="12" Foreground="#D97706" VerticalAlignment="Center" />
+                                                            <TextBlock Text="{Binding DayTitle}" FontWeight="Bold" FontSize="13" Foreground="#1F2937" VerticalAlignment="Center" />
+                                                        </StackPanel>
+                                                        <TextBlock Grid.Column="1" Text="{Binding MealsCountText}" FontSize="11" Classes="labelMuted" VerticalAlignment="Center" />
+                                                    </Grid>
+
+                                                    <ItemsControl ItemsSource="{Binding Meals}">
+                                                        <ItemsControl.ItemTemplate>
+                                                            <DataTemplate x:DataType="m:ScheduledMealPlanItem">
+                                                                <Border Margin="0,2" Padding="10,8" CornerRadius="8" Background="#F9FAFB" BorderBrush="#EEF2F6" BorderThickness="1">
+                                                                    <Grid ColumnDefinitions="Auto,*,Auto">
+                                                                        <Border Grid.Column="0" Background="#FFEFEA" CornerRadius="8" Width="36" Height="36" Margin="0,0,10,0" ClipToBounds="True">
+                                                                            <Panel>
+                                                                                <PathIcon Data="{StaticResource IconRecipeBook}" Width="16" Height="16" Foreground="#FF642F" HorizontalAlignment="Center" VerticalAlignment="Center" />
+                                                                                <Image Source="{Binding Recipe.PhotoPath, Converter={x:Static conv:RecipeImageConverter.Instance}}"
+                                                                                       Stretch="UniformToFill"
+                                                                                       IsVisible="{Binding Recipe.PhotoPath, Converter={x:Static StringConverters.IsNotNullOrEmpty}}" />
+                                                                            </Panel>
+                                                                        </Border>
+                                                                        <StackPanel Grid.Column="1" Spacing="2" VerticalAlignment="Center">
+                                                                            <TextBlock Text="{Binding Recipe.DisplayName}" FontWeight="Bold" FontSize="13" Foreground="#111827" />
+                                                                            <TextBlock Text="{Binding Recipe.TotalTimeMinutes, StringFormat='{}{0} mins'}" FontSize="11" Classes="labelMuted" />
+                                                                        </StackPanel>
+                                                                        <Button Grid.Column="2"
+                                                                                Classes="secondary"
+                                                                                Padding="8,5"
+                                                                                VerticalAlignment="Center"
+                                                                                Command="{Binding #RootWindow.((vm:CatalogueViewModel)DataContext).RemoveScheduledMealCommand}"
+                                                                                CommandParameter="{Binding}"
+                                                                                ToolTip.Tip="Remove from this day">
+                                                                            <PathIcon Data="{StaticResource IconTrash}" Width="12" Height="12" Foreground="#EF4444" />
+                                                                        </Button>
+                                                                    </Grid>
+                                                                </Border>
+                                                            </DataTemplate>
+                                                        </ItemsControl.ItemTemplate>
+                                                    </ItemsControl>
+
+                                                    <TextBlock Text="No meals planned for this day"
+                                                               FontSize="12"
+                                                               Classes="labelMuted"
+                                                               Margin="4,2,0,0"
+                                                               IsVisible="{Binding HasNoMeals}" />
+                                                </StackPanel>
+                                            </Border>
+                                        </DataTemplate>
+                                    </ItemsControl.ItemTemplate>
+                                </ItemsControl>
+                            </ScrollViewer>
+
+                            <Border Grid.Row="2" Classes="subcard" Background="#FFF7ED" BorderBrush="#FED7AA" Padding="14,10">
+                                <Grid ColumnDefinitions="*,Auto">
+                                    <StackPanel Grid.Column="0" Orientation="Horizontal" Spacing="20" VerticalAlignment="Center">
+                                        <TextBlock Text="{Binding TotalPlanCost, StringFormat='Budget: ${0:F2}'}" FontWeight="ExtraBold" FontSize="13" Foreground="#EA580C" />
+                                        <TextBlock Text="{Binding TotalPlanCalories, StringFormat='Energy: {0} kcal'}" FontWeight="ExtraBold" FontSize="13" Foreground="#16A34A" />
+                                    </StackPanel>
+                                    <Button Grid.Column="1"
+                                            Classes="secondary"
+                                            Content="Clear Week"
+                                            Padding="10,5"
+                                            FontSize="12"
+                                            Command="{Binding ClearWeekPlanCommand}" />
+                                </Grid>
+                            </Border>
+                        </Grid>
+                    </Border>
+
+                    <Border Grid.Column="1" Classes="card">
+                        <Grid RowDefinitions="Auto,*,Auto" RowSpacing="14">
+                            <StackPanel Grid.Row="0" Spacing="2">
+                                <StackPanel Orientation="Horizontal" Spacing="8">
+                                    <PathIcon Data="{StaticResource IconCart}" Width="16" Height="16" Foreground="#16A34A" VerticalAlignment="Center" />
+                                    <TextBlock Text="Grocery Checklist" Classes="sectionHeader" Foreground="#16A34A" VerticalAlignment="Center" />
+                                </StackPanel>
+                                <TextBlock Text="Automatically generated from your planned meals" Classes="labelMuted" />
+                            </StackPanel>
+
+                            <ListBox Grid.Row="1" ItemsSource="{Binding ShoppingItems}" Background="Transparent">
+                                <ListBox.ItemTemplate>
+                                    <DataTemplate x:DataType="vm:ShoppingListItemViewModel">
+                                        <Border Margin="0,4" Padding="12,8" CornerRadius="10" Background="#F9FAFB">
+                                            <CheckBox IsChecked="{Binding IsChecked, Mode=TwoWay}">
+                                                <Grid ColumnDefinitions="*,Auto">
+                                                    <TextBlock Grid.Column="0" Text="{Binding Name}" FontWeight="Bold" FontSize="13" Foreground="#1F2937" />
+                                                    <Border Grid.Column="1" Background="#FFFFFF" BorderBrush="#E5E7EB" BorderThickness="1" CornerRadius="8" Padding="8,4" Margin="10,0,0,0">
+                                                        <TextBlock Text="{Binding QuantityText}" FontSize="12" FontWeight="Bold" Foreground="#EA580C" />
+                                                    </Border>
+                                                </Grid>
+                                            </CheckBox>
+                                        </Border>
+                                    </DataTemplate>
+                                </ListBox.ItemTemplate>
+                            </ListBox>
+
+                            <Button Grid.Row="2"
+                                    Classes="secondary"
+                                    HorizontalAlignment="Right"
+                                    Content="Clear Checked Items"
+                                    Command="{Binding ClearCheckedShoppingItemsCommand}" />
+                        </Grid>
+                    </Border>
+                </Grid>
+            </TabItem>
+
+            <TabItem Header="Add Recipe">
+                <Grid ColumnDefinitions="*,*" Margin="0,14,0,0" ColumnSpacing="18">
+                    <Border Grid.Column="0" Classes="card">
+                        <ScrollViewer VerticalScrollBarVisibility="Auto">
+                            <StackPanel Spacing="14" Margin="0,0,8,0">
+                                <TextBlock Text="Recipe Details" Classes="sectionHeader" Foreground="#EA580C" />
+                                <TextBlock Text="Define core recipe properties, portions, and nutrition" Classes="labelMuted" />
+                                <Separator Background="#E5E7EB" Height="1" />
+
+                                <TextBlock Text="Recipe Name" Classes="labelMuted" />
+                                <TextBox Text="{Binding NewRecipeName, Mode=TwoWay}"
+                                         PlaceholderText="e.g. Classic Beef Bourguignon"
+                                         Background="#F9FAFB"
+                                         BorderBrush="#E5E7EB"
+                                         CornerRadius="12" />
+
+                                <Grid ColumnDefinitions="*,*" ColumnSpacing="12">
+                                    <StackPanel Grid.Column="0" Spacing="4">
+                                        <TextBlock Text="Cuisine" Classes="labelMuted" />
+                                        <TextBox Text="{Binding NewRecipeCuisine, Mode=TwoWay}"
+                                                 PlaceholderText="e.g. French, Italian"
+                                                 Background="#F9FAFB"
+                                                 BorderBrush="#E5E7EB"
+                                                 CornerRadius="12" />
+                                    </StackPanel>
+                                    <StackPanel Grid.Column="1" Spacing="4">
+                                        <TextBlock Text="Cooking Time (mins)" Classes="labelMuted" />
+                                        <NumericUpDown Value="{Binding NewRecipeTime, Mode=TwoWay}" Minimum="5" Maximum="300" />
+                                    </StackPanel>
+                                </Grid>
+
+                                <TextBlock Text="Cooking Method" Classes="labelMuted" />
+                                <ComboBox SelectedIndex="{Binding NewRecipeKindIndex, Mode=TwoWay}" HorizontalAlignment="Stretch">
+                                    <ComboBoxItem Content="Stovetop Recipe" />
+                                    <ComboBoxItem Content="Baked Recipe" />
+                                    <ComboBoxItem Content="Fresh No-Cook Recipe" />
+                                </ComboBox>
+
+                                <Grid ColumnDefinitions="*,*,*" ColumnSpacing="10">
+                                    <StackPanel Grid.Column="0" Spacing="4">
+                                        <TextBlock Text="Servings" Classes="labelMuted" />
+                                        <NumericUpDown Value="{Binding NewRecipeServings, Mode=TwoWay}" Minimum="1" Maximum="20" />
+                                    </StackPanel>
+                                    <StackPanel Grid.Column="1" Spacing="4">
+                                        <TextBlock Text="Calories (kcal/serv)" Classes="labelMuted" />
+                                        <NumericUpDown Value="{Binding NewRecipeCalories, Mode=TwoWay}" Minimum="50" Maximum="2500" />
+                                    </StackPanel>
+                                    <StackPanel Grid.Column="2" Spacing="4">
+                                        <TextBlock Text="Cost ($)" Classes="labelMuted" />
+                                        <NumericUpDown Value="{Binding NewRecipeCost, Mode=TwoWay}" Minimum="1" Maximum="200" Increment="0.5" />
+                                    </StackPanel>
+                                </Grid>
+
+                                <Grid ColumnDefinitions="*,*,*" ColumnSpacing="10">
+                                    <StackPanel Grid.Column="0" Spacing="4">
+                                        <TextBlock Text="Protein (g)" Classes="labelMuted" />
+                                        <NumericUpDown Value="{Binding NewRecipeProtein, Mode=TwoWay}" Minimum="0" Maximum="200" Increment="1" />
+                                    </StackPanel>
+                                    <StackPanel Grid.Column="1" Spacing="4">
+                                        <TextBlock Text="Carbohydrates (g)" Classes="labelMuted" />
+                                        <NumericUpDown Value="{Binding NewRecipeCarbs, Mode=TwoWay}" Minimum="0" Maximum="300" Increment="1" />
+                                    </StackPanel>
+                                    <StackPanel Grid.Column="2" Spacing="4">
+                                        <TextBlock Text="Fat (g)" Classes="labelMuted" />
+                                        <NumericUpDown Value="{Binding NewRecipeFat, Mode=TwoWay}" Minimum="0" Maximum="150" Increment="1" />
+                                    </StackPanel>
+                                </Grid>
+
+                                <StackPanel Orientation="Horizontal" Spacing="20">
+                                    <CheckBox Content="Vegetarian" IsChecked="{Binding NewRecipeIsVegetarian, Mode=TwoWay}" />
+                                    <CheckBox Content="Gluten-Free" IsChecked="{Binding NewRecipeIsGlutenFree, Mode=TwoWay}" />
+                                </StackPanel>
+                            </StackPanel>
+                        </ScrollViewer>
+                    </Border>
+
+                    <Border Grid.Column="1" Classes="card">
+                        <ScrollViewer VerticalScrollBarVisibility="Auto">
+                            <StackPanel Spacing="14" Margin="0,0,8,0">
+                                <TextBlock Text="Ingredients &amp; Preparation" Classes="sectionHeader" Foreground="#15803D" />
+                                <TextBlock Text="Enter ingredient quantities, preparation steps, and dish photo" Classes="labelMuted" />
+                                <Separator Background="#E5E7EB" Height="1" />
+
+                                <TextBlock Text="Ingredients (Name: Quantity Unit, separated by commas)" Classes="labelMuted" />
+                                <TextBox Text="{Binding NewRecipeIngredients, Mode=TwoWay}"
+                                         PlaceholderText="e.g. Pasta: 300 g, Beef: 250 g, Tomato Sauce: 200 g"
+                                         Background="#F9FAFB"
+                                         BorderBrush="#E5E7EB"
+                                         CornerRadius="12"
+                                         AcceptsReturn="True" Height="70" />
+
+                                <TextBlock Text="Cooking Steps (one step per line)" Classes="labelMuted" />
+                                <TextBox Text="{Binding NewRecipeSteps, Mode=TwoWay}"
+                                         PlaceholderText="1. Prepare fresh ingredients&#x0a;2. Cook on medium heat for 15 minutes&#x0a;3. Season and serve immediately"
+                                         Background="#F9FAFB"
+                                         BorderBrush="#E5E7EB"
+                                         CornerRadius="12"
+                                         AcceptsReturn="True" Height="90" />
+
+                                <TextBlock Text="Recipe Photo (file in images/ or browse)" Classes="labelMuted" />
+                                <Grid ColumnDefinitions="*,Auto" ColumnSpacing="8">
+                                    <TextBox Grid.Column="0"
+                                             Text="{Binding NewRecipePhotoPath, Mode=TwoWay}"
+                                             PlaceholderText="e.g. carbonara.jpg or browse..."
+                                             Background="#F9FAFB"
+                                             BorderBrush="#E5E7EB"
+                                             CornerRadius="12" />
+                                    <Button Grid.Column="1"
+                                            Classes="secondary"
+                                            Content="Browse..."
+                                            Click="OnBrowsePhotoClicked" />
+                                </Grid>
+
+                                <Button Classes="primary"
+                                        HorizontalAlignment="Stretch"
+                                        HorizontalContentAlignment="Center"
+                                        Content="Save Recipe to Catalogue"
+                                        Margin="0,8,0,0"
+                                        Command="{Binding CreateAndAddCommand}"
+                                        Click="OnSaveRecipeButtonClicked" />
+                            </StackPanel>
+                        </ScrollViewer>
+                    </Border>
+                </Grid>
+            </TabItem>
+
+            <TabItem Header="Cooking History">
+                <Grid Margin="0,14,0,0">
+                    <Border Classes="card">
+                        <Grid RowDefinitions="Auto,*" RowSpacing="14">
+                            <Grid Grid.Row="0" ColumnDefinitions="*,Auto">
+                                <StackPanel Grid.Column="0" Spacing="2">
+                                    <TextBlock Text="Cooking History" Classes="sectionHeader" Foreground="#15803D" />
+                                    <TextBlock Text="Chronological record of meals prepared in your kitchen" Classes="labelMuted" />
+                                </StackPanel>
+                                <Button Grid.Column="1"
+                                        Classes="secondary"
+                                        Content="Clear History"
+                                        Padding="10,6"
+                                        FontSize="12"
+                                        Command="{Binding ClearCookingHistoryCommand}"
+                                        VerticalAlignment="Center" />
+                            </Grid>
+
+                            <ListBox Grid.Row="1" ItemsSource="{Binding CookingHistory}" Background="Transparent">
+                                <ListBox.ItemTemplate>
+                                    <DataTemplate x:DataType="m:CookingHistoryEntry">
+                                        <Border Margin="0,4" Padding="14,12" CornerRadius="12" Background="#F9FAFB" BorderBrush="#EEF2F6" BorderThickness="1">
+                                            <Grid ColumnDefinitions="*,Auto,Auto">
+                                                <StackPanel Grid.Column="0" Spacing="4" VerticalAlignment="Center">
+                                                    <TextBlock Text="{Binding RecipeName}" FontWeight="Bold" FontSize="14" Foreground="#111827" />
+                                                    <TextBlock Text="{Binding Notes}"
+                                                               FontSize="12"
+                                                               Foreground="#4B5563"
+                                                               TextWrapping="Wrap"
+                                                               IsVisible="{Binding Notes, Converter={x:Static StringConverters.IsNotNullOrEmpty}}" />
+                                                </StackPanel>
+                                                <TextBlock Grid.Column="1"
+                                                           Text="{Binding CookedAt, StringFormat='{}{0:MMM dd, HH:mm}'}"
+                                                           Classes="labelMuted"
+                                                           VerticalAlignment="Center"
+                                                           Margin="12,0" />
+                                                <Button Grid.Column="2"
+                                                        Classes="secondary"
+                                                        Padding="8,6"
+                                                        VerticalAlignment="Center"
+                                                        Command="{Binding #RootWindow.((vm:CatalogueViewModel)DataContext).RemoveCookingHistoryItemCommand}"
+                                                        CommandParameter="{Binding}"
+                                                        ToolTip.Tip="Delete from history">
+                                                    <PathIcon Data="{StaticResource IconTrash}" Width="13" Height="13" Foreground="#EF4444" />
+                                                </Button>
+                                            </Grid>
+                                        </Border>
+                                    </DataTemplate>
+                                </ListBox.ItemTemplate>
+                            </ListBox>
+                        </Grid>
+                    </Border>
+                </Grid>
+            </TabItem>
+        </TabControl>
+
+        <Border Grid.Row="2" Classes="card" Padding="16,10">
+            <Grid ColumnDefinitions="Auto,*,Auto">
+                <TextBlock Grid.Column="0"
+                           Text="{Binding Count, StringFormat='{}{0} recipes in catalogue'}"
+                           Classes="labelMuted" VerticalAlignment="Center" />
+                <TextBlock Grid.Column="1"
+                           Text="{Binding StatusMessage}"
+                           Foreground="#16A34A" FontWeight="Bold" FontSize="13"
+                           HorizontalAlignment="Center" VerticalAlignment="Center" />
+                <TextBlock Grid.Column="2"
+                           Text="Recipe Planner · Session 9 MVVM"
+                           Classes="labelMuted" VerticalAlignment="Center" />
+            </Grid>
+        </Border>
+    </Grid>
+</Window>

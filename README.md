@@ -24,6 +24,11 @@ You build a recipe book that plans: recipes with their ingredients, a week of me
 - **What they do:** Asynchronous save and load to/from JSON for recipes (preserving every subtype `BakedRecipe`, `StovetopRecipe`, `NoCookRecipe` and ingredient lines), fridge contents, meal plans, and cooking history across restarts.
 - **Where you'll see it working:** In `Program.cs` save/load demo round-trip, in `RecipeTests.cs`, and in contract tests.
 
+### Session 9 — UI (A window)
+- **Classes added/changed:** `RelayCommand`, `CatalogueViewModel`, `Lab09Wiring`, `App.axaml`, `MainWindow.axaml`.
+- **What they do:** Provide an MVVM desktop window with dynamic search filtering, observable recipe listing, selection details, and item removal via command binding.
+- **Where you'll see it working:** By running `dotnet run --project src/Capstone.Ui` to open the graphical window, and in the 43 automated contract tests.
+
 
 ---
 

@@ -1,10 +1,14 @@
+using System.ComponentModel;
+
 namespace Capstone.Core.Models;
 
 /// <summary>
 /// A recipe representing an item in the meal planner.
 /// </summary>
-public abstract class Recipe : IRecipe
+public abstract class Recipe : IRecipe, INotifyPropertyChanged
 {
+    private bool _isFavorite;
+
     public string Id { get; }
     public string DisplayName { get; }
     public string Cuisine { get; }
@@ -19,9 +23,22 @@ public abstract class Recipe : IRecipe
     public NutritionInfo? Nutrition { get; }
     public Diet DietTags { get; }
     public decimal? EstimatedCost { get; }
-    public bool IsFavorite { get; set; }
+
+    public bool IsFavorite
+    {
+        get => _isFavorite;
+        set
+        {
+            if (_isFavorite == value) return;
+            _isFavorite = value;
+            PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(nameof(IsFavorite)));
+        }
+    }
+
     public string? PhotoPath { get; set; }
     public string? SourceUrl { get; set; }
+
+    public event PropertyChangedEventHandler? PropertyChanged;
 
     protected Recipe(
         string id,
@@ -76,7 +93,7 @@ public abstract class Recipe : IRecipe
 
         decimal factor = (decimal)targetServings / Servings;
         var scaledIngredients = Ingredients
-            .Select(i => new IngredientLine(i.Name, i.Quantity * factor, i.Unit, i.PricePerUnit, i.CaloriesPer100g))
+            .Select(i => new IngredientLine(i.Name, i.Quantity * factor, i.Unit, i.PricePerUnit, i.CaloriesPer100g) { IsChecked = i.IsChecked })
             .ToList();
 
         return CreateScaled(targetServings, scaledIngredients);

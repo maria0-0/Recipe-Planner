@@ -14,6 +14,8 @@ public class RecipeStore : IItemStore, IEnumerable<IItem>
 
     public event Action<IItem>? ItemAdded;
 
+    public event Action<string>? ItemRemoved;
+
     public event Action<Recipe>? FavoriteToggled;
 
     public event Action<Recipe>? CookingLogged;
@@ -55,6 +57,7 @@ public class RecipeStore : IItemStore, IEnumerable<IItem>
         if (index < 0) return false;
 
         _items.RemoveAt(index);
+        ItemRemoved?.Invoke(id);
         return true;
     }
 
@@ -94,10 +97,10 @@ public class RecipeStore : IItemStore, IEnumerable<IItem>
         FavoriteToggled?.Invoke(recipe);
     }
 
-    public void LogCooking(Recipe recipe, DateTime? timestamp = null)
+    public void LogCooking(Recipe recipe, DateTime? timestamp = null, string? notes = null)
     {
         ArgumentNullException.ThrowIfNull(recipe);
-        _cookingHistory.Add(new CookingHistoryEntry(recipe.Id, recipe.DisplayName, timestamp ?? DateTime.Now));
+        _cookingHistory.Add(new CookingHistoryEntry(recipe.Id, recipe.DisplayName, timestamp ?? DateTime.Now, notes));
         CookingLogged?.Invoke(recipe);
     }
 }

@@ -10,10 +10,16 @@ public static class RecipeFile
 
     public static readonly string DefaultPath = Path.Combine(AppContext.BaseDirectory, "recipes.json");
     public static readonly string DefaultMealPlanPath = Path.Combine(AppContext.BaseDirectory, "meal-plan.json");
+    public static readonly string DefaultWeeklyPlanPath = Path.Combine(AppContext.BaseDirectory, "weekly-meal-plan.json");
     public static readonly string DefaultFridgePath = Path.Combine(AppContext.BaseDirectory, "fridge.json");
+    public static readonly string DefaultHistoryPath = Path.Combine(AppContext.BaseDirectory, "cooking-history.json");
 
     public static Task SaveAsync(IItemStore store) => SaveAsync(store, DefaultPath);
     public static Task<IItemStore> LoadAsync() => LoadAsync(DefaultPath);
+    public static Task SaveCookingHistoryAsync(IEnumerable<CookingHistoryEntry> history) => SaveCookingHistoryAsync(history, DefaultHistoryPath);
+    public static Task<List<CookingHistoryEntry>> LoadCookingHistoryAsync() => LoadCookingHistoryAsync(DefaultHistoryPath);
+    public static Task SaveWeeklyPlanAsync(IEnumerable<ScheduledMealDto> meals) => SaveWeeklyPlanAsync(meals, DefaultWeeklyPlanPath);
+    public static Task<List<ScheduledMealDto>> LoadWeeklyPlanAsync() => LoadWeeklyPlanAsync(DefaultWeeklyPlanPath);
 
     public static async Task SaveAsync(IItemStore store, string path)
     {
@@ -123,6 +129,25 @@ public static class RecipeFile
 
         var history = await ReadJsonAsync<List<CookingHistoryEntry>>(path);
         return history ?? [];
+    }
+
+    public static async Task SaveWeeklyPlanAsync(IEnumerable<ScheduledMealDto> meals, string path)
+    {
+        ArgumentNullException.ThrowIfNull(meals);
+        var rows = meals.ToList();
+        await WriteJsonAtomicAsync(rows, path);
+    }
+
+    public static async Task<List<ScheduledMealDto>> LoadWeeklyPlanAsync(string path)
+    {
+        ArgumentException.ThrowIfNullOrWhiteSpace(path);
+        if (!File.Exists(path))
+        {
+            return [];
+        }
+
+        var rows = await ReadJsonAsync<List<ScheduledMealDto>>(path);
+        return rows ?? [];
     }
 
     public static async Task SaveFavoritesAsync(IEnumerable<Recipe> favorites, string path)

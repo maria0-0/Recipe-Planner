@@ -25,6 +25,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <None Include="recipes.json" CopyToOutputDirectory="PreserveNewest" />
     <None Include="..\..\images\**" Link="images\%(RecursiveDir)%(FileName)%(Extension)" CopyToOutputDirectory="Always" />
   </ItemGroup>
 </Project>

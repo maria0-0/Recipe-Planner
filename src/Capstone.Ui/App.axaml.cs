@@ -27,11 +27,19 @@ public partial class App : Application
             var wiring = new Lab09Wiring();
             var store = wiring.CreateStore();
 
-            if (File.Exists(RecipeFile.DefaultPath))
+            var recipesPath = RecipeFile.DefaultPath;
+            if (!File.Exists(recipesPath))
+            {
+                var candidate = Path.Combine(Directory.GetCurrentDirectory(), "src", "Capstone.Ui", "recipes.json");
+                if (File.Exists(candidate)) recipesPath = candidate;
+                else if (File.Exists("recipes.json")) recipesPath = "recipes.json";
+            }
+
+            if (File.Exists(recipesPath))
             {
                 try
                 {
-                    var json = File.ReadAllText(RecipeFile.DefaultPath);
+                    var json = File.ReadAllText(recipesPath);
                     var dtos = JsonSerializer.Deserialize<List<RecipeDto>>(json, RecipeMapper.JsonOptions);
                     if (dtos != null)
                     {

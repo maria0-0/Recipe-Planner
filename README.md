@@ -29,6 +29,28 @@ You build a recipe book that plans: recipes with their ingredients, a week of me
 - **What they do:** Provide an MVVM desktop window with dynamic search filtering, observable recipe listing, selection details, and item removal via command binding.
 - **Where you'll see it working:** By running `dotnet run --project src/Capstone.Ui` to open the graphical window, and in the 43 automated contract tests.
 
+### Session 10 — Web API
+- **Classes added/changed:** `CatalogueApi`, `ApiKey`, `Lab10Wiring`, `Program.cs` (in `src/Capstone.Api/`), and `RecipeMapper` (`JsonOptions`).
+- **What they do:** Expose the recipe store over HTTP with four REST endpoints (`GET /items`, `GET /items/{id}`, `POST /items`, `DELETE /items/{id}`), register `IItemStore` via dependency injection, and guard write endpoints with `X-Api-Key` checked against configuration.
+- **Where you'll see it working:** By running `dotnet run --project src/Capstone.Api --launch-profile http` (browsing `GET /items`, testing `POST`/`DELETE` in `Capstone.Api.http`), and in the 40 Lab 10 contract tests.
+
+### Optional API + database integration
+- **Classes added/changed:** `RecipeImporter` and `Program.cs` in `src/Capstone.Api/`.
+- **What they do:** Explicitly import recipes from JSON into the configured SQLite database; existing IDs are skipped, not overwritten, and regular API startup never imports JSON.
+- **Where you'll see it working:** From the repository root, run `dotnet run --project src/Capstone.Api -- --import-recipes` to import `src/Capstone.Ui/recipes.json`, then start the API normally and browse `GET /items`.
+
+### Session 11 — Database
+- **Classes added/changed:** `RecipeDatabase`, `RecipeRow`, `CategoryRow`, `CapstoneDb`, and `Lab11Wiring`.
+- **What they do:** Persist recipes and their kinds in SQLite, with a one-to-many category relationship; deleting a category leaves its recipes ungrouped.
+- **Where you'll see it working:** In the Lab 11 SQLite contract tests, which reopen the database file and inspect its migration history and foreign key.
+
+### Run the API with SQLite
+- `src/Capstone.Api/appsettings.json` configures `Capstone:Database` as `data/recipes.db`; relative paths are resolved from the API content root and migrations are applied when the API first uses the store.
+- Set `Capstone__ApiKey` in the environment before running the API; POST and DELETE require this key in the `X-Api-Key` header. On macOS/Linux: `Capstone__ApiKey=dev-key dotnet run --project src/Capstone.Api --launch-profile http`.
+- The API keeps the same endpoints. With SQLite configured, recipes added through POST remain available after restart; without a database setting, it falls back to the in-memory store and its existing JSON seed.
+- To import the desktop UI's existing recipes once, run `dotnet run --project src/Capstone.Api -- --import-recipes` from the repository root; pass a JSON path after the flag to import another file (relative paths are from the repository root). The command needs `Capstone:Database` configured, prints imported/skipped counts, and exits without starting the API.
+- Imports skip IDs already in SQLite and never overwrite them. Re-running is safe for existing rows, but an explicitly rerun import can add a JSON recipe again if you previously deleted it from SQLite. The desktop UI continues using its JSON file; it does not sync changes with the API database.
+
 
 ---
 

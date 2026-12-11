@@ -14,5 +14,6 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\..\src\Capstone.Core\Capstone.Core.csproj" />
+    <ProjectReference Include="..\..\src\Capstone.Api\Capstone.Api.csproj" />
   </ItemGroup>
 </Project>

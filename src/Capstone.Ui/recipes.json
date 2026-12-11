@@ -1,0 +1,6841 @@
+[
+  {
+    "Id": "r-1",
+    "DisplayName": "Spaghetti Carbonara",
+    "Kind": "stovetop",
+    "Cuisine": "Italian",
+    "TotalTimeMinutes": 25,
+    "Servings": 4,
+    "Difficulty": 1,
+    "PrepTimeMinutes": 10,
+    "CookTimeMinutes": 15,
+    "HeatLevel": "Medium",
+    "EstimatedCost": 18.5,
+    "Nutrition": {
+      "Calories": 650,
+      "ProteinGrams": 28,
+      "CarbsGrams": 75,
+      "FatGrams": 24
+    },
+    "DietTags": 0,
+    "PhotoPath": "carbonara.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Spaghetti",
+        "Quantity": 400,
+        "Unit": 0,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 350
+      },
+      {
+        "Name": "Guanciale",
+        "Quantity": 150,
+        "Unit": 0,
+        "PricePerUnit": 0.04,
+        "CaloriesPer100g": 480
+      },
+      {
+        "Name": "Eggs",
+        "Quantity": 4,
+        "Unit": 2,
+        "PricePerUnit": 0.5,
+        "CaloriesPer100g": 140
+      },
+      {
+        "Name": "Pecorino Romano",
+        "Quantity": 80,
+        "Unit": 0,
+        "PricePerUnit": 0.035,
+        "CaloriesPer100g": 390
+      },
+      {
+        "Name": "Black Pepper",
+        "Quantity": 5,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 250
+      }
+    ],
+    "Steps": [
+      "Boil spaghetti in a large pot of salted water until al dente.",
+      "Slice guanciale into thick strips and fry in a pan over medium heat until golden and crispy.",
+      "In a bowl, whisk whole eggs and yolks with finely grated Pecorino Romano and freshly cracked black pepper.",
+      "Transfer drained hot pasta directly into the pan with crispy guanciale (remove from heat).",
+      "Pour in the egg and cheese mixture while tossing vigorously, adding a splash of pasta water to create a creamy emulsified sauce."
+    ]
+  },
+  {
+    "Id": "r-2",
+    "DisplayName": "Pizza Margherita",
+    "Kind": "baked",
+    "Cuisine": "Italian",
+    "TotalTimeMinutes": 40,
+    "Servings": 3,
+    "Difficulty": 1,
+    "PrepTimeMinutes": 25,
+    "CookTimeMinutes": 15,
+    "OvenTemperature": 240,
+    "EstimatedCost": 14.0,
+    "Nutrition": {
+      "Calories": 580,
+      "ProteinGrams": 22,
+      "CarbsGrams": 72,
+      "FatGrams": 18
+    },
+    "DietTags": 1,
+    "PhotoPath": "pizza-margherita.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Pizza Dough",
+        "Quantity": 500,
+        "Unit": 0,
+        "PricePerUnit": 0.008,
+        "CaloriesPer100g": 260
+      },
+      {
+        "Name": "San Marzano Tomatoes",
+        "Quantity": 250,
+        "Unit": 0,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 35
+      },
+      {
+        "Name": "Fresh Mozzarella",
+        "Quantity": 200,
+        "Unit": 0,
+        "PricePerUnit": 0.025,
+        "CaloriesPer100g": 280
+      },
+      {
+        "Name": "Fresh Basil",
+        "Quantity": 15,
+        "Unit": 0,
+        "PricePerUnit": 0.08,
+        "CaloriesPer100g": 25
+      },
+      {
+        "Name": "Olive Oil",
+        "Quantity": 20,
+        "Unit": 1,
+        "PricePerUnit": 0.03,
+        "CaloriesPer100g": 880
+      }
+    ],
+    "Steps": [
+      "Preheat the oven to maximum temperature (240-250°C) with a pizza stone or baking tray inside.",
+      "Stretch the pizza dough on a floured surface, keeping a raised border around the rim.",
+      "Crush San Marzano tomatoes with a pinch of salt and spread evenly over the dough base.",
+      "Tear fresh mozzarella into chunks and distribute across the pizza.",
+      "Bake for 10-12 minutes until the crust is blistered and cheese is bubbling; garnish with fresh basil leaves before serving."
+    ]
+  },
+  {
+    "Id": "r-3",
+    "DisplayName": "Classic Lasagna Bolognese",
+    "Kind": "baked",
+    "Cuisine": "Italian",
+    "TotalTimeMinutes": 90,
+    "Servings": 6,
+    "Difficulty": 2,
+    "PrepTimeMinutes": 45,
+    "CookTimeMinutes": 45,
+    "OvenTemperature": 190,
+    "EstimatedCost": 28.0,
+    "Nutrition": {
+      "Calories": 720,
+      "ProteinGrams": 38,
+      "CarbsGrams": 55,
+      "FatGrams": 34
+    },
+    "DietTags": 0,
+    "PhotoPath": "lasagna.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "Lasagna Sheets",
+        "Quantity": 12,
+        "Unit": 2,
+        "PricePerUnit": 0.25,
+        "CaloriesPer100g": 350
+      },
+      {
+        "Name": "Minced Beef",
+        "Quantity": 500,
+        "Unit": 0,
+        "PricePerUnit": 0.025,
+        "CaloriesPer100g": 250
+      },
+      {
+        "Name": "Tomato Passata",
+        "Quantity": 500,
+        "Unit": 1,
+        "PricePerUnit": 0.008,
+        "CaloriesPer100g": 30
+      },
+      {
+        "Name": "Butter",
+        "Quantity": 50,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 720
+      },
+      {
+        "Name": "Flour",
+        "Quantity": 50,
+        "Unit": 0,
+        "PricePerUnit": 0.005,
+        "CaloriesPer100g": 360
+      },
+      {
+        "Name": "Milk",
+        "Quantity": 500,
+        "Unit": 1,
+        "PricePerUnit": 0.003,
+        "CaloriesPer100g": 60
+      },
+      {
+        "Name": "Parmesan",
+        "Quantity": 100,
+        "Unit": 0,
+        "PricePerUnit": 0.035,
+        "CaloriesPer100g": 430
+      }
+    ],
+    "Steps": [
+      "Prepare the Bolognese meat sauce by browning minced beef, adding tomato passata and simmering gently for 30 minutes.",
+      "Make a silky béchamel sauce by melting butter, whisking in flour, and gradually adding warm milk until thickened.",
+      "In a baking dish, spread a thin layer of béchamel, then layer lasagna sheets, meat sauce, béchamel, and grated Parmesan.",
+      "Repeat for 4 layers, finishing with a generous coating of béchamel and Parmesan cheese.",
+      "Bake at 190°C for 35-40 minutes until golden brown and bubbling on top."
+    ]
+  },
+  {
+    "Id": "r-4",
+    "DisplayName": "Porcini Mushroom Risotto",
+    "Kind": "stovetop",
+    "Cuisine": "Italian",
+    "TotalTimeMinutes": 35,
+    "Servings": 4,
+    "Difficulty": 1,
+    "PrepTimeMinutes": 10,
+    "CookTimeMinutes": 25,
+    "HeatLevel": "Medium",
+    "EstimatedCost": 22.0,
+    "Nutrition": {
+      "Calories": 480,
+      "ProteinGrams": 14,
+      "CarbsGrams": 68,
+      "FatGrams": 14
+    },
+    "DietTags": 1,
+    "PhotoPath": "risotto-funghi.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "Arborio Rice",
+        "Quantity": 320,
+        "Unit": 0,
+        "PricePerUnit": 0.012,
+        "CaloriesPer100g": 360
+      },
+      {
+        "Name": "Porcini Mushrooms",
+        "Quantity": 250,
+        "Unit": 0,
+        "PricePerUnit": 0.045,
+        "CaloriesPer100g": 30
+      },
+      {
+        "Name": "Vegetable Stock",
+        "Quantity": 1000,
+        "Unit": 1,
+        "PricePerUnit": 0.002,
+        "CaloriesPer100g": 15
+      },
+      {
+        "Name": "White Wine",
+        "Quantity": 100,
+        "Unit": 1,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 85
+      },
+      {
+        "Name": "Butter",
+        "Quantity": 40,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 720
+      },
+      {
+        "Name": "Parmesan",
+        "Quantity": 60,
+        "Unit": 0,
+        "PricePerUnit": 0.035,
+        "CaloriesPer100g": 430
+      }
+    ],
+    "Steps": [
+      "Sauté sliced porcini mushrooms in butter until tender and set aside.",
+      "Toast dry Arborio rice in a pan for 2 minutes until translucent, then deglaze with dry white wine.",
+      "Gradually add hot vegetable broth ladle by ladle, stirring continuously as each addition is absorbed.",
+      "When the rice is al dente (about 18 minutes), fold in the cooked mushrooms.",
+      "Remove from heat and perform the 'mantecatura' by vigorously beating in cold diced butter and grated Parmesan."
+    ]
+  },
+  {
+    "Id": "r-5",
+    "DisplayName": "Authentic Classic Tiramisu",
+    "Kind": "nocook",
+    "Cuisine": "Italian",
+    "TotalTimeMinutes": 30,
+    "Servings": 6,
+    "Difficulty": 1,
+    "PrepTimeMinutes": 30,
+    "CookTimeMinutes": 0,
+    "RequiresChilling": true,
+    "EstimatedCost": 19.0,
+    "Nutrition": {
+      "Calories": 450,
+      "ProteinGrams": 9,
+      "CarbsGrams": 42,
+      "FatGrams": 26
+    },
+    "DietTags": 1,
+    "PhotoPath": "tiramisu.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Savoiardi Ladyfingers",
+        "Quantity": 24,
+        "Unit": 2,
+        "PricePerUnit": 0.15,
+        "CaloriesPer100g": 380
+      },
+      {
+        "Name": "Mascarpone",
+        "Quantity": 500,
+        "Unit": 0,
+        "PricePerUnit": 0.022,
+        "CaloriesPer100g": 400
+      },
+      {
+        "Name": "Fresh Eggs",
+        "Quantity": 4,
+        "Unit": 2,
+        "PricePerUnit": 0.5,
+        "CaloriesPer100g": 140
+      },
+      {
+        "Name": "Sugar",
+        "Quantity": 100,
+        "Unit": 0,
+        "PricePerUnit": 0.005,
+        "CaloriesPer100g": 400
+      },
+      {
+        "Name": "Espresso Coffee",
+        "Quantity": 250,
+        "Unit": 1,
+        "PricePerUnit": 0.01,
+        "CaloriesPer100g": 2
+      },
+      {
+        "Name": "Cocoa Powder",
+        "Quantity": 20,
+        "Unit": 0,
+        "PricePerUnit": 0.03,
+        "CaloriesPer100g": 230
+      }
+    ],
+    "Steps": [
+      "Separate egg yolks and whites. Whisk yolks with sugar until pale, thick, and creamy.",
+      "Gently blend mascarpone into the yolk cream until completely smooth.",
+      "Beat egg whites to stiff peaks and gently fold into the mascarpone cream using a spatula.",
+      "Quickly dip ladyfinger biscuits into cooled espresso coffee and arrange a single layer in a serving dish.",
+      "Spread half the cream, add another layer of soaked biscuits, top with remaining cream, chill for 4 hours, and dust with cocoa powder."
+    ]
+  },
+  {
+    "Id": "r-6",
+    "DisplayName": "Tomato and Basil Bruschetta",
+    "Kind": "nocook",
+    "Cuisine": "Italian",
+    "TotalTimeMinutes": 15,
+    "Servings": 4,
+    "Difficulty": 0,
+    "PrepTimeMinutes": 15,
+    "CookTimeMinutes": 0,
+    "RequiresChilling": false,
+    "EstimatedCost": 9.5,
+    "Nutrition": {
+      "Calories": 210,
+      "ProteinGrams": 5,
+      "CarbsGrams": 28,
+      "FatGrams": 8
+    },
+    "DietTags": 3,
+    "PhotoPath": "bruschetta.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "Ciabatta Bread",
+        "Quantity": 4,
+        "Unit": 2,
+        "PricePerUnit": 0.5,
+        "CaloriesPer100g": 260
+      },
+      {
+        "Name": "Ripe Tomatoes",
+        "Quantity": 4,
+        "Unit": 2,
+        "PricePerUnit": 0.4,
+        "CaloriesPer100g": 20
+      },
+      {
+        "Name": "Garlic",
+        "Quantity": 2,
+        "Unit": 2,
+        "PricePerUnit": 0.2,
+        "CaloriesPer100g": 140
+      },
+      {
+        "Name": "Extra Virgin Olive Oil",
+        "Quantity": 30,
+        "Unit": 1,
+        "PricePerUnit": 0.03,
+        "CaloriesPer100g": 880
+      },
+      {
+        "Name": "Fresh Basil",
+        "Quantity": 10,
+        "Unit": 0,
+        "PricePerUnit": 0.08,
+        "CaloriesPer100g": 25
+      }
+    ],
+    "Steps": [
+      "Dice ripe tomatoes finely, drain excess juice, and toss with torn basil, extra virgin olive oil, and sea salt.",
+      "Toast ciabatta slices over a grill or in a pan until golden and crisp.",
+      "Rub the warm toasted bread surfaces with a halved garlic clove.",
+      "Spoon the seasoned tomato mixture generously onto each slice and serve immediately."
+    ]
+  },
+  {
+    "Id": "r-7",
+    "DisplayName": "Spicy Penne all'Arrabbiata",
+    "Kind": "stovetop",
+    "Cuisine": "Italian",
+    "TotalTimeMinutes": 20,
+    "Servings": 4,
+    "Difficulty": 0,
+    "PrepTimeMinutes": 5,
+    "CookTimeMinutes": 15,
+    "HeatLevel": "Medium",
+    "EstimatedCost": 11.0,
+    "Nutrition": {
+      "Calories": 420,
+      "ProteinGrams": 12,
+      "CarbsGrams": 76,
+      "FatGrams": 7
+    },
+    "DietTags": 3,
+    "PhotoPath": "penne-arrabbiata.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "Penne Rigate",
+        "Quantity": 400,
+        "Unit": 0,
+        "PricePerUnit": 0.012,
+        "CaloriesPer100g": 350
+      },
+      {
+        "Name": "Canned Tomatoes",
+        "Quantity": 400,
+        "Unit": 0,
+        "PricePerUnit": 0.008,
+        "CaloriesPer100g": 30
+      },
+      {
+        "Name": "Garlic",
+        "Quantity": 3,
+        "Unit": 2,
+        "PricePerUnit": 0.2,
+        "CaloriesPer100g": 140
+      },
+      {
+        "Name": "Chili Pepper",
+        "Quantity": 2,
+        "Unit": 2,
+        "PricePerUnit": 0.3,
+        "CaloriesPer100g": 40
+      },
+      {
+        "Name": "Olive Oil",
+        "Quantity": 30,
+        "Unit": 1,
+        "PricePerUnit": 0.03,
+        "CaloriesPer100g": 880
+      },
+      {
+        "Name": "Fresh Parsley",
+        "Quantity": 15,
+        "Unit": 0,
+        "PricePerUnit": 0.05,
+        "CaloriesPer100g": 35
+      }
+    ],
+    "Steps": [
+      "Boil penne pasta in salted water until firm to the bite (al dente).",
+      "Heat olive oil in a skillet and gently fry sliced garlic and chopped red chili peppers for 1 minute.",
+      "Add crushed tomatoes and simmer on medium heat for 12-14 minutes until thickened.",
+      "Drain the pasta and toss directly into the spicy sauce over high heat with freshly chopped parsley."
+    ]
+  },
+  {
+    "Id": "r-8",
+    "DisplayName": "Osso Buco alla Milanese",
+    "Kind": "stovetop",
+    "Cuisine": "Italian",
+    "TotalTimeMinutes": 120,
+    "Servings": 4,
+    "Difficulty": 2,
+    "PrepTimeMinutes": 20,
+    "CookTimeMinutes": 100,
+    "HeatLevel": "Low",
+    "EstimatedCost": 35.0,
+    "Nutrition": {
+      "Calories": 610,
+      "ProteinGrams": 52,
+      "CarbsGrams": 12,
+      "FatGrams": 36
+    },
+    "DietTags": 0,
+    "PhotoPath": "osso-buco.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "Veal Shanks",
+        "Quantity": 4,
+        "Unit": 2,
+        "PricePerUnit": 6.5,
+        "CaloriesPer100g": 180
+      },
+      {
+        "Name": "Onion",
+        "Quantity": 1,
+        "Unit": 2,
+        "PricePerUnit": 0.3,
+        "CaloriesPer100g": 40
+      },
+      {
+        "Name": "Carrots",
+        "Quantity": 2,
+        "Unit": 2,
+        "PricePerUnit": 0.2,
+        "CaloriesPer100g": 40
+      },
+      {
+        "Name": "Celery",
+        "Quantity": 2,
+        "Unit": 2,
+        "PricePerUnit": 0.3,
+        "CaloriesPer100g": 15
+      },
+      {
+        "Name": "White Wine",
+        "Quantity": 150,
+        "Unit": 1,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 85
+      },
+      {
+        "Name": "Beef Stock",
+        "Quantity": 400,
+        "Unit": 1,
+        "PricePerUnit": 0.005,
+        "CaloriesPer100g": 20
+      }
+    ],
+    "Steps": [
+      "Dredge veal shanks lightly in flour and sear in butter and olive oil until deeply browned on both sides.",
+      "Remove meat and sauté diced onion, carrots, and celery until softened.",
+      "Deglaze the pan with dry white wine and cook until alcohol evaporates.",
+      "Return veal shanks, pour in rich beef broth, cover tightly, and braise on low heat for 1.5 to 2 hours until meltingly tender."
+    ]
+  },
+  {
+    "Id": "r-9",
+    "DisplayName": "Focaccia with Tomatoes and Olives",
+    "Kind": "baked",
+    "Cuisine": "Italian",
+    "TotalTimeMinutes": 50,
+    "Servings": 6,
+    "Difficulty": 1,
+    "PrepTimeMinutes": 20,
+    "CookTimeMinutes": 30,
+    "OvenTemperature": 220,
+    "EstimatedCost": 12.0,
+    "Nutrition": {
+      "Calories": 360,
+      "ProteinGrams": 8,
+      "CarbsGrams": 52,
+      "FatGrams": 13
+    },
+    "DietTags": 3,
+    "PhotoPath": "focaccia.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "Bread Flour",
+        "Quantity": 400,
+        "Unit": 0,
+        "PricePerUnit": 0.005,
+        "CaloriesPer100g": 360
+      },
+      {
+        "Name": "Semolina Flour",
+        "Quantity": 100,
+        "Unit": 0,
+        "PricePerUnit": 0.008,
+        "CaloriesPer100g": 360
+      },
+      {
+        "Name": "Cherry Tomatoes",
+        "Quantity": 15,
+        "Unit": 2,
+        "PricePerUnit": 0.15,
+        "CaloriesPer100g": 20
+      },
+      {
+        "Name": "Black Olives",
+        "Quantity": 80,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 115
+      },
+      {
+        "Name": "Olive Oil",
+        "Quantity": 60,
+        "Unit": 1,
+        "PricePerUnit": 0.03,
+        "CaloriesPer100g": 880
+      },
+      {
+        "Name": "Dried Oregano",
+        "Quantity": 5,
+        "Unit": 0,
+        "PricePerUnit": 0.04,
+        "CaloriesPer100g": 260
+      }
+    ],
+    "Steps": [
+      "Knead a hydrated dough from flour, semolina, yeast, and warm water; let rise until doubled in size.",
+      "Pour olive oil into a round baking pan and stretch the dough out using fingertips to create dimples.",
+      "Crush cherry tomatoes by hand over the surface and press whole black olives into the dough.",
+      "Sprinkle dried oregano, coarse sea salt, and drizzle more olive oil.",
+      "Bake at 220°C for 25-30 minutes until crispy on the exterior and soft and airy inside."
+    ]
+  },
+  {
+    "Id": "r-10",
+    "DisplayName": "Fresh Caprese Salad",
+    "Kind": "nocook",
+    "Cuisine": "Italian",
+    "TotalTimeMinutes": 10,
+    "Servings": 2,
+    "Difficulty": 0,
+    "PrepTimeMinutes": 10,
+    "CookTimeMinutes": 0,
+    "RequiresChilling": false,
+    "EstimatedCost": 11.5,
+    "Nutrition": {
+      "Calories": 310,
+      "ProteinGrams": 14,
+      "CarbsGrams": 6,
+      "FatGrams": 25
+    },
+    "DietTags": 5,
+    "PhotoPath": "salata-caprese.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Mozzarella di Bufala",
+        "Quantity": 200,
+        "Unit": 0,
+        "PricePerUnit": 0.035,
+        "CaloriesPer100g": 280
+      },
+      {
+        "Name": "Heirloom Tomatoes",
+        "Quantity": 3,
+        "Unit": 2,
+        "PricePerUnit": 0.8,
+        "CaloriesPer100g": 20
+      },
+      {
+        "Name": "Fresh Basil Leaves",
+        "Quantity": 15,
+        "Unit": 0,
+        "PricePerUnit": 0.08,
+        "CaloriesPer100g": 25
+      },
+      {
+        "Name": "Extra Virgin Olive Oil",
+        "Quantity": 25,
+        "Unit": 1,
+        "PricePerUnit": 0.03,
+        "CaloriesPer100g": 880
+      },
+      {
+        "Name": "Balsamic Glaze",
+        "Quantity": 10,
+        "Unit": 1,
+        "PricePerUnit": 0.04,
+        "CaloriesPer100g": 160
+      }
+    ],
+    "Steps": [
+      "Slice ripe tomatoes and fresh buffalo mozzarella into 8mm thick rounds.",
+      "Arrange them alternately on a serving platter, slightly overlapping each slice.",
+      "Tuck fresh basil leaves between the tomato and cheese slices.",
+      "Season with flaky sea salt, freshly cracked black pepper, extra virgin olive oil, and a light drizzle of balsamic glaze."
+    ]
+  },
+  {
+    "Id": "r-11",
+    "DisplayName": "Hearty Vegetable Minestrone",
+    "Kind": "stovetop",
+    "Cuisine": "Italian",
+    "TotalTimeMinutes": 45,
+    "Servings": 6,
+    "Difficulty": 0,
+    "PrepTimeMinutes": 15,
+    "CookTimeMinutes": 30,
+    "HeatLevel": "Medium",
+    "EstimatedCost": 13.0,
+    "Nutrition": {
+      "Calories": 240,
+      "ProteinGrams": 9,
+      "CarbsGrams": 38,
+      "FatGrams": 5
+    },
+    "DietTags": 3,
+    "PhotoPath": "minestrone.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "Zucchini",
+        "Quantity": 2,
+        "Unit": 2,
+        "PricePerUnit": 0.4,
+        "CaloriesPer100g": 17
+      },
+      {
+        "Name": "Carrots",
+        "Quantity": 2,
+        "Unit": 2,
+        "PricePerUnit": 0.2,
+        "CaloriesPer100g": 40
+      },
+      {
+        "Name": "Cannellini Beans",
+        "Quantity": 240,
+        "Unit": 0,
+        "PricePerUnit": 0.008,
+        "CaloriesPer100g": 85
+      },
+      {
+        "Name": "Diced Tomatoes",
+        "Quantity": 400,
+        "Unit": 0,
+        "PricePerUnit": 0.007,
+        "CaloriesPer100g": 25
+      },
+      {
+        "Name": "Small Pasta Ditalini",
+        "Quantity": 150,
+        "Unit": 0,
+        "PricePerUnit": 0.01,
+        "CaloriesPer100g": 350
+      },
+      {
+        "Name": "Vegetable Broth",
+        "Quantity": 1200,
+        "Unit": 1,
+        "PricePerUnit": 0.002,
+        "CaloriesPer100g": 15
+      }
+    ],
+    "Steps": [
+      "Dice all fresh vegetables into uniform small cubes.",
+      "Sauté onion, carrot, and celery in olive oil inside a large pot until fragrant.",
+      "Add zucchini, diced canned tomatoes, and vegetable broth; simmer on medium heat for 20 minutes.",
+      "Add cannellini beans and small ditalini pasta; cook until pasta is al dente.",
+      "Serve hot with a swirl of extra virgin olive oil and freshly grated Parmesan."
+    ]
+  },
+  {
+    "Id": "r-12",
+    "DisplayName": "Potato Gnocchi with Basil Pesto",
+    "Kind": "stovetop",
+    "Cuisine": "Italian",
+    "TotalTimeMinutes": 20,
+    "Servings": 4,
+    "Difficulty": 0,
+    "PrepTimeMinutes": 10,
+    "CookTimeMinutes": 10,
+    "HeatLevel": "Medium",
+    "EstimatedCost": 15.0,
+    "Nutrition": {
+      "Calories": 490,
+      "ProteinGrams": 11,
+      "CarbsGrams": 65,
+      "FatGrams": 21
+    },
+    "DietTags": 1,
+    "PhotoPath": "gnocchi-pesto.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "Potato Gnocchi",
+        "Quantity": 500,
+        "Unit": 0,
+        "PricePerUnit": 0.012,
+        "CaloriesPer100g": 180
+      },
+      {
+        "Name": "Fresh Basil",
+        "Quantity": 50,
+        "Unit": 0,
+        "PricePerUnit": 0.06,
+        "CaloriesPer100g": 25
+      },
+      {
+        "Name": "Pine Nuts",
+        "Quantity": 30,
+        "Unit": 0,
+        "PricePerUnit": 0.09,
+        "CaloriesPer100g": 670
+      },
+      {
+        "Name": "Parmigiano Reggiano",
+        "Quantity": 50,
+        "Unit": 0,
+        "PricePerUnit": 0.035,
+        "CaloriesPer100g": 430
+      },
+      {
+        "Name": "Garlic",
+        "Quantity": 1,
+        "Unit": 2,
+        "PricePerUnit": 0.2,
+        "CaloriesPer100g": 140
+      },
+      {
+        "Name": "Olive Oil",
+        "Quantity": 60,
+        "Unit": 1,
+        "PricePerUnit": 0.03,
+        "CaloriesPer100g": 880
+      }
+    ],
+    "Steps": [
+      "In a mortar or food processor, blend fresh basil, pine nuts, garlic, Parmesan, and olive oil into a vibrant green pesto.",
+      "Cook potato gnocchi in boiling salted water; when they float to the surface (2-3 minutes), lift them out.",
+      "Place the gnocchi into a warm bowl and add the fresh pesto.",
+      "Add 2 tablespoons of warm pasta water to loosen the sauce, tossing gently to coat without breaking the gnocchi."
+    ]
+  },
+  {
+    "Id": "r-13",
+    "DisplayName": "Tacos al Pastor with Pineapple",
+    "Kind": "stovetop",
+    "Cuisine": "Mexican",
+    "TotalTimeMinutes": 45,
+    "Servings": 4,
+    "Difficulty": 2,
+    "PrepTimeMinutes": 25,
+    "CookTimeMinutes": 20,
+    "HeatLevel": "High",
+    "EstimatedCost": 22.0,
+    "Nutrition": {
+      "Calories": 560,
+      "ProteinGrams": 34,
+      "CarbsGrams": 46,
+      "FatGrams": 24
+    },
+    "DietTags": 4,
+    "PhotoPath": "tacos-al-pastor.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Pork Shoulder",
+        "Quantity": 500,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 220
+      },
+      {
+        "Name": "Corn Tortillas",
+        "Quantity": 12,
+        "Unit": 2,
+        "PricePerUnit": 0.2,
+        "CaloriesPer100g": 210
+      },
+      {
+        "Name": "Fresh Pineapple",
+        "Quantity": 200,
+        "Unit": 0,
+        "PricePerUnit": 0.01,
+        "CaloriesPer100g": 50
+      },
+      {
+        "Name": "Red Onion",
+        "Quantity": 1,
+        "Unit": 2,
+        "PricePerUnit": 0.3,
+        "CaloriesPer100g": 40
+      },
+      {
+        "Name": "Coriander / Cilantro",
+        "Quantity": 20,
+        "Unit": 0,
+        "PricePerUnit": 0.05,
+        "CaloriesPer100g": 25
+      },
+      {
+        "Name": "Limes",
+        "Quantity": 2,
+        "Unit": 2,
+        "PricePerUnit": 0.4,
+        "CaloriesPer100g": 30
+      }
+    ],
+    "Steps": [
+      "Marinate thinly sliced pork shoulder in chili paste, cumin, garlic, oregano, and vinegar.",
+      "Sear the meat on a smoking-hot cast iron skillet until caramelized and slightly charred at the edges.",
+      "Sear pineapple slices on the same hot skillet until nicely caramelized.",
+      "Warm corn tortillas on a dry griddle until soft and fragrant.",
+      "Assemble tacos with seasoned pork, roasted pineapple pieces, finely chopped red onion, fresh cilantro, and lime juice."
+    ]
+  },
+  {
+    "Id": "r-14",
+    "DisplayName": "Traditional Fresh Guacamole",
+    "Kind": "nocook",
+    "Cuisine": "Mexican",
+    "TotalTimeMinutes": 12,
+    "Servings": 4,
+    "Difficulty": 0,
+    "PrepTimeMinutes": 12,
+    "CookTimeMinutes": 0,
+    "RequiresChilling": false,
+    "EstimatedCost": 12.0,
+    "Nutrition": {
+      "Calories": 240,
+      "ProteinGrams": 3,
+      "CarbsGrams": 14,
+      "FatGrams": 21
+    },
+    "DietTags": 7,
+    "PhotoPath": "guacamole.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Ripe Avocados",
+        "Quantity": 3,
+        "Unit": 2,
+        "PricePerUnit": 1.2,
+        "CaloriesPer100g": 160
+      },
+      {
+        "Name": "Lime",
+        "Quantity": 1,
+        "Unit": 2,
+        "PricePerUnit": 0.4,
+        "CaloriesPer100g": 30
+      },
+      {
+        "Name": "White Onion",
+        "Quantity": 0.5,
+        "Unit": 2,
+        "PricePerUnit": 0.2,
+        "CaloriesPer100g": 40
+      },
+      {
+        "Name": "Jalapeno Pepper",
+        "Quantity": 1,
+        "Unit": 2,
+        "PricePerUnit": 0.3,
+        "CaloriesPer100g": 30
+      },
+      {
+        "Name": "Fresh Cilantro",
+        "Quantity": 15,
+        "Unit": 0,
+        "PricePerUnit": 0.05,
+        "CaloriesPer100g": 25
+      },
+      {
+        "Name": "Tortilla Chips",
+        "Quantity": 200,
+        "Unit": 0,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 490
+      }
+    ],
+    "Steps": [
+      "Cut ripe avocados in half, remove pits, and mash coarsely with a fork in a bowl, leaving small chunks.",
+      "Finely mince white onion and seeded jalapeño pepper.",
+      "Stir in freshly squeezed lime juice to brighten flavor and prevent browning.",
+      "Fold in chopped fresh cilantro leaves and season with sea salt.",
+      "Serve immediately with crispy salted corn tortilla chips."
+    ]
+  },
+  {
+    "Id": "r-15",
+    "DisplayName": "Green Chicken Enchiladas",
+    "Kind": "baked",
+    "Cuisine": "Mexican",
+    "TotalTimeMinutes": 45,
+    "Servings": 4,
+    "Difficulty": 1,
+    "PrepTimeMinutes": 20,
+    "CookTimeMinutes": 25,
+    "OvenTemperature": 200,
+    "EstimatedCost": 18.0,
+    "Nutrition": {
+      "Calories": 580,
+      "ProteinGrams": 36,
+      "CarbsGrams": 48,
+      "FatGrams": 26
+    },
+    "DietTags": 4,
+    "PhotoPath": "enchiladas.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "Shredded Cooked Chicken",
+        "Quantity": 400,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 165
+      },
+      {
+        "Name": "Corn Tortillas",
+        "Quantity": 8,
+        "Unit": 2,
+        "PricePerUnit": 0.2,
+        "CaloriesPer100g": 210
+      },
+      {
+        "Name": "Salsa Verde",
+        "Quantity": 400,
+        "Unit": 0,
+        "PricePerUnit": 0.012,
+        "CaloriesPer100g": 40
+      },
+      {
+        "Name": "Sour Cream",
+        "Quantity": 150,
+        "Unit": 0,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 210
+      },
+      {
+        "Name": "Cheddar Cheese",
+        "Quantity": 150,
+        "Unit": 0,
+        "PricePerUnit": 0.025,
+        "CaloriesPer100g": 400
+      }
+    ],
+    "Steps": [
+      "Briefly dip corn tortillas in warm oil for a few seconds to make them pliable without breaking.",
+      "Fill each tortilla with shredded cooked chicken and a spoonful of salsa verde, then roll up tightly.",
+      "Arrange the rolled enchiladas seam-side down in a baking dish coated with green salsa.",
+      "Pour remaining salsa verde over top and scatter with shredded cheese.",
+      "Bake at 200°C for 20-25 minutes until cheese is melted and bubbling; drizzle with sour cream."
+    ]
+  },
+  {
+    "Id": "r-16",
+    "DisplayName": "Chicken & Bell Pepper Quesadillas",
+    "Kind": "stovetop",
+    "Cuisine": "Mexican",
+    "TotalTimeMinutes": 20,
+    "Servings": 2,
+    "Difficulty": 0,
+    "PrepTimeMinutes": 10,
+    "CookTimeMinutes": 10,
+    "HeatLevel": "Medium",
+    "EstimatedCost": 12.0,
+    "Nutrition": {
+      "Calories": 520,
+      "ProteinGrams": 32,
+      "CarbsGrams": 44,
+      "FatGrams": 23
+    },
+    "DietTags": 0,
+    "PhotoPath": "quesadillas.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "Flour Tortillas",
+        "Quantity": 4,
+        "Unit": 2,
+        "PricePerUnit": 0.3,
+        "CaloriesPer100g": 290
+      },
+      {
+        "Name": "Chicken Breast",
+        "Quantity": 250,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 165
+      },
+      {
+        "Name": "Bell Pepper",
+        "Quantity": 1,
+        "Unit": 2,
+        "PricePerUnit": 0.5,
+        "CaloriesPer100g": 30
+      },
+      {
+        "Name": "Grated Monterey Jack",
+        "Quantity": 150,
+        "Unit": 0,
+        "PricePerUnit": 0.025,
+        "CaloriesPer100g": 370
+      },
+      {
+        "Name": "Taco Seasoning",
+        "Quantity": 15,
+        "Unit": 0,
+        "PricePerUnit": 0.05,
+        "CaloriesPer100g": 300
+      }
+    ],
+    "Steps": [
+      "Slice chicken breast and bell peppers into thin strips and sear in a pan with taco seasoning until fully cooked.",
+      "Place a flour tortilla in a large dry skillet over medium heat.",
+      "Cover one half with shredded cheese, warm chicken-pepper filling, and an extra pinch of cheese.",
+      "Fold tortilla over into a half-moon shape and press down gently; cook 2-3 minutes per side until golden and cheese is melted.",
+      "Cut into wedges and serve warm with guacamole and salsa."
+    ]
+  },
+  {
+    "Id": "r-17",
+    "DisplayName": "Huevos Rancheros",
+    "Kind": "stovetop",
+    "Cuisine": "Mexican",
+    "TotalTimeMinutes": 20,
+    "Servings": 2,
+    "Difficulty": 0,
+    "PrepTimeMinutes": 5,
+    "CookTimeMinutes": 15,
+    "HeatLevel": "Medium",
+    "EstimatedCost": 8.0,
+    "Nutrition": {
+      "Calories": 380,
+      "ProteinGrams": 18,
+      "CarbsGrams": 35,
+      "FatGrams": 19
+    },
+    "DietTags": 5,
+    "PhotoPath": "huevos-rancheros.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "Corn Tortillas",
+        "Quantity": 4,
+        "Unit": 2,
+        "PricePerUnit": 0.2,
+        "CaloriesPer100g": 210
+      },
+      {
+        "Name": "Eggs",
+        "Quantity": 4,
+        "Unit": 2,
+        "PricePerUnit": 0.5,
+        "CaloriesPer100g": 140
+      },
+      {
+        "Name": "Black Beans",
+        "Quantity": 200,
+        "Unit": 0,
+        "PricePerUnit": 0.008,
+        "CaloriesPer100g": 90
+      },
+      {
+        "Name": "Ranchero Salsa",
+        "Quantity": 150,
+        "Unit": 0,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 35
+      },
+      {
+        "Name": "Avocado",
+        "Quantity": 1,
+        "Unit": 2,
+        "PricePerUnit": 1.2,
+        "CaloriesPer100g": 160
+      }
+    ],
+    "Steps": [
+      "Lightly fry corn tortillas in oil until warm and pliable, then place onto serving plates.",
+      "Warm refried black beans and spread a generous layer across each tortilla.",
+      "Fry fresh eggs sunny-side up in a skillet, keeping the yolks runny and velvety.",
+      "Slide a fried egg onto each tortilla, top with warm ranchero salsa, diced avocado, and fresh cilantro."
+    ]
+  },
+  {
+    "Id": "r-18",
+    "DisplayName": "Pork Pozole Rojo",
+    "Kind": "stovetop",
+    "Cuisine": "Mexican",
+    "TotalTimeMinutes": 90,
+    "Servings": 6,
+    "Difficulty": 2,
+    "PrepTimeMinutes": 20,
+    "CookTimeMinutes": 70,
+    "HeatLevel": "Medium",
+    "EstimatedCost": 24.0,
+    "Nutrition": {
+      "Calories": 480,
+      "ProteinGrams": 38,
+      "CarbsGrams": 40,
+      "FatGrams": 18
+    },
+    "DietTags": 4,
+    "PhotoPath": "pozole-rojo.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "Pork Shoulder",
+        "Quantity": 600,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 220
+      },
+      {
+        "Name": "White Hominy Corn",
+        "Quantity": 500,
+        "Unit": 0,
+        "PricePerUnit": 0.008,
+        "CaloriesPer100g": 120
+      },
+      {
+        "Name": "Ancho Chiles",
+        "Quantity": 3,
+        "Unit": 2,
+        "PricePerUnit": 0.5,
+        "CaloriesPer100g": 280
+      },
+      {
+        "Name": "Garlic Cloves",
+        "Quantity": 5,
+        "Unit": 2,
+        "PricePerUnit": 0.1,
+        "CaloriesPer100g": 140
+      },
+      {
+        "Name": "Shredded Cabbage",
+        "Quantity": 150,
+        "Unit": 0,
+        "PricePerUnit": 0.004,
+        "CaloriesPer100g": 25
+      },
+      {
+        "Name": "Radishes",
+        "Quantity": 5,
+        "Unit": 2,
+        "PricePerUnit": 0.2,
+        "CaloriesPer100g": 16
+      }
+    ],
+    "Steps": [
+      "Simmer pork shoulder chunks in a large pot of water with onion and garlic for 1 hour until tender.",
+      "Soak dried ancho chilies in hot water, then blend with garlic, cumin, and broth into a smooth red paste.",
+      "Strain the red chili purée into the simmering broth and add white hominy corn kernels.",
+      "Simmer for another 20-30 minutes until meat is tender and soup is fragrant and rich.",
+      "Ladle into deep bowls and serve with shredded cabbage, sliced radishes, oregano, and lime wedges."
+    ]
+  },
+  {
+    "Id": "r-19",
+    "DisplayName": "Fresh Pico de Gallo Salsa",
+    "Kind": "nocook",
+    "Cuisine": "Mexican",
+    "TotalTimeMinutes": 10,
+    "Servings": 4,
+    "Difficulty": 0,
+    "PrepTimeMinutes": 10,
+    "CookTimeMinutes": 0,
+    "RequiresChilling": false,
+    "EstimatedCost": 6.5,
+    "Nutrition": {
+      "Calories": 45,
+      "ProteinGrams": 1,
+      "CarbsGrams": 9,
+      "FatGrams": 0
+    },
+    "DietTags": 7,
+    "PhotoPath": "pico-de-gallo.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "Firm Tomatoes",
+        "Quantity": 4,
+        "Unit": 2,
+        "PricePerUnit": 0.4,
+        "CaloriesPer100g": 20
+      },
+      {
+        "Name": "White Onion",
+        "Quantity": 1,
+        "Unit": 2,
+        "PricePerUnit": 0.3,
+        "CaloriesPer100g": 40
+      },
+      {
+        "Name": "Jalapeno",
+        "Quantity": 1,
+        "Unit": 2,
+        "PricePerUnit": 0.3,
+        "CaloriesPer100g": 30
+      },
+      {
+        "Name": "Fresh Cilantro",
+        "Quantity": 20,
+        "Unit": 0,
+        "PricePerUnit": 0.05,
+        "CaloriesPer100g": 25
+      },
+      {
+        "Name": "Lime Juice",
+        "Quantity": 25,
+        "Unit": 1,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 25
+      }
+    ],
+    "Steps": [
+      "Dice firm ripe tomatoes finely and discard excess seeds and juice.",
+      "Mince white onion, jalapeño chili, and fresh cilantro leaves.",
+      "Combine all ingredients in a glass bowl.",
+      "Squeeze fresh lime juice over the mixture and toss with coarse sea salt.",
+      "Let stand for 10 minutes before serving to allow flavors to meld."
+    ]
+  },
+  {
+    "Id": "r-20",
+    "DisplayName": "Cinnamon Sugar Churros with Chocolate",
+    "Kind": "stovetop",
+    "Cuisine": "Mexican",
+    "TotalTimeMinutes": 35,
+    "Servings": 4,
+    "Difficulty": 1,
+    "PrepTimeMinutes": 20,
+    "CookTimeMinutes": 15,
+    "HeatLevel": "Medium",
+    "EstimatedCost": 9.0,
+    "Nutrition": {
+      "Calories": 480,
+      "ProteinGrams": 6,
+      "CarbsGrams": 64,
+      "FatGrams": 22
+    },
+    "DietTags": 1,
+    "PhotoPath": "churros.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Flour",
+        "Quantity": 200,
+        "Unit": 0,
+        "PricePerUnit": 0.005,
+        "CaloriesPer100g": 360
+      },
+      {
+        "Name": "Butter",
+        "Quantity": 50,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 720
+      },
+      {
+        "Name": "Eggs",
+        "Quantity": 2,
+        "Unit": 2,
+        "PricePerUnit": 0.5,
+        "CaloriesPer100g": 140
+      },
+      {
+        "Name": "Sugar",
+        "Quantity": 100,
+        "Unit": 0,
+        "PricePerUnit": 0.005,
+        "CaloriesPer100g": 400
+      },
+      {
+        "Name": "Cinnamon",
+        "Quantity": 10,
+        "Unit": 0,
+        "PricePerUnit": 0.04,
+        "CaloriesPer100g": 250
+      },
+      {
+        "Name": "Dark Chocolate",
+        "Quantity": 100,
+        "Unit": 0,
+        "PricePerUnit": 0.025,
+        "CaloriesPer100g": 540
+      }
+    ],
+    "Steps": [
+      "Bring water, butter, and a pinch of salt to a boil; stir in flour all at once until a smooth dough pulls away from the pot.",
+      "Let cool 5 minutes, then beat in eggs one at a time until glossy.",
+      "Transfer dough to a piping bag fitted with a large star nozzle.",
+      "Pipe ribbons of dough directly into hot oil (180°C) and fry until golden brown and crispy.",
+      "Roll warm churros in cinnamon-sugar mixture and serve with melted dark chocolate dip."
+    ]
+  },
+  {
+    "Id": "r-21",
+    "DisplayName": "Boeuf Bourguignon (Beef in Red Wine)",
+    "Kind": "stovetop",
+    "Cuisine": "French",
+    "TotalTimeMinutes": 150,
+    "Servings": 6,
+    "Difficulty": 2,
+    "PrepTimeMinutes": 30,
+    "CookTimeMinutes": 120,
+    "HeatLevel": "Low",
+    "EstimatedCost": 36.0,
+    "Nutrition": {
+      "Calories": 650,
+      "ProteinGrams": 48,
+      "CarbsGrams": 18,
+      "FatGrams": 38
+    },
+    "DietTags": 0,
+    "PhotoPath": "boeuf-bourguignon.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Beef Chuck",
+        "Quantity": 800,
+        "Unit": 0,
+        "PricePerUnit": 0.025,
+        "CaloriesPer100g": 250
+      },
+      {
+        "Name": "Bacon / Lardons",
+        "Quantity": 150,
+        "Unit": 0,
+        "PricePerUnit": 0.03,
+        "CaloriesPer100g": 450
+      },
+      {
+        "Name": "Red Wine Pinot Noir",
+        "Quantity": 500,
+        "Unit": 1,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 85
+      },
+      {
+        "Name": "Beef Stock",
+        "Quantity": 400,
+        "Unit": 1,
+        "PricePerUnit": 0.005,
+        "CaloriesPer100g": 20
+      },
+      {
+        "Name": "Carrots",
+        "Quantity": 3,
+        "Unit": 2,
+        "PricePerUnit": 0.2,
+        "CaloriesPer100g": 40
+      },
+      {
+        "Name": "Champignon Mushrooms",
+        "Quantity": 250,
+        "Unit": 0,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 22
+      },
+      {
+        "Name": "Pearl Onions",
+        "Quantity": 150,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 40
+      }
+    ],
+    "Steps": [
+      "Fry diced bacon in a heavy Dutch oven until crisp, then set bacon aside.",
+      "Sear beef chunks in the rendered bacon fat over high heat until deeply browned on all sides.",
+      "Add sliced carrots and onions, then pour in French Pinot Noir wine and beef stock.",
+      "Simmer covered on low heat for 2 hours until the beef is meltingly tender.",
+      "Add separately sautéed mushrooms and pearl onions during the final 20 minutes of cooking."
+    ]
+  },
+  {
+    "Id": "r-22",
+    "DisplayName": "Traditional Provençal Ratatouille",
+    "Kind": "baked",
+    "Cuisine": "French",
+    "TotalTimeMinutes": 60,
+    "Servings": 4,
+    "Difficulty": 1,
+    "PrepTimeMinutes": 25,
+    "CookTimeMinutes": 35,
+    "OvenTemperature": 190,
+    "EstimatedCost": 16.0,
+    "Nutrition": {
+      "Calories": 220,
+      "ProteinGrams": 5,
+      "CarbsGrams": 24,
+      "FatGrams": 12
+    },
+    "DietTags": 7,
+    "PhotoPath": "ratatouille.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "Eggplant",
+        "Quantity": 1,
+        "Unit": 2,
+        "PricePerUnit": 1.2,
+        "CaloriesPer100g": 25
+      },
+      {
+        "Name": "Zucchini",
+        "Quantity": 2,
+        "Unit": 2,
+        "PricePerUnit": 0.5,
+        "CaloriesPer100g": 17
+      },
+      {
+        "Name": "Roma Tomatoes",
+        "Quantity": 4,
+        "Unit": 2,
+        "PricePerUnit": 0.4,
+        "CaloriesPer100g": 20
+      },
+      {
+        "Name": "Bell Pepper Coulis",
+        "Quantity": 250,
+        "Unit": 0,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 45
+      },
+      {
+        "Name": "Herbes de Provence",
+        "Quantity": 10,
+        "Unit": 0,
+        "PricePerUnit": 0.04,
+        "CaloriesPer100g": 260
+      },
+      {
+        "Name": "Olive Oil",
+        "Quantity": 40,
+        "Unit": 1,
+        "PricePerUnit": 0.03,
+        "CaloriesPer100g": 880
+      }
+    ],
+    "Steps": [
+      "Spread a layer of roasted bell pepper and tomato purée across the base of a ceramic baking dish.",
+      "Slice eggplants, zucchini, and tomatoes into thin, uniform rounds.",
+      "Arrange the vegetable slices in a tight alternating spiral from the edge to the center.",
+      "Drizzle with garlic-infused olive oil, sea salt, black pepper, and Herbes de Provence.",
+      "Cover with parchment paper and bake at 190°C for 35 minutes until vegetables are tender and slightly caramelized."
+    ]
+  },
+  {
+    "Id": "r-23",
+    "DisplayName": "French Onion Soup",
+    "Kind": "stovetop",
+    "Cuisine": "French",
+    "TotalTimeMinutes": 65,
+    "Servings": 4,
+    "Difficulty": 1,
+    "PrepTimeMinutes": 15,
+    "CookTimeMinutes": 50,
+    "HeatLevel": "Low",
+    "EstimatedCost": 15.5,
+    "Nutrition": {
+      "Calories": 390,
+      "ProteinGrams": 14,
+      "CarbsGrams": 34,
+      "FatGrams": 22
+    },
+    "DietTags": 1,
+    "PhotoPath": "french-onion-soup.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Yellow Onions",
+        "Quantity": 1000,
+        "Unit": 0,
+        "PricePerUnit": 0.003,
+        "CaloriesPer100g": 40
+      },
+      {
+        "Name": "Butter",
+        "Quantity": 50,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 720
+      },
+      {
+        "Name": "Beef or Veg Broth",
+        "Quantity": 1000,
+        "Unit": 1,
+        "PricePerUnit": 0.004,
+        "CaloriesPer100g": 20
+      },
+      {
+        "Name": "White Wine",
+        "Quantity": 100,
+        "Unit": 1,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 85
+      },
+      {
+        "Name": "French Baguette Slices",
+        "Quantity": 8,
+        "Unit": 2,
+        "PricePerUnit": 0.25,
+        "CaloriesPer100g": 270
+      },
+      {
+        "Name": "Gruyere Cheese",
+        "Quantity": 150,
+        "Unit": 0,
+        "PricePerUnit": 0.035,
+        "CaloriesPer100g": 410
+      }
+    ],
+    "Steps": [
+      "Slice onions thinly and caramelize slowly in melted butter over low heat for 40 minutes until deep brown and sweet.",
+      "Deglaze with dry white wine, scraping up all the savory browned bits from the bottom.",
+      "Pour in hot beef broth, add fresh thyme sprigs, and simmer gently for 15 minutes.",
+      "Ladle hot soup into oven-safe bowls, float toasted baguette slices on top, and pile high with grated Gruyère cheese.",
+      "Broil under the oven grill until the cheese is bubbling, bubbly, and melted."
+    ]
+  },
+  {
+    "Id": "r-24",
+    "DisplayName": "Classic Quiche Lorraine",
+    "Kind": "baked",
+    "Cuisine": "French",
+    "TotalTimeMinutes": 55,
+    "Servings": 6,
+    "Difficulty": 1,
+    "PrepTimeMinutes": 20,
+    "CookTimeMinutes": 35,
+    "OvenTemperature": 180,
+    "EstimatedCost": 17.0,
+    "Nutrition": {
+      "Calories": 480,
+      "ProteinGrams": 18,
+      "CarbsGrams": 32,
+      "FatGrams": 32
+    },
+    "DietTags": 0,
+    "PhotoPath": "quiche-lorraine.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "Shortcrust Pastry",
+        "Quantity": 1,
+        "Unit": 2,
+        "PricePerUnit": 2.5,
+        "CaloriesPer100g": 390
+      },
+      {
+        "Name": "Smoked Bacon",
+        "Quantity": 200,
+        "Unit": 0,
+        "PricePerUnit": 0.03,
+        "CaloriesPer100g": 450
+      },
+      {
+        "Name": "Eggs",
+        "Quantity": 4,
+        "Unit": 2,
+        "PricePerUnit": 0.5,
+        "CaloriesPer100g": 140
+      },
+      {
+        "Name": "Heavy Cream",
+        "Quantity": 250,
+        "Unit": 1,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 340
+      },
+      {
+        "Name": "Gruyere or Emmental",
+        "Quantity": 120,
+        "Unit": 0,
+        "PricePerUnit": 0.03,
+        "CaloriesPer100g": 380
+      },
+      {
+        "Name": "Nutmeg",
+        "Quantity": 2,
+        "Unit": 0,
+        "PricePerUnit": 0.05,
+        "CaloriesPer100g": 520
+      }
+    ],
+    "Steps": [
+      "Roll out shortcrust pastry into a tart pan, trim edges, and prick the bottom with a fork.",
+      "Fry smoked bacon lardons in a dry skillet until crisp, then drain on paper towels.",
+      "Whisk eggs with heavy cream, freshly grated nutmeg, salt, and black pepper.",
+      "Distribute the cooked bacon and grated Gruyère cheese over the crust, then pour in the egg custard.",
+      "Bake at 180°C for 30-35 minutes until the custard is set and the top is lightly golden."
+    ]
+  },
+  {
+    "Id": "r-25",
+    "DisplayName": "Classic Coq au Vin",
+    "Kind": "stovetop",
+    "Cuisine": "French",
+    "TotalTimeMinutes": 80,
+    "Servings": 4,
+    "Difficulty": 2,
+    "PrepTimeMinutes": 20,
+    "CookTimeMinutes": 60,
+    "HeatLevel": "Medium",
+    "EstimatedCost": 25.0,
+    "Nutrition": {
+      "Calories": 580,
+      "ProteinGrams": 46,
+      "CarbsGrams": 14,
+      "FatGrams": 32
+    },
+    "DietTags": 0,
+    "PhotoPath": "coq-au-vin.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "Chicken Thighs and Drumsticks",
+        "Quantity": 800,
+        "Unit": 0,
+        "PricePerUnit": 0.018,
+        "CaloriesPer100g": 210
+      },
+      {
+        "Name": "Red Wine",
+        "Quantity": 400,
+        "Unit": 1,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 85
+      },
+      {
+        "Name": "Smoked Lardons",
+        "Quantity": 120,
+        "Unit": 0,
+        "PricePerUnit": 0.03,
+        "CaloriesPer100g": 450
+      },
+      {
+        "Name": "Mushrooms",
+        "Quantity": 200,
+        "Unit": 0,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 22
+      },
+      {
+        "Name": "Garlic & Thyme",
+        "Quantity": 10,
+        "Unit": 0,
+        "PricePerUnit": 0.05,
+        "CaloriesPer100g": 120
+      }
+    ],
+    "Steps": [
+      "Brown bacon lardons until crispy, then brown chicken pieces in the rendered fat.",
+      "Add crushed garlic and fresh thyme sprigs, then pour in robust red wine.",
+      "Simmer covered over low heat for 45 minutes until chicken is tender and juicy.",
+      "Add separately browned button mushrooms and pearl onions, simmering until the sauce thickens into a glossy glaze."
+    ]
+  },
+  {
+    "Id": "r-26",
+    "DisplayName": "Croque Monsieur",
+    "Kind": "stovetop",
+    "Cuisine": "French",
+    "TotalTimeMinutes": 15,
+    "Servings": 2,
+    "Difficulty": 0,
+    "PrepTimeMinutes": 5,
+    "CookTimeMinutes": 10,
+    "HeatLevel": "Medium",
+    "EstimatedCost": 10.0,
+    "Nutrition": {
+      "Calories": 540,
+      "ProteinGrams": 24,
+      "CarbsGrams": 38,
+      "FatGrams": 32
+    },
+    "DietTags": 0,
+    "PhotoPath": "croque-monsieur.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "Brioche Bread Slices",
+        "Quantity": 4,
+        "Unit": 2,
+        "PricePerUnit": 0.4,
+        "CaloriesPer100g": 310
+      },
+      {
+        "Name": "Ham",
+        "Quantity": 4,
+        "Unit": 2,
+        "PricePerUnit": 0.5,
+        "CaloriesPer100g": 140
+      },
+      {
+        "Name": "Gruyere Cheese",
+        "Quantity": 120,
+        "Unit": 0,
+        "PricePerUnit": 0.035,
+        "CaloriesPer100g": 410
+      },
+      {
+        "Name": "Dijon Mustard",
+        "Quantity": 15,
+        "Unit": 0,
+        "PricePerUnit": 0.03,
+        "CaloriesPer100g": 90
+      },
+      {
+        "Name": "Bechamel Sauce",
+        "Quantity": 100,
+        "Unit": 0,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 160
+      }
+    ],
+    "Steps": [
+      "Spread slices of artisan bread with Dijon mustard and a layer of creamy béchamel sauce.",
+      "Layer with quality ham and grated Gruyère cheese, then close the sandwiches.",
+      "Spread another thin layer of béchamel and cheese over the top crust.",
+      "Toast in a skillet or bake under the broiler until cheese is completely melted and bubbly."
+    ]
+  },
+  {
+    "Id": "r-27",
+    "DisplayName": "Bourbon Vanilla Crème Brûlée",
+    "Kind": "baked",
+    "Cuisine": "French",
+    "TotalTimeMinutes": 50,
+    "Servings": 4,
+    "Difficulty": 1,
+    "PrepTimeMinutes": 15,
+    "CookTimeMinutes": 35,
+    "OvenTemperature": 150,
+    "EstimatedCost": 14.0,
+    "Nutrition": {
+      "Calories": 410,
+      "ProteinGrams": 5,
+      "CarbsGrams": 28,
+      "FatGrams": 32
+    },
+    "DietTags": 5,
+    "PhotoPath": "creme-brulee.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Heavy Cream 35%",
+        "Quantity": 400,
+        "Unit": 1,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 340
+      },
+      {
+        "Name": "Egg Yolks",
+        "Quantity": 5,
+        "Unit": 2,
+        "PricePerUnit": 0.4,
+        "CaloriesPer100g": 320
+      },
+      {
+        "Name": "Sugar",
+        "Quantity": 80,
+        "Unit": 0,
+        "PricePerUnit": 0.005,
+        "CaloriesPer100g": 400
+      },
+      {
+        "Name": "Vanilla Pod",
+        "Quantity": 1,
+        "Unit": 2,
+        "PricePerUnit": 2.5,
+        "CaloriesPer100g": 280
+      },
+      {
+        "Name": "Cane Sugar for Torching",
+        "Quantity": 30,
+        "Unit": 0,
+        "PricePerUnit": 0.01,
+        "CaloriesPer100g": 400
+      }
+    ],
+    "Steps": [
+      "Heat heavy cream with a split vanilla bean and scraped seeds over low heat until hot.",
+      "Whisk egg yolks with sugar until pale, then slowly pour in the warm cream while whisking constantly.",
+      "Strain the custard into ramekins and bake in a hot water bath (bain-marie) at 150°C for 35 minutes.",
+      "Chill thoroughly in the refrigerator for at least 4 hours.",
+      "Sprinkle raw cane sugar over the surface and caramelize with a kitchen torch until a glassy, crackly crust forms."
+    ]
+  },
+  {
+    "Id": "r-28",
+    "DisplayName": "Classic Niçoise Salad",
+    "Kind": "nocook",
+    "Cuisine": "French",
+    "TotalTimeMinutes": 20,
+    "Servings": 2,
+    "Difficulty": 0,
+    "PrepTimeMinutes": 20,
+    "CookTimeMinutes": 0,
+    "RequiresChilling": false,
+    "EstimatedCost": 16.0,
+    "Nutrition": {
+      "Calories": 420,
+      "ProteinGrams": 32,
+      "CarbsGrams": 18,
+      "FatGrams": 24
+    },
+    "DietTags": 4,
+    "PhotoPath": "salade-nicoise.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "Canned Tuna in Olive Oil",
+        "Quantity": 200,
+        "Unit": 0,
+        "PricePerUnit": 0.025,
+        "CaloriesPer100g": 190
+      },
+      {
+        "Name": "Boiled Eggs",
+        "Quantity": 2,
+        "Unit": 2,
+        "PricePerUnit": 0.5,
+        "CaloriesPer100g": 140
+      },
+      {
+        "Name": "Green Beans Blanched",
+        "Quantity": 100,
+        "Unit": 0,
+        "PricePerUnit": 0.01,
+        "CaloriesPer100g": 30
+      },
+      {
+        "Name": "Nicoise Black Olives",
+        "Quantity": 40,
+        "Unit": 0,
+        "PricePerUnit": 0.03,
+        "CaloriesPer100g": 115
+      },
+      {
+        "Name": "Anchovy Fillets",
+        "Quantity": 4,
+        "Unit": 2,
+        "PricePerUnit": 0.4,
+        "CaloriesPer100g": 210
+      },
+      {
+        "Name": "Dijon Vinaigrette",
+        "Quantity": 30,
+        "Unit": 1,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 450
+      }
+    ],
+    "Steps": [
+      "Arrange fresh crisp lettuce leaves on a wide serving platter.",
+      "Neatly place flaked tuna chunks, hard-boiled egg quarters, blanched crisp green beans, and Niçoise olives.",
+      "Lay delicate anchovy fillets over top.",
+      "Drizzle generously with a zesty Dijon mustard and olive oil vinaigrette."
+    ]
+  },
+  {
+    "Id": "r-29",
+    "DisplayName": "Cheese Soufflé",
+    "Kind": "baked",
+    "Cuisine": "French",
+    "TotalTimeMinutes": 40,
+    "Servings": 4,
+    "Difficulty": 2,
+    "PrepTimeMinutes": 20,
+    "CookTimeMinutes": 20,
+    "OvenTemperature": 200,
+    "EstimatedCost": 13.0,
+    "Nutrition": {
+      "Calories": 360,
+      "ProteinGrams": 16,
+      "CarbsGrams": 14,
+      "FatGrams": 26
+    },
+    "DietTags": 1,
+    "PhotoPath": "souffle.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "Gruyere Cheese",
+        "Quantity": 150,
+        "Unit": 0,
+        "PricePerUnit": 0.035,
+        "CaloriesPer100g": 410
+      },
+      {
+        "Name": "Eggs",
+        "Quantity": 4,
+        "Unit": 2,
+        "PricePerUnit": 0.5,
+        "CaloriesPer100g": 140
+      },
+      {
+        "Name": "Butter",
+        "Quantity": 40,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 720
+      },
+      {
+        "Name": "Flour",
+        "Quantity": 40,
+        "Unit": 0,
+        "PricePerUnit": 0.005,
+        "CaloriesPer100g": 360
+      },
+      {
+        "Name": "Milk",
+        "Quantity": 250,
+        "Unit": 1,
+        "PricePerUnit": 0.003,
+        "CaloriesPer100g": 60
+      }
+    ],
+    "Steps": [
+      "Prepare a thick béchamel sauce from melted butter, flour, and milk.",
+      "Cool slightly, then stir in egg yolks and finely grated Gruyère cheese.",
+      "Whip egg whites to stiff glossy peaks and gently fold into the cheese base.",
+      "Pour into buttered ramekins dusted with Parmesan; bake at 200°C for 18-20 minutes without opening the oven door."
+    ]
+  },
+  {
+    "Id": "r-30",
+    "DisplayName": "Traditional Stuffed Cabbage Rolls (Sarmale)",
+    "Kind": "baked",
+    "Cuisine": "Romanian",
+    "TotalTimeMinutes": 180,
+    "Servings": 8,
+    "Difficulty": 2,
+    "PrepTimeMinutes": 60,
+    "CookTimeMinutes": 120,
+    "OvenTemperature": 170,
+    "EstimatedCost": 28.0,
+    "Nutrition": {
+      "Calories": 520,
+      "ProteinGrams": 26,
+      "CarbsGrams": 24,
+      "FatGrams": 34
+    },
+    "DietTags": 0,
+    "PhotoPath": "sarmale.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Minced Pork and Beef",
+        "Quantity": 800,
+        "Unit": 0,
+        "PricePerUnit": 0.022,
+        "CaloriesPer100g": 240
+      },
+      {
+        "Name": "Pickled Sauerkraut Leaves",
+        "Quantity": 1500,
+        "Unit": 0,
+        "PricePerUnit": 0.004,
+        "CaloriesPer100g": 20
+      },
+      {
+        "Name": "White Rice",
+        "Quantity": 100,
+        "Unit": 0,
+        "PricePerUnit": 0.006,
+        "CaloriesPer100g": 350
+      },
+      {
+        "Name": "Yellow Onion",
+        "Quantity": 2,
+        "Unit": 2,
+        "PricePerUnit": 0.3,
+        "CaloriesPer100g": 40
+      },
+      {
+        "Name": "Smoked Pork Ribs",
+        "Quantity": 200,
+        "Unit": 0,
+        "PricePerUnit": 0.03,
+        "CaloriesPer100g": 380
+      },
+      {
+        "Name": "Tomato Juice",
+        "Quantity": 300,
+        "Unit": 1,
+        "PricePerUnit": 0.006,
+        "CaloriesPer100g": 25
+      },
+      {
+        "Name": "Dried Thyme and Dill",
+        "Quantity": 10,
+        "Unit": 0,
+        "PricePerUnit": 0.04,
+        "CaloriesPer100g": 270
+      }
+    ],
+    "Steps": [
+      "Sauté chopped onions until translucent, stir in washed rice, and cook for 2 minutes.",
+      "Combine minced pork and beef with the onion-rice mixture, dried thyme, black pepper, and salt.",
+      "Carefully separate pickled sauerkraut leaves, place a spoonful of filling, and roll tightly, tucking in ends.",
+      "Layer shredded cabbage and smoked ribs in a clay pot, arrange cabbage rolls in concentric circles, and top with tomato sauce and thyme.",
+      "Bake covered in the oven on low heat (170°C) for 2.5 to 3 hours until cabbage is meltingly soft."
+    ]
+  },
+  {
+    "Id": "r-31",
+    "DisplayName": "Garlic Chicken Soup (Ciorba Radauteana)",
+    "Kind": "stovetop",
+    "Cuisine": "Romanian",
+    "TotalTimeMinutes": 60,
+    "Servings": 6,
+    "Difficulty": 1,
+    "PrepTimeMinutes": 15,
+    "CookTimeMinutes": 45,
+    "HeatLevel": "Medium",
+    "EstimatedCost": 19.0,
+    "Nutrition": {
+      "Calories": 420,
+      "ProteinGrams": 32,
+      "CarbsGrams": 12,
+      "FatGrams": 28
+    },
+    "DietTags": 0,
+    "PhotoPath": "ciorba-radauteana.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Bone-in Chicken Breast",
+        "Quantity": 700,
+        "Unit": 0,
+        "PricePerUnit": 0.018,
+        "CaloriesPer100g": 160
+      },
+      {
+        "Name": "Carrots",
+        "Quantity": 2,
+        "Unit": 2,
+        "PricePerUnit": 0.2,
+        "CaloriesPer100g": 40
+      },
+      {
+        "Name": "Celery Root",
+        "Quantity": 1,
+        "Unit": 2,
+        "PricePerUnit": 0.5,
+        "CaloriesPer100g": 30
+      },
+      {
+        "Name": "Sour Cream (30% fat)",
+        "Quantity": 300,
+        "Unit": 0,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 290
+      },
+      {
+        "Name": "Egg Yolks",
+        "Quantity": 3,
+        "Unit": 2,
+        "PricePerUnit": 0.5,
+        "CaloriesPer100g": 320
+      },
+      {
+        "Name": "Minced Garlic",
+        "Quantity": 5,
+        "Unit": 2,
+        "PricePerUnit": 0.1,
+        "CaloriesPer100g": 140
+      },
+      {
+        "Name": "Apple Cider Vinegar",
+        "Quantity": 40,
+        "Unit": 1,
+        "PricePerUnit": 0.005,
+        "CaloriesPer100g": 20
+      }
+    ],
+    "Steps": [
+      "Boil bone-in chicken breast with whole root vegetables (carrots, celery) until chicken is tender.",
+      "Remove chicken and shred the meat into delicate bite-sized strips.",
+      "Strain the clear golden chicken broth and return shredded chicken to the pot.",
+      "Whisk thick sour cream with egg yolks, minced garlic, and temper with ladles of hot broth.",
+      "Stir the liaison back into the pot over low heat, add vinegar to taste, and finish with chopped fresh parsley."
+    ]
+  },
+  {
+    "Id": "r-32",
+    "DisplayName": "Romanian Grilled Meat Rolls (Mici)",
+    "Kind": "stovetop",
+    "Cuisine": "Romanian",
+    "TotalTimeMinutes": 35,
+    "Servings": 4,
+    "Difficulty": 1,
+    "PrepTimeMinutes": 15,
+    "CookTimeMinutes": 20,
+    "HeatLevel": "High",
+    "EstimatedCost": 18.0,
+    "Nutrition": {
+      "Calories": 540,
+      "ProteinGrams": 36,
+      "CarbsGrams": 4,
+      "FatGrams": 42
+    },
+    "DietTags": 32,
+    "PhotoPath": "mici.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Minced Meat Roll Mixture",
+        "Quantity": 800,
+        "Unit": 0,
+        "PricePerUnit": 0.022,
+        "CaloriesPer100g": 280
+      },
+      {
+        "Name": "Yellow Mustard",
+        "Quantity": 100,
+        "Unit": 0,
+        "PricePerUnit": 0.01,
+        "CaloriesPer100g": 90
+      },
+      {
+        "Name": "Crusty Bread",
+        "Quantity": 4,
+        "Unit": 2,
+        "PricePerUnit": 0.4,
+        "CaloriesPer100g": 250
+      }
+    ],
+    "Steps": [
+      "Shape the minced meat mixture with moistened hands into thick, cylindrical rolls.",
+      "Heat a cast iron grill pan or outdoor barbecue to high heat.",
+      "Grill the meat rolls, turning frequently, for 12-14 minutes until deeply browned on all sides and juicy in the center.",
+      "Serve piping hot with crusty bread and plenty of yellow mustard."
+    ]
+  },
+  {
+    "Id": "r-33",
+    "DisplayName": "Festive Beef Salad (Salata de Boeuf)",
+    "Kind": "nocook",
+    "Cuisine": "Romanian",
+    "TotalTimeMinutes": 45,
+    "Servings": 6,
+    "Difficulty": 1,
+    "PrepTimeMinutes": 45,
+    "CookTimeMinutes": 0,
+    "RequiresChilling": true,
+    "EstimatedCost": 22.0,
+    "Nutrition": {
+      "Calories": 390,
+      "ProteinGrams": 16,
+      "CarbsGrams": 24,
+      "FatGrams": 26
+    },
+    "DietTags": 4,
+    "PhotoPath": "salata-boeuf.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "Boiled Beef",
+        "Quantity": 300,
+        "Unit": 0,
+        "PricePerUnit": 0.03,
+        "CaloriesPer100g": 200
+      },
+      {
+        "Name": "Boiled Potatoes",
+        "Quantity": 400,
+        "Unit": 0,
+        "PricePerUnit": 0.003,
+        "CaloriesPer100g": 85
+      },
+      {
+        "Name": "Boiled Carrots",
+        "Quantity": 200,
+        "Unit": 0,
+        "PricePerUnit": 0.004,
+        "CaloriesPer100g": 40
+      },
+      {
+        "Name": "Pickled Cucumbers in Brine",
+        "Quantity": 200,
+        "Unit": 0,
+        "PricePerUnit": 0.008,
+        "CaloriesPer100g": 15
+      },
+      {
+        "Name": "Cooked Green Peas",
+        "Quantity": 100,
+        "Unit": 0,
+        "PricePerUnit": 0.006,
+        "CaloriesPer100g": 80
+      },
+      {
+        "Name": "Homemade Mayonnaise",
+        "Quantity": 250,
+        "Unit": 0,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 680
+      }
+    ],
+    "Steps": [
+      "Dice boiled beef, potatoes, carrots, and pickled cucumbers into neat, uniform small cubes.",
+      "Thoroughly squeeze pickled cucumbers in a towel to remove excess brine.",
+      "Toss the vegetables, beef, and cooked green peas in a large mixing bowl with salt.",
+      "Fold in homemade mayonnaise and a teaspoon of mustard until well coated.",
+      "Spread onto a serving platter and garnish festively with sliced pickled peppers, olives, and fresh parsley."
+    ]
+  },
+  {
+    "Id": "r-34",
+    "DisplayName": "Fried Cottage Cheese Doughnuts (Papanasi)",
+    "Kind": "stovetop",
+    "Cuisine": "Romanian",
+    "TotalTimeMinutes": 35,
+    "Servings": 4,
+    "Difficulty": 1,
+    "PrepTimeMinutes": 20,
+    "CookTimeMinutes": 15,
+    "HeatLevel": "Medium",
+    "EstimatedCost": 16.0,
+    "Nutrition": {
+      "Calories": 620,
+      "ProteinGrams": 24,
+      "CarbsGrams": 68,
+      "FatGrams": 28
+    },
+    "DietTags": 1,
+    "PhotoPath": "papanasi.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Drained Cottage / Quark Cheese",
+        "Quantity": 400,
+        "Unit": 0,
+        "PricePerUnit": 0.018,
+        "CaloriesPer100g": 120
+      },
+      {
+        "Name": "Eggs",
+        "Quantity": 2,
+        "Unit": 2,
+        "PricePerUnit": 0.5,
+        "CaloriesPer100g": 140
+      },
+      {
+        "Name": "All-Purpose Flour",
+        "Quantity": 180,
+        "Unit": 0,
+        "PricePerUnit": 0.005,
+        "CaloriesPer100g": 360
+      },
+      {
+        "Name": "Baking Soda",
+        "Quantity": 5,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 0
+      },
+      {
+        "Name": "Lemon Zest",
+        "Quantity": 5,
+        "Unit": 0,
+        "PricePerUnit": 0.05,
+        "CaloriesPer100g": 30
+      },
+      {
+        "Name": "Sour Cream",
+        "Quantity": 200,
+        "Unit": 0,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 290
+      },
+      {
+        "Name": "Blueberry Jam",
+        "Quantity": 150,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 260
+      }
+    ],
+    "Steps": [
+      "Mash cottage cheese with eggs, sugar, lemon zest, and baking soda.",
+      "Gradually stir in flour to form a soft, pliable dough that can be shaped.",
+      "Shape into 4 large flattened doughnut rings with holes in the center and 4 small dough balls for the top caps.",
+      "Fry in hot oil over medium heat until deep golden brown and cooked through the center.",
+      "Serve hot, placing the top cap on each ring and ladling cold sour cream and generous blueberry jam over top."
+    ]
+  },
+  {
+    "Id": "r-35",
+    "DisplayName": "Roasted Eggplant Dip (Salata de Vinete)",
+    "Kind": "nocook",
+    "Cuisine": "Romanian",
+    "TotalTimeMinutes": 30,
+    "Servings": 4,
+    "Difficulty": 0,
+    "PrepTimeMinutes": 30,
+    "CookTimeMinutes": 0,
+    "RequiresChilling": true,
+    "EstimatedCost": 10.0,
+    "Nutrition": {
+      "Calories": 220,
+      "ProteinGrams": 3,
+      "CarbsGrams": 12,
+      "FatGrams": 18
+    },
+    "DietTags": 3,
+    "PhotoPath": "salata-vinete.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Roasted Eggplant Pulp",
+        "Quantity": 600,
+        "Unit": 0,
+        "PricePerUnit": 0.012,
+        "CaloriesPer100g": 35
+      },
+      {
+        "Name": "Yellow Onion",
+        "Quantity": 1,
+        "Unit": 2,
+        "PricePerUnit": 0.3,
+        "CaloriesPer100g": 40
+      },
+      {
+        "Name": "Sunflower Oil",
+        "Quantity": 60,
+        "Unit": 1,
+        "PricePerUnit": 0.01,
+        "CaloriesPer100g": 880
+      },
+      {
+        "Name": "Salt",
+        "Quantity": 5,
+        "Unit": 0,
+        "PricePerUnit": 0.005,
+        "CaloriesPer100g": 0
+      }
+    ],
+    "Steps": [
+      "Chop roasted, drained eggplant pulp on a wooden board until smooth and spreadable.",
+      "Beat eggplants in a bowl with a wooden spoon while adding sunflower oil in a slow stream until pale and fluffy.",
+      "Stir in finely minced onion and sea salt to taste.",
+      "Chill in the refrigerator for at least 1 hour before serving with fresh tomatoes and crusty bread."
+    ]
+  },
+  {
+    "Id": "r-36",
+    "DisplayName": "Pork Stew with Polenta (Tochitura)",
+    "Kind": "stovetop",
+    "Cuisine": "Romanian",
+    "TotalTimeMinutes": 50,
+    "Servings": 4,
+    "Difficulty": 1,
+    "PrepTimeMinutes": 15,
+    "CookTimeMinutes": 35,
+    "HeatLevel": "Medium",
+    "EstimatedCost": 22.0,
+    "Nutrition": {
+      "Calories": 690,
+      "ProteinGrams": 42,
+      "CarbsGrams": 38,
+      "FatGrams": 40
+    },
+    "DietTags": 4,
+    "PhotoPath": "tochitura.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "Pork Shoulder",
+        "Quantity": 400,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 240
+      },
+      {
+        "Name": "Smoked Sausages",
+        "Quantity": 200,
+        "Unit": 0,
+        "PricePerUnit": 0.025,
+        "CaloriesPer100g": 320
+      },
+      {
+        "Name": "Garlic Tomato Sauce",
+        "Quantity": 200,
+        "Unit": 1,
+        "PricePerUnit": 0.01,
+        "CaloriesPer100g": 35
+      },
+      {
+        "Name": "Cornmeal (Polenta)",
+        "Quantity": 200,
+        "Unit": 0,
+        "PricePerUnit": 0.004,
+        "CaloriesPer100g": 360
+      },
+      {
+        "Name": "Aged Sheep Cheese (Burduf / Feta)",
+        "Quantity": 150,
+        "Unit": 0,
+        "PricePerUnit": 0.03,
+        "CaloriesPer100g": 360
+      },
+      {
+        "Name": "Fried Eggs",
+        "Quantity": 4,
+        "Unit": 2,
+        "PricePerUnit": 0.5,
+        "CaloriesPer100g": 140
+      }
+    ],
+    "Steps": [
+      "Brown pork shoulder chunks and smoked sausages in a skillet with lard or oil.",
+      "Add garlic tomato sauce, sweet paprika, and white wine, then simmer covered until meat is tender and sauce thickens.",
+      "Cook yellow cornmeal in salted boiling water until thick and smooth to make polenta.",
+      "Fry sunny-side-up eggs in a separate pan.",
+      "Serve hot pork stew over polenta, topped with a fried egg and crumbled aged sheep cheese."
+    ]
+  },
+  {
+    "Id": "r-37",
+    "DisplayName": "Salty Cheese and Dill Phyllo Pie",
+    "Kind": "baked",
+    "Cuisine": "Romanian",
+    "TotalTimeMinutes": 55,
+    "Servings": 6,
+    "Difficulty": 1,
+    "PrepTimeMinutes": 20,
+    "CookTimeMinutes": 35,
+    "OvenTemperature": 190,
+    "EstimatedCost": 15.0,
+    "Nutrition": {
+      "Calories": 410,
+      "ProteinGrams": 16,
+      "CarbsGrams": 36,
+      "FatGrams": 22
+    },
+    "DietTags": 1,
+    "PhotoPath": "placinta-branza.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "Phyllo Pastry Sheets",
+        "Quantity": 1,
+        "Unit": 2,
+        "PricePerUnit": 2.0,
+        "CaloriesPer100g": 290
+      },
+      {
+        "Name": "Feta / Telemea Cheese",
+        "Quantity": 300,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 260
+      },
+      {
+        "Name": "Sweet Cottage Cheese",
+        "Quantity": 200,
+        "Unit": 0,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 120
+      },
+      {
+        "Name": "Eggs",
+        "Quantity": 3,
+        "Unit": 2,
+        "PricePerUnit": 0.5,
+        "CaloriesPer100g": 140
+      },
+      {
+        "Name": "Fresh Dill",
+        "Quantity": 30,
+        "Unit": 0,
+        "PricePerUnit": 0.04,
+        "CaloriesPer100g": 40
+      },
+      {
+        "Name": "Melted Butter",
+        "Quantity": 80,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 720
+      }
+    ],
+    "Steps": [
+      "Crumble salty feta cheese and blend with sweet cottage cheese, beaten eggs, and fresh dill.",
+      "Butter a baking pan and lay half the phyllo pastry sheets, brushing each sheet with melted butter.",
+      "Spread the savory cheese and dill filling evenly over the pastry.",
+      "Cover with remaining buttered phyllo sheets and score into square portions with a sharp knife.",
+      "Bake at 190°C for 35 minutes until golden and delightfully crispy."
+    ]
+  },
+  {
+    "Id": "r-38",
+    "DisplayName": "Walnut & Cocoa Swirl Sweet Bread (Cozonac)",
+    "Kind": "baked",
+    "Cuisine": "Romanian",
+    "TotalTimeMinutes": 120,
+    "Servings": 10,
+    "Difficulty": 2,
+    "PrepTimeMinutes": 60,
+    "CookTimeMinutes": 60,
+    "OvenTemperature": 175,
+    "EstimatedCost": 25.0,
+    "Nutrition": {
+      "Calories": 420,
+      "ProteinGrams": 9,
+      "CarbsGrams": 54,
+      "FatGrams": 19
+    },
+    "DietTags": 1,
+    "PhotoPath": "cozonac.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Fine Bread Flour",
+        "Quantity": 1000,
+        "Unit": 0,
+        "PricePerUnit": 0.005,
+        "CaloriesPer100g": 360
+      },
+      {
+        "Name": "Warm Milk",
+        "Quantity": 400,
+        "Unit": 1,
+        "PricePerUnit": 0.003,
+        "CaloriesPer100g": 60
+      },
+      {
+        "Name": "Egg Yolks",
+        "Quantity": 6,
+        "Unit": 2,
+        "PricePerUnit": 0.4,
+        "CaloriesPer100g": 320
+      },
+      {
+        "Name": "Melted Butter",
+        "Quantity": 150,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 720
+      },
+      {
+        "Name": "Ground Walnuts",
+        "Quantity": 400,
+        "Unit": 0,
+        "PricePerUnit": 0.035,
+        "CaloriesPer100g": 650
+      },
+      {
+        "Name": "Cocoa Powder",
+        "Quantity": 40,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 230
+      },
+      {
+        "Name": "Granulated Sugar",
+        "Quantity": 250,
+        "Unit": 0,
+        "PricePerUnit": 0.005,
+        "CaloriesPer100g": 400
+      }
+    ],
+    "Steps": [
+      "Knead an enriched, elastic dough from flour, yeast, warm milk, egg yolks, and melted butter; let rise until tripled.",
+      "Prepare the filling by whipping egg whites with sugar, cocoa powder, and finely ground walnuts.",
+      "Divide dough into portions, roll out sheets, spread filling, and twist two rolls into a braided loaf.",
+      "Let rise in loaf pans for 30 minutes, brush with egg wash, and bake at 175°C for 45-50 minutes until fragrant and golden.",
+      "Cool completely before slicing to reveal the iconic walnut swirl."
+    ]
+  },
+  {
+    "Id": "r-39",
+    "DisplayName": "Thin Crepes with Sour Cherry Jam",
+    "Kind": "stovetop",
+    "Cuisine": "Romanian",
+    "TotalTimeMinutes": 25,
+    "Servings": 4,
+    "Difficulty": 0,
+    "PrepTimeMinutes": 10,
+    "CookTimeMinutes": 15,
+    "HeatLevel": "Medium",
+    "EstimatedCost": 7.5,
+    "Nutrition": {
+      "Calories": 280,
+      "ProteinGrams": 7,
+      "CarbsGrams": 45,
+      "FatGrams": 8
+    },
+    "DietTags": 1,
+    "PhotoPath": "clatite.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "All-Purpose Flour",
+        "Quantity": 200,
+        "Unit": 0,
+        "PricePerUnit": 0.005,
+        "CaloriesPer100g": 360
+      },
+      {
+        "Name": "Milk",
+        "Quantity": 300,
+        "Unit": 1,
+        "PricePerUnit": 0.003,
+        "CaloriesPer100g": 60
+      },
+      {
+        "Name": "Sparkling Water",
+        "Quantity": 150,
+        "Unit": 1,
+        "PricePerUnit": 0.002,
+        "CaloriesPer100g": 0
+      },
+      {
+        "Name": "Eggs",
+        "Quantity": 2,
+        "Unit": 2,
+        "PricePerUnit": 0.5,
+        "CaloriesPer100g": 140
+      },
+      {
+        "Name": "Sour Cherry Jam",
+        "Quantity": 150,
+        "Unit": 0,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 260
+      }
+    ],
+    "Steps": [
+      "Whisk eggs with flour, milk, and sparkling mineral water until a smooth, thin batter forms.",
+      "Heat a non-stick crepe pan and grease lightly with a drop of oil.",
+      "Pour a small ladle of batter, swirling quickly to coat the pan in a thin, even layer.",
+      "Cook for 1 minute on the first side, flip, and cook 30 seconds on the second side.",
+      "Spread each warm crepe with sour cherry jam and roll or fold into triangles."
+    ]
+  },
+  {
+    "Id": "r-40",
+    "DisplayName": "Chicken Tikka Masala",
+    "Kind": "stovetop",
+    "Cuisine": "Indian",
+    "TotalTimeMinutes": 45,
+    "Servings": 4,
+    "Difficulty": 1,
+    "PrepTimeMinutes": 20,
+    "CookTimeMinutes": 25,
+    "HeatLevel": "Medium",
+    "EstimatedCost": 19.5,
+    "Nutrition": {
+      "Calories": 540,
+      "ProteinGrams": 42,
+      "CarbsGrams": 22,
+      "FatGrams": 32
+    },
+    "DietTags": 4,
+    "PhotoPath": "chicken-tikka-masala.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Chicken Breast Cubes",
+        "Quantity": 600,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 165
+      },
+      {
+        "Name": "Greek Yogurt",
+        "Quantity": 150,
+        "Unit": 0,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 100
+      },
+      {
+        "Name": "Garam Masala & Spices",
+        "Quantity": 25,
+        "Unit": 0,
+        "PricePerUnit": 0.05,
+        "CaloriesPer100g": 320
+      },
+      {
+        "Name": "Tomato Puree",
+        "Quantity": 400,
+        "Unit": 0,
+        "PricePerUnit": 0.008,
+        "CaloriesPer100g": 35
+      },
+      {
+        "Name": "Heavy Cream",
+        "Quantity": 150,
+        "Unit": 1,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 340
+      },
+      {
+        "Name": "Butter",
+        "Quantity": 30,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 720
+      }
+    ],
+    "Steps": [
+      "Marinate chicken cubes in Greek yogurt, garlic, ginger, and garam masala spices for 30 minutes.",
+      "Sear chicken chunks in a smoking-hot skillet or grill until charred at edges.",
+      "In a saucepan, sauté onions, ginger, and spices in butter, then stir in tomato purée and simmer.",
+      "Stir in heavy cream and cooked chicken pieces, simmering gently for 5 minutes.",
+      "Garnish with fresh cilantro and serve with fragrant basmati rice or warm naan."
+    ]
+  },
+  {
+    "Id": "r-41",
+    "DisplayName": "Butter Chicken (Murgh Makhani)",
+    "Kind": "stovetop",
+    "Cuisine": "Indian",
+    "TotalTimeMinutes": 50,
+    "Servings": 4,
+    "Difficulty": 1,
+    "PrepTimeMinutes": 20,
+    "CookTimeMinutes": 30,
+    "HeatLevel": "Low",
+    "EstimatedCost": 21.0,
+    "Nutrition": {
+      "Calories": 610,
+      "ProteinGrams": 44,
+      "CarbsGrams": 18,
+      "FatGrams": 40
+    },
+    "DietTags": 4,
+    "PhotoPath": "butter-chicken.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Boneless Chicken Thighs",
+        "Quantity": 600,
+        "Unit": 0,
+        "PricePerUnit": 0.018,
+        "CaloriesPer100g": 190
+      },
+      {
+        "Name": "Butter",
+        "Quantity": 60,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 720
+      },
+      {
+        "Name": "Tomato Passata",
+        "Quantity": 400,
+        "Unit": 1,
+        "PricePerUnit": 0.008,
+        "CaloriesPer100g": 30
+      },
+      {
+        "Name": "Cashew Nuts",
+        "Quantity": 50,
+        "Unit": 0,
+        "PricePerUnit": 0.04,
+        "CaloriesPer100g": 550
+      },
+      {
+        "Name": "Double Cream",
+        "Quantity": 150,
+        "Unit": 1,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 350
+      },
+      {
+        "Name": "Kasuri Methi (Fenugreek)",
+        "Quantity": 5,
+        "Unit": 0,
+        "PricePerUnit": 0.08,
+        "CaloriesPer100g": 300
+      }
+    ],
+    "Steps": [
+      "Briefly sear marinated chicken thighs in butter until lightly browned.",
+      "Simmer tomatoes, onions, ginger, and cashews, then blend into an ultra-velvety, smooth sauce.",
+      "Strain sauce through a fine sieve back into the skillet.",
+      "Whisk in cold butter cubes, heavy cream, and the tender chicken pieces.",
+      "Crush dried fenugreek leaves (kasuri methi) between palms and sprinkle on top for authentic flavor."
+    ]
+  },
+  {
+    "Id": "r-42",
+    "DisplayName": "Palak Paneer (Spinach with Cottage Cheese)",
+    "Kind": "stovetop",
+    "Cuisine": "Indian",
+    "TotalTimeMinutes": 30,
+    "Servings": 4,
+    "Difficulty": 1,
+    "PrepTimeMinutes": 15,
+    "CookTimeMinutes": 15,
+    "HeatLevel": "Medium",
+    "EstimatedCost": 16.0,
+    "Nutrition": {
+      "Calories": 380,
+      "ProteinGrams": 20,
+      "CarbsGrams": 14,
+      "FatGrams": 28
+    },
+    "DietTags": 5,
+    "PhotoPath": "palak-paneer.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "Paneer Cheese",
+        "Quantity": 300,
+        "Unit": 0,
+        "PricePerUnit": 0.03,
+        "CaloriesPer100g": 290
+      },
+      {
+        "Name": "Fresh Spinach",
+        "Quantity": 500,
+        "Unit": 0,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 23
+      },
+      {
+        "Name": "Onion & Garlic",
+        "Quantity": 150,
+        "Unit": 0,
+        "PricePerUnit": 0.01,
+        "CaloriesPer100g": 50
+      },
+      {
+        "Name": "Gumin & Garam Masala",
+        "Quantity": 15,
+        "Unit": 0,
+        "PricePerUnit": 0.05,
+        "CaloriesPer100g": 300
+      },
+      {
+        "Name": "Cooking Cream",
+        "Quantity": 60,
+        "Unit": 1,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 300
+      }
+    ],
+    "Steps": [
+      "Blanch fresh spinach in boiling water for 2 minutes, shock in ice water, and purée until vibrant green.",
+      "Pan-sear paneer cheese cubes in ghee until lightly golden.",
+      "Sauté diced onions, garlic, ginger, and warming spices in a skillet.",
+      "Stir in the bright spinach purée and cream, bringing to a gentle simmer.",
+      "Fold in the paneer cubes and simmer 3 minutes so cheese absorbs the flavors."
+    ]
+  },
+  {
+    "Id": "r-43",
+    "DisplayName": "Aromatic Chicken Biryani",
+    "Kind": "stovetop",
+    "Cuisine": "Indian",
+    "TotalTimeMinutes": 60,
+    "Servings": 6,
+    "Difficulty": 2,
+    "PrepTimeMinutes": 25,
+    "CookTimeMinutes": 35,
+    "HeatLevel": "Low",
+    "EstimatedCost": 22.0,
+    "Nutrition": {
+      "Calories": 580,
+      "ProteinGrams": 36,
+      "CarbsGrams": 65,
+      "FatGrams": 20
+    },
+    "DietTags": 4,
+    "PhotoPath": "biryani.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Basmati Rice",
+        "Quantity": 400,
+        "Unit": 0,
+        "PricePerUnit": 0.008,
+        "CaloriesPer100g": 350
+      },
+      {
+        "Name": "Chicken Thighs",
+        "Quantity": 600,
+        "Unit": 0,
+        "PricePerUnit": 0.018,
+        "CaloriesPer100g": 190
+      },
+      {
+        "Name": "Crispy Fried Onions (Birista)",
+        "Quantity": 100,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 380
+      },
+      {
+        "Name": "Yogurt",
+        "Quantity": 150,
+        "Unit": 0,
+        "PricePerUnit": 0.01,
+        "CaloriesPer100g": 60
+      },
+      {
+        "Name": "Saffron & Milk",
+        "Quantity": 50,
+        "Unit": 1,
+        "PricePerUnit": 0.05,
+        "CaloriesPer100g": 60
+      },
+      {
+        "Name": "Mint and Coriander Leaves",
+        "Quantity": 30,
+        "Unit": 0,
+        "PricePerUnit": 0.05,
+        "CaloriesPer100g": 30
+      }
+    ],
+    "Steps": [
+      "Parboil aged basmati rice with whole spices (cardamom, cloves, cinnamon) until 70% cooked.",
+      "Cook marinated chicken in yogurt and biryani spices until rich and saucy.",
+      "In a heavy-bottomed pot, alternate layers of spiced chicken and aromatic basmati rice.",
+      "Top with crispy fried onions, fresh mint leaves, and saffron-infused warm milk.",
+      "Seal pot tightly with a lid and cook on low heat ('dum') for 20 minutes to trap aromatics."
+    ]
+  },
+  {
+    "Id": "r-44",
+    "DisplayName": "Chickpea Chana Masala",
+    "Kind": "stovetop",
+    "Cuisine": "Indian",
+    "TotalTimeMinutes": 30,
+    "Servings": 4,
+    "Difficulty": 0,
+    "PrepTimeMinutes": 10,
+    "CookTimeMinutes": 20,
+    "HeatLevel": "Medium",
+    "EstimatedCost": 9.5,
+    "Nutrition": {
+      "Calories": 320,
+      "ProteinGrams": 14,
+      "CarbsGrams": 48,
+      "FatGrams": 8
+    },
+    "DietTags": 7,
+    "PhotoPath": "chana-masala.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "Boiled Chickpeas",
+        "Quantity": 500,
+        "Unit": 0,
+        "PricePerUnit": 0.006,
+        "CaloriesPer100g": 160
+      },
+      {
+        "Name": "Chopped Tomatoes",
+        "Quantity": 400,
+        "Unit": 0,
+        "PricePerUnit": 0.008,
+        "CaloriesPer100g": 25
+      },
+      {
+        "Name": "Onion",
+        "Quantity": 1,
+        "Unit": 2,
+        "PricePerUnit": 0.3,
+        "CaloriesPer100g": 40
+      },
+      {
+        "Name": "Ginger-Garlic Paste",
+        "Quantity": 20,
+        "Unit": 0,
+        "PricePerUnit": 0.04,
+        "CaloriesPer100g": 80
+      },
+      {
+        "Name": "Chana Masala Spices",
+        "Quantity": 20,
+        "Unit": 0,
+        "PricePerUnit": 0.05,
+        "CaloriesPer100g": 300
+      }
+    ],
+    "Steps": [
+      "Toast cumin seeds in hot oil until they crackle, then sauté chopped onions until golden.",
+      "Add ginger-garlic paste, diced tomatoes, and aromatic chana masala spice blend.",
+      "Add cooked chickpeas and a cup of water, mashing a few chickpeas with a fork to thicken the gravy.",
+      "Simmer for 15 minutes over medium heat, then finish with fresh cilantro and lemon juice."
+    ]
+  },
+  {
+    "Id": "r-45",
+    "DisplayName": "Skillet Garlic Naan",
+    "Kind": "stovetop",
+    "Cuisine": "Indian",
+    "TotalTimeMinutes": 30,
+    "Servings": 6,
+    "Difficulty": 1,
+    "PrepTimeMinutes": 20,
+    "CookTimeMinutes": 10,
+    "HeatLevel": "High",
+    "EstimatedCost": 7.0,
+    "Nutrition": {
+      "Calories": 260,
+      "ProteinGrams": 7,
+      "CarbsGrams": 44,
+      "FatGrams": 6
+    },
+    "DietTags": 1,
+    "PhotoPath": "garlic-naan.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "All Purpose Flour",
+        "Quantity": 350,
+        "Unit": 0,
+        "PricePerUnit": 0.005,
+        "CaloriesPer100g": 360
+      },
+      {
+        "Name": "Yogurt",
+        "Quantity": 100,
+        "Unit": 0,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 60
+      },
+      {
+        "Name": "Minced Garlic",
+        "Quantity": 20,
+        "Unit": 0,
+        "PricePerUnit": 0.03,
+        "CaloriesPer100g": 140
+      },
+      {
+        "Name": "Melted Butter / Ghee",
+        "Quantity": 50,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 720
+      },
+      {
+        "Name": "Fresh Cilantro",
+        "Quantity": 15,
+        "Unit": 0,
+        "PricePerUnit": 0.05,
+        "CaloriesPer100g": 25
+      }
+    ],
+    "Steps": [
+      "Knead an elastic dough from flour, yogurt, yeast, and warm water; let rest 30 minutes.",
+      "Divide dough into balls and roll out into teardrop shapes.",
+      "Press finely minced garlic and fresh cilantro onto the surface with a rolling pin.",
+      "Wet the underside of the dough with water and slap onto a screaming-hot cast iron skillet; cook until large bubbles appear.",
+      "Flip briefly directly over an open flame for charred spots, then brush generously with melted ghee."
+    ]
+  },
+  {
+    "Id": "r-46",
+    "DisplayName": "Yellow Lentil Dal Tadka",
+    "Kind": "stovetop",
+    "Cuisine": "Indian",
+    "TotalTimeMinutes": 35,
+    "Servings": 4,
+    "Difficulty": 0,
+    "PrepTimeMinutes": 10,
+    "CookTimeMinutes": 25,
+    "HeatLevel": "Medium",
+    "EstimatedCost": 8.0,
+    "Nutrition": {
+      "Calories": 280,
+      "ProteinGrams": 15,
+      "CarbsGrams": 42,
+      "FatGrams": 7
+    },
+    "DietTags": 7,
+    "PhotoPath": "dal-tadka.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "Yellow Toor or Moong Dal",
+        "Quantity": 250,
+        "Unit": 0,
+        "PricePerUnit": 0.008,
+        "CaloriesPer100g": 340
+      },
+      {
+        "Name": "Turmeric Powder",
+        "Quantity": 5,
+        "Unit": 0,
+        "PricePerUnit": 0.04,
+        "CaloriesPer100g": 350
+      },
+      {
+        "Name": "Ghee or Oil",
+        "Quantity": 30,
+        "Unit": 1,
+        "PricePerUnit": 0.025,
+        "CaloriesPer100g": 880
+      },
+      {
+        "Name": "Cumin Seeds",
+        "Quantity": 5,
+        "Unit": 0,
+        "PricePerUnit": 0.04,
+        "CaloriesPer100g": 370
+      },
+      {
+        "Name": "Garlic & Dry Red Chilies",
+        "Quantity": 15,
+        "Unit": 0,
+        "PricePerUnit": 0.04,
+        "CaloriesPer100g": 140
+      }
+    ],
+    "Steps": [
+      "Boil washed yellow lentils in water with turmeric and salt until tender and creamy.",
+      "In a small pan, heat ghee and sizzle cumin seeds, sliced garlic, and whole dried red chilies (tadka).",
+      "Pour the sizzling tadka directly over the hot pot of lentils.",
+      "Cover immediately for 2 minutes to trap the smoky aromatics, then stir before serving."
+    ]
+  },
+  {
+    "Id": "r-47",
+    "DisplayName": "Crispy Potato & Pea Samosas",
+    "Kind": "stovetop",
+    "Cuisine": "Indian",
+    "TotalTimeMinutes": 50,
+    "Servings": 4,
+    "Difficulty": 2,
+    "PrepTimeMinutes": 30,
+    "CookTimeMinutes": 20,
+    "HeatLevel": "Medium",
+    "EstimatedCost": 9.0,
+    "Nutrition": {
+      "Calories": 340,
+      "ProteinGrams": 6,
+      "CarbsGrams": 46,
+      "FatGrams": 15
+    },
+    "DietTags": 3,
+    "PhotoPath": "samosas.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "Pastry Dough",
+        "Quantity": 300,
+        "Unit": 0,
+        "PricePerUnit": 0.008,
+        "CaloriesPer100g": 320
+      },
+      {
+        "Name": "Boiled Potatoes",
+        "Quantity": 400,
+        "Unit": 0,
+        "PricePerUnit": 0.003,
+        "CaloriesPer100g": 85
+      },
+      {
+        "Name": "Green Peas",
+        "Quantity": 100,
+        "Unit": 0,
+        "PricePerUnit": 0.008,
+        "CaloriesPer100g": 80
+      },
+      {
+        "Name": "Garam Masala & Ginger",
+        "Quantity": 15,
+        "Unit": 0,
+        "PricePerUnit": 0.05,
+        "CaloriesPer100g": 250
+      }
+    ],
+    "Steps": [
+      "Sauté diced boiled potatoes with green peas, minced ginger, and garam masala spices.",
+      "Roll pastry dough thin, cut circles, and fold into cone shapes.",
+      "Fill cones with the spiced potato-pea mixture and seal edges securely with water.",
+      "Deep-fry in oil over medium heat until golden brown, flaky, and crispy."
+    ]
+  },
+  {
+    "Id": "r-48",
+    "DisplayName": "Chilled Sweet Mango Lassi",
+    "Kind": "nocook",
+    "Cuisine": "Indian",
+    "TotalTimeMinutes": 8,
+    "Servings": 2,
+    "Difficulty": 0,
+    "PrepTimeMinutes": 8,
+    "CookTimeMinutes": 0,
+    "RequiresChilling": false,
+    "EstimatedCost": 6.5,
+    "Nutrition": {
+      "Calories": 220,
+      "ProteinGrams": 8,
+      "CarbsGrams": 36,
+      "FatGrams": 5
+    },
+    "DietTags": 5,
+    "PhotoPath": "mango-lassi.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Ripe Sweet Mango Pulp",
+        "Quantity": 250,
+        "Unit": 0,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 65
+      },
+      {
+        "Name": "Plain Yogurt",
+        "Quantity": 250,
+        "Unit": 0,
+        "PricePerUnit": 0.008,
+        "CaloriesPer100g": 60
+      },
+      {
+        "Name": "Milk",
+        "Quantity": 100,
+        "Unit": 1,
+        "PricePerUnit": 0.003,
+        "CaloriesPer100g": 60
+      },
+      {
+        "Name": "Cardamom Powder",
+        "Quantity": 2,
+        "Unit": 0,
+        "PricePerUnit": 0.1,
+        "CaloriesPer100g": 300
+      },
+      {
+        "Name": "Ice Cubes",
+        "Quantity": 4,
+        "Unit": 2,
+        "PricePerUnit": 0.01,
+        "CaloriesPer100g": 0
+      }
+    ],
+    "Steps": [
+      "Combine sweet ripe mango pulp, chilled plain yogurt, cold milk, and ice cubes in a high-speed blender.",
+      "Add a pinch of ground cardamom for an exotic fragrance.",
+      "Blend for 1-2 minutes until thick, frothy, and silky smooth.",
+      "Pour into tall glasses and garnish with slivered pistachios."
+    ]
+  },
+  {
+    "Id": "r-49",
+    "DisplayName": "Shrimp Pad Thai",
+    "Kind": "stovetop",
+    "Cuisine": "Thai",
+    "TotalTimeMinutes": 25,
+    "Servings": 2,
+    "Difficulty": 1,
+    "PrepTimeMinutes": 15,
+    "CookTimeMinutes": 10,
+    "HeatLevel": "High",
+    "EstimatedCost": 22.0,
+    "Nutrition": {
+      "Calories": 580,
+      "ProteinGrams": 32,
+      "CarbsGrams": 74,
+      "FatGrams": 18
+    },
+    "DietTags": 4,
+    "PhotoPath": "pad-thai.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Flat Rice Noodles",
+        "Quantity": 200,
+        "Unit": 0,
+        "PricePerUnit": 0.012,
+        "CaloriesPer100g": 350
+      },
+      {
+        "Name": "Tiger Prawns",
+        "Quantity": 200,
+        "Unit": 0,
+        "PricePerUnit": 0.045,
+        "CaloriesPer100g": 85
+      },
+      {
+        "Name": "Tamarind Paste & Fish Sauce",
+        "Quantity": 40,
+        "Unit": 1,
+        "PricePerUnit": 0.03,
+        "CaloriesPer100g": 110
+      },
+      {
+        "Name": "Eggs",
+        "Quantity": 2,
+        "Unit": 2,
+        "PricePerUnit": 0.5,
+        "CaloriesPer100g": 140
+      },
+      {
+        "Name": "Bean Sprouts",
+        "Quantity": 100,
+        "Unit": 0,
+        "PricePerUnit": 0.01,
+        "CaloriesPer100g": 30
+      },
+      {
+        "Name": "Roasted Peanuts",
+        "Quantity": 40,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 560
+      }
+    ],
+    "Steps": [
+      "Soak flat rice noodles in warm water for 15 minutes until pliable but firm.",
+      "Sear tiger prawns in a smoking-hot wok with oil for 2 minutes, then push aside.",
+      "Scramble eggs in the wok, add drained noodles, and pour in sweet-tangy tamarind fish sauce.",
+      "Toss vigorously over high heat until noodles absorb the sauce, then fold in bean sprouts and prawns.",
+      "Serve immediately with crushed roasted peanuts, chili flakes, and lime wedges."
+    ]
+  },
+  {
+    "Id": "r-50",
+    "DisplayName": "Tom Yum Goong (Spicy Shrimp Soup)",
+    "Kind": "stovetop",
+    "Cuisine": "Thai",
+    "TotalTimeMinutes": 25,
+    "Servings": 4,
+    "Difficulty": 1,
+    "PrepTimeMinutes": 10,
+    "CookTimeMinutes": 15,
+    "HeatLevel": "Medium",
+    "EstimatedCost": 24.0,
+    "Nutrition": {
+      "Calories": 210,
+      "ProteinGrams": 24,
+      "CarbsGrams": 12,
+      "FatGrams": 7
+    },
+    "DietTags": 4,
+    "PhotoPath": "tom-yum.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "Shrimp / Prawns",
+        "Quantity": 300,
+        "Unit": 0,
+        "PricePerUnit": 0.045,
+        "CaloriesPer100g": 85
+      },
+      {
+        "Name": "Lemongrass Stalks",
+        "Quantity": 2,
+        "Unit": 2,
+        "PricePerUnit": 0.8,
+        "CaloriesPer100g": 99
+      },
+      {
+        "Name": "Galangal / Ginger Slices",
+        "Quantity": 20,
+        "Unit": 0,
+        "PricePerUnit": 0.05,
+        "CaloriesPer100g": 70
+      },
+      {
+        "Name": "Kaffir Lime Leaves",
+        "Quantity": 4,
+        "Unit": 2,
+        "PricePerUnit": 0.3,
+        "CaloriesPer100g": 30
+      },
+      {
+        "Name": "Thai Bird's Eye Chilies",
+        "Quantity": 3,
+        "Unit": 2,
+        "PricePerUnit": 0.3,
+        "CaloriesPer100g": 40
+      },
+      {
+        "Name": "Mushrooms",
+        "Quantity": 150,
+        "Unit": 0,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 22
+      },
+      {
+        "Name": "Fish Sauce & Lime Juice",
+        "Quantity": 40,
+        "Unit": 1,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 40
+      }
+    ],
+    "Steps": [
+      "Bruise lemongrass stalks and tear kaffir lime leaves to release essential oils.",
+      "Boil shrimp broth with lemongrass, galangal slices, and hot chilies for 8 minutes.",
+      "Add mushrooms and raw prawns, cooking for just 2-3 minutes until prawns turn pink and juicy.",
+      "Turn off heat and stir in authentic fish sauce and freshly squeezed lime juice for the signature hot-sour balance."
+    ]
+  },
+  {
+    "Id": "r-51",
+    "DisplayName": "Thai Green Chicken Curry",
+    "Kind": "stovetop",
+    "Cuisine": "Thai",
+    "TotalTimeMinutes": 30,
+    "Servings": 4,
+    "Difficulty": 1,
+    "PrepTimeMinutes": 10,
+    "CookTimeMinutes": 20,
+    "HeatLevel": "Medium",
+    "EstimatedCost": 18.0,
+    "Nutrition": {
+      "Calories": 520,
+      "ProteinGrams": 34,
+      "CarbsGrams": 14,
+      "FatGrams": 36
+    },
+    "DietTags": 4,
+    "PhotoPath": "green-curry.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Chicken Breast",
+        "Quantity": 500,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 165
+      },
+      {
+        "Name": "Coconut Milk",
+        "Quantity": 400,
+        "Unit": 1,
+        "PricePerUnit": 0.008,
+        "CaloriesPer100g": 200
+      },
+      {
+        "Name": "Green Curry Paste",
+        "Quantity": 50,
+        "Unit": 0,
+        "PricePerUnit": 0.04,
+        "CaloriesPer100g": 110
+      },
+      {
+        "Name": "Thai Eggplants / Zucchini",
+        "Quantity": 200,
+        "Unit": 0,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 20
+      },
+      {
+        "Name": "Thai Basil Leaves",
+        "Quantity": 20,
+        "Unit": 0,
+        "PricePerUnit": 0.08,
+        "CaloriesPer100g": 25
+      }
+    ],
+    "Steps": [
+      "Simmer 3 tablespoons of coconut cream until oil separates, then fry green curry paste for 2 minutes until intensely fragrant.",
+      "Add sliced chicken breast and stir to coat with the green paste.",
+      "Pour in remaining coconut milk, add bite-sized Thai eggplants or zucchini, and simmer for 12 minutes.",
+      "Season with palm sugar and fish sauce.",
+      "Fold in fresh Thai sweet basil leaves and serve steaming hot with fragrant jasmine rice."
+    ]
+  },
+  {
+    "Id": "r-52",
+    "DisplayName": "Som Tum (Green Papaya Salad)",
+    "Kind": "nocook",
+    "Cuisine": "Thai",
+    "TotalTimeMinutes": 15,
+    "Servings": 2,
+    "Difficulty": 1,
+    "PrepTimeMinutes": 15,
+    "CookTimeMinutes": 0,
+    "RequiresChilling": false,
+    "EstimatedCost": 12.0,
+    "Nutrition": {
+      "Calories": 160,
+      "ProteinGrams": 6,
+      "CarbsGrams": 24,
+      "FatGrams": 6
+    },
+    "DietTags": 4,
+    "PhotoPath": "som-tum.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "Shredded Green Papaya",
+        "Quantity": 250,
+        "Unit": 0,
+        "PricePerUnit": 0.018,
+        "CaloriesPer100g": 40
+      },
+      {
+        "Name": "Cherry Tomatoes",
+        "Quantity": 6,
+        "Unit": 2,
+        "PricePerUnit": 0.15,
+        "CaloriesPer100g": 20
+      },
+      {
+        "Name": "Long Beans",
+        "Quantity": 50,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 35
+      },
+      {
+        "Name": "Garlic & Bird Chili",
+        "Quantity": 10,
+        "Unit": 0,
+        "PricePerUnit": 0.05,
+        "CaloriesPer100g": 90
+      },
+      {
+        "Name": "Roasted Peanuts",
+        "Quantity": 30,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 560
+      },
+      {
+        "Name": "Fish Sauce & Lime",
+        "Quantity": 30,
+        "Unit": 1,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 30
+      }
+    ],
+    "Steps": [
+      "Pound fresh garlic cloves and bird's eye chilies in a clay mortar.",
+      "Add snapped green beans, cherry tomatoes, and roasted peanuts, bruising gently with pestle.",
+      "Stir in fish sauce, fresh lime juice, and palm sugar until dissolved.",
+      "Add shredded green papaya and toss while lightly pounding so the papaya absorbs the spicy-sour dressing."
+    ]
+  },
+  {
+    "Id": "r-53",
+    "DisplayName": "Beef Massaman Curry",
+    "Kind": "stovetop",
+    "Cuisine": "Thai",
+    "TotalTimeMinutes": 80,
+    "Servings": 4,
+    "Difficulty": 2,
+    "PrepTimeMinutes": 20,
+    "CookTimeMinutes": 60,
+    "HeatLevel": "Low",
+    "EstimatedCost": 26.0,
+    "Nutrition": {
+      "Calories": 640,
+      "ProteinGrams": 38,
+      "CarbsGrams": 28,
+      "FatGrams": 42
+    },
+    "DietTags": 4,
+    "PhotoPath": "massaman-curry.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "Beef Shank or Chuck",
+        "Quantity": 600,
+        "Unit": 0,
+        "PricePerUnit": 0.025,
+        "CaloriesPer100g": 240
+      },
+      {
+        "Name": "Coconut Milk",
+        "Quantity": 400,
+        "Unit": 1,
+        "PricePerUnit": 0.008,
+        "CaloriesPer100g": 200
+      },
+      {
+        "Name": "Massaman Paste",
+        "Quantity": 50,
+        "Unit": 0,
+        "PricePerUnit": 0.04,
+        "CaloriesPer100g": 120
+      },
+      {
+        "Name": "Potatoes Cut in Chunks",
+        "Quantity": 300,
+        "Unit": 0,
+        "PricePerUnit": 0.003,
+        "CaloriesPer100g": 85
+      },
+      {
+        "Name": "Roasted Peanuts",
+        "Quantity": 40,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 560
+      }
+    ],
+    "Steps": [
+      "Sauté Massaman curry paste in rich coconut cream until fragrant and oil separates.",
+      "Add beef chunks and sear lightly to absorb spices.",
+      "Pour in remaining coconut milk and simmer gently covered for 45 minutes until beef begins to tenderize.",
+      "Add potato chunks, onions, and whole roasted peanuts; simmer 20 minutes until potatoes are soft and sauce is rich."
+    ]
+  },
+  {
+    "Id": "r-54",
+    "DisplayName": "Mango Sticky Rice (Khao Niew Mamuang)",
+    "Kind": "stovetop",
+    "Cuisine": "Thai",
+    "TotalTimeMinutes": 40,
+    "Servings": 4,
+    "Difficulty": 1,
+    "PrepTimeMinutes": 15,
+    "CookTimeMinutes": 25,
+    "HeatLevel": "Low",
+    "EstimatedCost": 12.0,
+    "Nutrition": {
+      "Calories": 380,
+      "ProteinGrams": 5,
+      "CarbsGrams": 68,
+      "FatGrams": 12
+    },
+    "DietTags": 7,
+    "PhotoPath": "mango-sticky-rice.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Glutinous Sticky Rice",
+        "Quantity": 250,
+        "Unit": 0,
+        "PricePerUnit": 0.01,
+        "CaloriesPer100g": 360
+      },
+      {
+        "Name": "Coconut Milk",
+        "Quantity": 300,
+        "Unit": 1,
+        "PricePerUnit": 0.008,
+        "CaloriesPer100g": 200
+      },
+      {
+        "Name": "Sugar",
+        "Quantity": 80,
+        "Unit": 0,
+        "PricePerUnit": 0.005,
+        "CaloriesPer100g": 400
+      },
+      {
+        "Name": "Sweet Ripe Mangoes",
+        "Quantity": 2,
+        "Unit": 2,
+        "PricePerUnit": 2.0,
+        "CaloriesPer100g": 65
+      },
+      {
+        "Name": "Toasted Sesame Seeds",
+        "Quantity": 10,
+        "Unit": 0,
+        "PricePerUnit": 0.04,
+        "CaloriesPer100g": 570
+      }
+    ],
+    "Steps": [
+      "Steam glutinous sticky rice until tender, translucent, and glossy.",
+      "Warm coconut milk with sugar and salt until completely dissolved.",
+      "Pour three-quarters of the warm coconut syrup over the hot rice, cover, and let rest 15 minutes to absorb.",
+      "Peel and slice sweet ripe mangoes.",
+      "Serve sweet coconut rice alongside mango slices, drizzled with remaining coconut sauce and toasted sesame seeds."
+    ]
+  },
+  {
+    "Id": "r-55",
+    "DisplayName": "Shoyu Ramen with Marinated Egg",
+    "Kind": "stovetop",
+    "Cuisine": "Japanese",
+    "TotalTimeMinutes": 50,
+    "Servings": 2,
+    "Difficulty": 2,
+    "PrepTimeMinutes": 20,
+    "CookTimeMinutes": 30,
+    "HeatLevel": "Medium",
+    "EstimatedCost": 19.0,
+    "Nutrition": {
+      "Calories": 620,
+      "ProteinGrams": 32,
+      "CarbsGrams": 76,
+      "FatGrams": 22
+    },
+    "DietTags": 0,
+    "PhotoPath": "shoyu-ramen.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Ramen Noodles",
+        "Quantity": 250,
+        "Unit": 0,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 340
+      },
+      {
+        "Name": "Rich Chicken / Pork Dashi Broth",
+        "Quantity": 800,
+        "Unit": 1,
+        "PricePerUnit": 0.008,
+        "CaloriesPer100g": 40
+      },
+      {
+        "Name": "Soy Sauce Tare & Mirin",
+        "Quantity": 60,
+        "Unit": 1,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 100
+      },
+      {
+        "Name": "Chashu Pork Slices",
+        "Quantity": 150,
+        "Unit": 0,
+        "PricePerUnit": 0.03,
+        "CaloriesPer100g": 260
+      },
+      {
+        "Name": "Soft Boiled Ajitsuke Eggs",
+        "Quantity": 2,
+        "Unit": 2,
+        "PricePerUnit": 0.6,
+        "CaloriesPer100g": 140
+      },
+      {
+        "Name": "Nori Seaweed & Green Onions",
+        "Quantity": 20,
+        "Unit": 0,
+        "PricePerUnit": 0.08,
+        "CaloriesPer100g": 40
+      }
+    ],
+    "Steps": [
+      "Heat chicken and dashi broth until steaming hot.",
+      "Pour shoyu soy sauce tare base into preheated ramen bowls.",
+      "Boil fresh ramen noodles for exactly 90 seconds, drain thoroughly, and drop into hot broth.",
+      "Arrange seared chashu pork slices, soft-boiled marinated egg halves, nori seaweed, and scallions on top.",
+      "Serve immediately piping hot."
+    ]
+  },
+  {
+    "Id": "r-56",
+    "DisplayName": "Chicken Teriyaki Rice Bowl",
+    "Kind": "stovetop",
+    "Cuisine": "Japanese",
+    "TotalTimeMinutes": 25,
+    "Servings": 2,
+    "Difficulty": 0,
+    "PrepTimeMinutes": 10,
+    "CookTimeMinutes": 15,
+    "HeatLevel": "Medium",
+    "EstimatedCost": 14.0,
+    "Nutrition": {
+      "Calories": 540,
+      "ProteinGrams": 38,
+      "CarbsGrams": 66,
+      "FatGrams": 14
+    },
+    "DietTags": 0,
+    "PhotoPath": "chicken-teriyaki.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "Chicken Thighs with Skin",
+        "Quantity": 400,
+        "Unit": 0,
+        "PricePerUnit": 0.018,
+        "CaloriesPer100g": 210
+      },
+      {
+        "Name": "Soy Sauce",
+        "Quantity": 40,
+        "Unit": 1,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 60
+      },
+      {
+        "Name": "Mirin & Sake",
+        "Quantity": 50,
+        "Unit": 1,
+        "PricePerUnit": 0.025,
+        "CaloriesPer100g": 120
+      },
+      {
+        "Name": "Sugar",
+        "Quantity": 20,
+        "Unit": 0,
+        "PricePerUnit": 0.005,
+        "CaloriesPer100g": 400
+      },
+      {
+        "Name": "Cooked Japanese Rice",
+        "Quantity": 350,
+        "Unit": 0,
+        "PricePerUnit": 0.005,
+        "CaloriesPer100g": 130
+      }
+    ],
+    "Steps": [
+      "Sear skin-on chicken thighs in a skillet skin-side down until golden brown and crackling crisp.",
+      "Flip chicken and cook through, then drain excess fat from the pan.",
+      "Pour in soy sauce, mirin, sake, and sugar mixture.",
+      "Simmer sauce until reduced into a thick, glossy glaze coating the chicken.",
+      "Slice chicken into strips and serve over warm steamed Japanese rice with pan sauce."
+    ]
+  },
+  {
+    "Id": "r-57",
+    "DisplayName": "Salmon Nigiri & Maki Rolls",
+    "Kind": "nocook",
+    "Cuisine": "Japanese",
+    "TotalTimeMinutes": 45,
+    "Servings": 2,
+    "Difficulty": 2,
+    "PrepTimeMinutes": 45,
+    "CookTimeMinutes": 0,
+    "RequiresChilling": true,
+    "EstimatedCost": 26.0,
+    "Nutrition": {
+      "Calories": 460,
+      "ProteinGrams": 26,
+      "CarbsGrams": 68,
+      "FatGrams": 10
+    },
+    "DietTags": 4,
+    "PhotoPath": "sushi.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Sashimi Grade Fresh Salmon",
+        "Quantity": 250,
+        "Unit": 0,
+        "PricePerUnit": 0.05,
+        "CaloriesPer100g": 208
+      },
+      {
+        "Name": "Seasoned Sushi Rice",
+        "Quantity": 300,
+        "Unit": 0,
+        "PricePerUnit": 0.008,
+        "CaloriesPer100g": 150
+      },
+      {
+        "Name": "Nori Sheets",
+        "Quantity": 3,
+        "Unit": 2,
+        "PricePerUnit": 0.4,
+        "CaloriesPer100g": 35
+      },
+      {
+        "Name": "Cucumber & Avocado Strips",
+        "Quantity": 100,
+        "Unit": 0,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 70
+      },
+      {
+        "Name": "Wasabi & Pickled Ginger",
+        "Quantity": 25,
+        "Unit": 0,
+        "PricePerUnit": 0.06,
+        "CaloriesPer100g": 50
+      }
+    ],
+    "Steps": [
+      "Season steamed short-grain rice with rice vinegar, sugar, and salt.",
+      "For nigiri: shape small oval rice balls with damp hands, smear with wasabi, and drape with fresh salmon slices.",
+      "For maki: lay nori on a bamboo mat, spread rice, add salmon strips and cucumber, and roll tightly.",
+      "Slice roll into 6-8 even pieces using a sharp, wet knife.",
+      "Serve with soy sauce, wasabi, and pickled ginger (gari)."
+    ]
+  },
+  {
+    "Id": "r-58",
+    "DisplayName": "Traditional Miso Soup with Tofu & Wakame",
+    "Kind": "stovetop",
+    "Cuisine": "Japanese",
+    "TotalTimeMinutes": 15,
+    "Servings": 4,
+    "Difficulty": 0,
+    "PrepTimeMinutes": 5,
+    "CookTimeMinutes": 10,
+    "HeatLevel": "Low",
+    "EstimatedCost": 8.0,
+    "Nutrition": {
+      "Calories": 85,
+      "ProteinGrams": 7,
+      "CarbsGrams": 6,
+      "FatGrams": 3
+    },
+    "DietTags": 5,
+    "PhotoPath": "miso-soup.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "Dashi Broth",
+        "Quantity": 800,
+        "Unit": 1,
+        "PricePerUnit": 0.005,
+        "CaloriesPer100g": 15
+      },
+      {
+        "Name": "White or Red Miso Paste",
+        "Quantity": 60,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 190
+      },
+      {
+        "Name": "Silken Tofu Cubes",
+        "Quantity": 200,
+        "Unit": 0,
+        "PricePerUnit": 0.012,
+        "CaloriesPer100g": 60
+      },
+      {
+        "Name": "Dried Wakame Seaweed",
+        "Quantity": 10,
+        "Unit": 0,
+        "PricePerUnit": 0.06,
+        "CaloriesPer100g": 45
+      },
+      {
+        "Name": "Scallions Sliced",
+        "Quantity": 20,
+        "Unit": 0,
+        "PricePerUnit": 0.03,
+        "CaloriesPer100g": 30
+      }
+    ],
+    "Steps": [
+      "Heat dashi broth in a saucepan until simmering.",
+      "Add silken tofu cubes and dried wakame seaweed; simmer 2 minutes to rehydrate seaweed.",
+      "Dissolve miso paste in a ladle of hot broth using chopsticks or a small whisk.",
+      "Stir dissolved miso into soup and remove from heat immediately (do not boil miso).",
+      "Ladle into small bowls and garnish with thinly sliced scallions."
+    ]
+  },
+  {
+    "Id": "r-59",
+    "DisplayName": "Beef Gyudon (Japanese Rice Bowl)",
+    "Kind": "stovetop",
+    "Cuisine": "Japanese",
+    "TotalTimeMinutes": 20,
+    "Servings": 2,
+    "Difficulty": 0,
+    "PrepTimeMinutes": 5,
+    "CookTimeMinutes": 15,
+    "HeatLevel": "Medium",
+    "EstimatedCost": 15.0,
+    "Nutrition": {
+      "Calories": 580,
+      "ProteinGrams": 34,
+      "CarbsGrams": 64,
+      "FatGrams": 20
+    },
+    "DietTags": 0,
+    "PhotoPath": "gyudon.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "Thinly Sliced Beef Ribeye",
+        "Quantity": 300,
+        "Unit": 0,
+        "PricePerUnit": 0.03,
+        "CaloriesPer100g": 250
+      },
+      {
+        "Name": "Onion Sliced",
+        "Quantity": 1,
+        "Unit": 2,
+        "PricePerUnit": 0.3,
+        "CaloriesPer100g": 40
+      },
+      {
+        "Name": "Dashi, Soy Sauce, Mirin & Sugar",
+        "Quantity": 150,
+        "Unit": 1,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 80
+      },
+      {
+        "Name": "Steamed White Rice",
+        "Quantity": 350,
+        "Unit": 0,
+        "PricePerUnit": 0.005,
+        "CaloriesPer100g": 130
+      },
+      {
+        "Name": "Onsen Egg (Optional)",
+        "Quantity": 2,
+        "Unit": 2,
+        "PricePerUnit": 0.5,
+        "CaloriesPer100g": 140
+      }
+    ],
+    "Steps": [
+      "Simmer sliced onions in dashi, soy sauce, mirin, and sugar for 5 minutes until soft and sweet.",
+      "Add paper-thin slices of beef ribeye and cook gently for 3-4 minutes, skimming any surface foam.",
+      "Ladle hot steamed rice into deep donburi bowls.",
+      "Spoon tender simmered beef, onions, and savory broth over rice; top with an egg and pickled red ginger."
+    ]
+  },
+  {
+    "Id": "r-60",
+    "DisplayName": "Crispy Pork Tonkatsu",
+    "Kind": "stovetop",
+    "Cuisine": "Japanese",
+    "TotalTimeMinutes": 30,
+    "Servings": 2,
+    "Difficulty": 1,
+    "PrepTimeMinutes": 15,
+    "CookTimeMinutes": 15,
+    "HeatLevel": "Medium",
+    "EstimatedCost": 13.0,
+    "Nutrition": {
+      "Calories": 620,
+      "ProteinGrams": 40,
+      "CarbsGrams": 38,
+      "FatGrams": 34
+    },
+    "DietTags": 0,
+    "PhotoPath": "tonkatsu.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Pork Loin Chops Thick",
+        "Quantity": 2,
+        "Unit": 2,
+        "PricePerUnit": 3.0,
+        "CaloriesPer100g": 210
+      },
+      {
+        "Name": "Panko Breadcrumbs",
+        "Quantity": 100,
+        "Unit": 0,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 360
+      },
+      {
+        "Name": "Egg & Flour for Breading",
+        "Quantity": 80,
+        "Unit": 0,
+        "PricePerUnit": 0.01,
+        "CaloriesPer100g": 250
+      },
+      {
+        "Name": "Shredded Cabbage",
+        "Quantity": 200,
+        "Unit": 0,
+        "PricePerUnit": 0.005,
+        "CaloriesPer100g": 25
+      },
+      {
+        "Name": "Tonkatsu Sauce",
+        "Quantity": 50,
+        "Unit": 1,
+        "PricePerUnit": 0.025,
+        "CaloriesPer100g": 120
+      }
+    ],
+    "Steps": [
+      "Lightly score the fat on pork chops to prevent curling and pound meat gently.",
+      "Dredge pork in flour, dip in beaten egg, and coat thoroughly with crunchy panko breadcrumbs.",
+      "Deep fry in oil at 170°C for 5-6 minutes until deep golden brown and crunchy.",
+      "Drain on a wire rack for 2 minutes, slice into thick strips, and serve with shredded cabbage and tangy tonkatsu sauce."
+    ]
+  },
+  {
+    "Id": "r-61",
+    "DisplayName": "Garlic & Sesame Sautéed Edamame",
+    "Kind": "stovetop",
+    "Cuisine": "Japanese",
+    "TotalTimeMinutes": 10,
+    "Servings": 2,
+    "Difficulty": 0,
+    "PrepTimeMinutes": 3,
+    "CookTimeMinutes": 7,
+    "HeatLevel": "Medium",
+    "EstimatedCost": 7.0,
+    "Nutrition": {
+      "Calories": 160,
+      "ProteinGrams": 12,
+      "CarbsGrams": 10,
+      "FatGrams": 8
+    },
+    "DietTags": 7,
+    "PhotoPath": "edamame.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "Edamame Pods in Shell",
+        "Quantity": 300,
+        "Unit": 0,
+        "PricePerUnit": 0.012,
+        "CaloriesPer100g": 120
+      },
+      {
+        "Name": "Sesame Oil",
+        "Quantity": 15,
+        "Unit": 1,
+        "PricePerUnit": 0.04,
+        "CaloriesPer100g": 880
+      },
+      {
+        "Name": "Garlic Minced",
+        "Quantity": 2,
+        "Unit": 2,
+        "PricePerUnit": 0.2,
+        "CaloriesPer100g": 140
+      },
+      {
+        "Name": "Flaky Sea Salt",
+        "Quantity": 5,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 0
+      }
+    ],
+    "Steps": [
+      "Boil whole edamame pods in salted water for 3-4 minutes, then drain thoroughly.",
+      "Heat toasted sesame oil in a skillet and sauté minced garlic for 30 seconds.",
+      "Toss in edamame pods and stir-fry over high heat for 2 minutes to coat in garlicky oil.",
+      "Sprinkle with flaky sea salt and serve hot as an appetizer."
+    ]
+  },
+  {
+    "Id": "r-62",
+    "DisplayName": "Crispy Pork & Cabbage Gyoza",
+    "Kind": "stovetop",
+    "Cuisine": "Japanese",
+    "TotalTimeMinutes": 35,
+    "Servings": 4,
+    "Difficulty": 1,
+    "PrepTimeMinutes": 25,
+    "CookTimeMinutes": 10,
+    "HeatLevel": "Medium",
+    "EstimatedCost": 12.0,
+    "Nutrition": {
+      "Calories": 380,
+      "ProteinGrams": 18,
+      "CarbsGrams": 42,
+      "FatGrams": 16
+    },
+    "DietTags": 0,
+    "PhotoPath": "gyoza.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Gyoza Wrappers",
+        "Quantity": 20,
+        "Unit": 2,
+        "PricePerUnit": 0.1,
+        "CaloriesPer100g": 260
+      },
+      {
+        "Name": "Minced Pork",
+        "Quantity": 250,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 240
+      },
+      {
+        "Name": "Cabbage & Green Onions",
+        "Quantity": 150,
+        "Unit": 0,
+        "PricePerUnit": 0.01,
+        "CaloriesPer100g": 30
+      },
+      {
+        "Name": "Soy Sauce & Sesame Oil",
+        "Quantity": 30,
+        "Unit": 1,
+        "PricePerUnit": 0.025,
+        "CaloriesPer100g": 300
+      }
+    ],
+    "Steps": [
+      "Mix minced pork with squeezed cabbage, green onions, soy sauce, ginger, and sesame oil.",
+      "Place a teaspoon of filling in the center of each wrapper, wet edges, and pleat into crescents.",
+      "Place dumplings in an oiled skillet over medium heat and sear bottoms for 2 minutes until golden and crisp.",
+      "Pour 60ml of water into the skillet, cover tightly with a lid, and steam for 4-5 minutes.",
+      "Remove lid to evaporate remaining water and serve with soy-vinegar dipping sauce."
+    ]
+  },
+  {
+    "Id": "r-63",
+    "DisplayName": "Classic American Cheeseburger",
+    "Kind": "stovetop",
+    "Cuisine": "American",
+    "TotalTimeMinutes": 20,
+    "Servings": 2,
+    "Difficulty": 0,
+    "PrepTimeMinutes": 10,
+    "CookTimeMinutes": 10,
+    "HeatLevel": "High",
+    "EstimatedCost": 15.0,
+    "Nutrition": {
+      "Calories": 690,
+      "ProteinGrams": 42,
+      "CarbsGrams": 44,
+      "FatGrams": 38
+    },
+    "DietTags": 0,
+    "PhotoPath": "cheeseburger.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Ground Beef Chuck 80/20",
+        "Quantity": 360,
+        "Unit": 0,
+        "PricePerUnit": 0.022,
+        "CaloriesPer100g": 250
+      },
+      {
+        "Name": "Brioche Burger Buns",
+        "Quantity": 2,
+        "Unit": 2,
+        "PricePerUnit": 0.6,
+        "CaloriesPer100g": 280
+      },
+      {
+        "Name": "Cheddar Cheese Slices",
+        "Quantity": 2,
+        "Unit": 2,
+        "PricePerUnit": 0.5,
+        "CaloriesPer100g": 400
+      },
+      {
+        "Name": "Pickles & Lettuce",
+        "Quantity": 50,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 20
+      },
+      {
+        "Name": "Burger Sauce",
+        "Quantity": 40,
+        "Unit": 1,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 350
+      }
+    ],
+    "Steps": [
+      "Form chilled ground chuck beef into wide patties slightly larger than the buns.",
+      "Season generously with salt and black pepper; sear on a smoking-hot cast-iron skillet for 3 minutes.",
+      "Flip patties, immediately top with sharp cheddar slices, and cover with a dome to melt cheese.",
+      "Toast buttered brioche buns on the griddle until golden.",
+      "Assemble burgers with sauce, crisp lettuce, cheesy beef patties, and sliced pickles."
+    ]
+  },
+  {
+    "Id": "r-64",
+    "DisplayName": "Baked New York Cheesecake",
+    "Kind": "baked",
+    "Cuisine": "American",
+    "TotalTimeMinutes": 80,
+    "Servings": 8,
+    "Difficulty": 1,
+    "PrepTimeMinutes": 20,
+    "CookTimeMinutes": 60,
+    "OvenTemperature": 160,
+    "EstimatedCost": 22.0,
+    "Nutrition": {
+      "Calories": 510,
+      "ProteinGrams": 9,
+      "CarbsGrams": 45,
+      "FatGrams": 34
+    },
+    "DietTags": 1,
+    "PhotoPath": "cheesecake.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Cream Cheese Philadelphia",
+        "Quantity": 600,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 340
+      },
+      {
+        "Name": "Graham or Digestive Biscuits",
+        "Quantity": 200,
+        "Unit": 0,
+        "PricePerUnit": 0.01,
+        "CaloriesPer100g": 450
+      },
+      {
+        "Name": "Melted Butter",
+        "Quantity": 80,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 720
+      },
+      {
+        "Name": "Sugar",
+        "Quantity": 150,
+        "Unit": 0,
+        "PricePerUnit": 0.005,
+        "CaloriesPer100g": 400
+      },
+      {
+        "Name": "Eggs",
+        "Quantity": 3,
+        "Unit": 2,
+        "PricePerUnit": 0.5,
+        "CaloriesPer100g": 140
+      },
+      {
+        "Name": "Sour Cream",
+        "Quantity": 150,
+        "Unit": 0,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 210
+      }
+    ],
+    "Steps": [
+      "Crush graham crackers finely, mix with melted butter, and press firmly into the base of a springform pan.",
+      "Beat cream cheese on low speed with sugar, sour cream, and vanilla until smooth and creamy.",
+      "Incorporate eggs one at a time, mixing gently to avoid beating in excess air.",
+      "Pour over crust and bake at 160°C for 55-60 minutes until edges are set but center has a slight wobble.",
+      "Cool in oven with door ajar, then refrigerate for at least 6 hours before slicing."
+    ]
+  },
+  {
+    "Id": "r-65",
+    "DisplayName": "Classic American Mac and Cheese",
+    "Kind": "baked",
+    "Cuisine": "American",
+    "TotalTimeMinutes": 35,
+    "Servings": 4,
+    "Difficulty": 0,
+    "PrepTimeMinutes": 15,
+    "CookTimeMinutes": 20,
+    "OvenTemperature": 190,
+    "EstimatedCost": 13.5,
+    "Nutrition": {
+      "Calories": 640,
+      "ProteinGrams": 26,
+      "CarbsGrams": 65,
+      "FatGrams": 32
+    },
+    "DietTags": 1,
+    "PhotoPath": "mac-and-cheese.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "Elbow Macaroni",
+        "Quantity": 350,
+        "Unit": 0,
+        "PricePerUnit": 0.01,
+        "CaloriesPer100g": 350
+      },
+      {
+        "Name": "Sharp Cheddar Grated",
+        "Quantity": 250,
+        "Unit": 0,
+        "PricePerUnit": 0.025,
+        "CaloriesPer100g": 400
+      },
+      {
+        "Name": "Milk",
+        "Quantity": 400,
+        "Unit": 1,
+        "PricePerUnit": 0.003,
+        "CaloriesPer100g": 60
+      },
+      {
+        "Name": "Butter & Flour",
+        "Quantity": 60,
+        "Unit": 0,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 450
+      },
+      {
+        "Name": "Panko for Topping",
+        "Quantity": 30,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 360
+      }
+    ],
+    "Steps": [
+      "Boil macaroni in salted water 2 minutes less than package instructions; drain.",
+      "Make a roux with butter and flour, then whisk in warm milk to create a smooth béchamel.",
+      "Remove from heat and stir in grated sharp cheddar cheese until melted into a velvety cheese sauce.",
+      "Toss macaroni with cheese sauce and transfer to a baking dish.",
+      "Top with panko breadcrumbs and bake at 190°C for 20 minutes until bubbly and golden on top."
+    ]
+  },
+  {
+    "Id": "r-66",
+    "DisplayName": "Slow-Baked BBQ Pulled Pork",
+    "Kind": "baked",
+    "Cuisine": "American",
+    "TotalTimeMinutes": 240,
+    "Servings": 8,
+    "Difficulty": 1,
+    "PrepTimeMinutes": 20,
+    "CookTimeMinutes": 220,
+    "OvenTemperature": 150,
+    "EstimatedCost": 28.0,
+    "Nutrition": {
+      "Calories": 580,
+      "ProteinGrams": 46,
+      "CarbsGrams": 24,
+      "FatGrams": 34
+    },
+    "DietTags": 4,
+    "PhotoPath": "pulled-pork.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Pork Shoulder Roast",
+        "Quantity": 1500,
+        "Unit": 0,
+        "PricePerUnit": 0.018,
+        "CaloriesPer100g": 220
+      },
+      {
+        "Name": "BBQ Dry Rub Spices",
+        "Quantity": 40,
+        "Unit": 0,
+        "PricePerUnit": 0.04,
+        "CaloriesPer100g": 250
+      },
+      {
+        "Name": "Apple Cider Vinegar",
+        "Quantity": 80,
+        "Unit": 1,
+        "PricePerUnit": 0.005,
+        "CaloriesPer100g": 20
+      },
+      {
+        "Name": "Smoky BBQ Sauce",
+        "Quantity": 250,
+        "Unit": 1,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 180
+      }
+    ],
+    "Steps": [
+      "Rub pork shoulder with brown sugar, smoked paprika, garlic powder, and cumin.",
+      "Place in a roasting pan with apple cider vinegar at the bottom and seal tightly with foil.",
+      "Slow-bake at 150°C for 3.5 to 4 hours until meat shreds effortlessly with a fork.",
+      "Shred the tender pork with two forks, discarding excess fat.",
+      "Toss shredded pork with smoky barbecue sauce and pile high on soft buns with coleslaw."
+    ]
+  },
+  {
+    "Id": "r-67",
+    "DisplayName": "Fluffy American Banana Pancakes",
+    "Kind": "stovetop",
+    "Cuisine": "American",
+    "TotalTimeMinutes": 20,
+    "Servings": 2,
+    "Difficulty": 0,
+    "PrepTimeMinutes": 8,
+    "CookTimeMinutes": 12,
+    "HeatLevel": "Medium",
+    "EstimatedCost": 6.5,
+    "Nutrition": {
+      "Calories": 350,
+      "ProteinGrams": 12,
+      "CarbsGrams": 55,
+      "FatGrams": 8
+    },
+    "DietTags": 1,
+    "PhotoPath": "banana-pancakes.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "Ripe Bananas",
+        "Quantity": 2,
+        "Unit": 2,
+        "PricePerUnit": 0.5,
+        "CaloriesPer100g": 90
+      },
+      {
+        "Name": "Eggs",
+        "Quantity": 2,
+        "Unit": 2,
+        "PricePerUnit": 0.5,
+        "CaloriesPer100g": 140
+      },
+      {
+        "Name": "Flour",
+        "Quantity": 120,
+        "Unit": 0,
+        "PricePerUnit": 0.005,
+        "CaloriesPer100g": 360
+      },
+      {
+        "Name": "Milk",
+        "Quantity": 100,
+        "Unit": 1,
+        "PricePerUnit": 0.003,
+        "CaloriesPer100g": 60
+      },
+      {
+        "Name": "Baking Powder",
+        "Quantity": 5,
+        "Unit": 0,
+        "PricePerUnit": 0.03,
+        "CaloriesPer100g": 50
+      },
+      {
+        "Name": "Maple Syrup",
+        "Quantity": 40,
+        "Unit": 1,
+        "PricePerUnit": 0.04,
+        "CaloriesPer100g": 260
+      }
+    ],
+    "Steps": [
+      "Mash ripe bananas in a mixing bowl until smooth.",
+      "Whisk in eggs and milk, then fold in flour and baking powder to create a thick batter.",
+      "Let batter rest for 5 minutes.",
+      "Pour small ladles onto a buttered skillet over medium heat; flip when bubbles burst and cook 2 minutes.",
+      "Stack pancakes high and serve warm with butter and pure maple syrup."
+    ]
+  },
+  {
+    "Id": "r-68",
+    "DisplayName": "New England Clam Chowder",
+    "Kind": "stovetop",
+    "Cuisine": "American",
+    "TotalTimeMinutes": 35,
+    "Servings": 4,
+    "Difficulty": 1,
+    "PrepTimeMinutes": 15,
+    "CookTimeMinutes": 20,
+    "HeatLevel": "Medium",
+    "EstimatedCost": 22.0,
+    "Nutrition": {
+      "Calories": 460,
+      "ProteinGrams": 22,
+      "CarbsGrams": 36,
+      "FatGrams": 26
+    },
+    "DietTags": 0,
+    "PhotoPath": "clam-chowder.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "Clams with Juice",
+        "Quantity": 400,
+        "Unit": 0,
+        "PricePerUnit": 0.03,
+        "CaloriesPer100g": 75
+      },
+      {
+        "Name": "Potatoes Diced",
+        "Quantity": 300,
+        "Unit": 0,
+        "PricePerUnit": 0.003,
+        "CaloriesPer100g": 85
+      },
+      {
+        "Name": "Smoked Bacon",
+        "Quantity": 100,
+        "Unit": 0,
+        "PricePerUnit": 0.03,
+        "CaloriesPer100g": 450
+      },
+      {
+        "Name": "Celery & Onion",
+        "Quantity": 150,
+        "Unit": 0,
+        "PricePerUnit": 0.01,
+        "CaloriesPer100g": 30
+      },
+      {
+        "Name": "Heavy Cream",
+        "Quantity": 200,
+        "Unit": 1,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 340
+      }
+    ],
+    "Steps": [
+      "Cook diced smoked bacon in a soup pot until crispy, then cook celery and onion in bacon fat.",
+      "Stir in flour, then pour in reserved clam juice and broth, whisking until smooth.",
+      "Add diced potatoes and simmer for 15 minutes until tender.",
+      "Stir in chopped clams and heavy cream, heating gently without boiling.",
+      "Ladle into bowls and serve with oyster crackers."
+    ]
+  },
+  {
+    "Id": "r-69",
+    "DisplayName": "Glazed Buffalo Chicken Wings",
+    "Kind": "baked",
+    "Cuisine": "American",
+    "TotalTimeMinutes": 45,
+    "Servings": 4,
+    "Difficulty": 0,
+    "PrepTimeMinutes": 10,
+    "CookTimeMinutes": 35,
+    "OvenTemperature": 210,
+    "EstimatedCost": 16.0,
+    "Nutrition": {
+      "Calories": 580,
+      "ProteinGrams": 40,
+      "CarbsGrams": 4,
+      "FatGrams": 44
+    },
+    "DietTags": 32,
+    "PhotoPath": "buffalo-wings.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Chicken Wings Split",
+        "Quantity": 1000,
+        "Unit": 0,
+        "PricePerUnit": 0.012,
+        "CaloriesPer100g": 220
+      },
+      {
+        "Name": "Baking Powder",
+        "Quantity": 10,
+        "Unit": 0,
+        "PricePerUnit": 0.03,
+        "CaloriesPer100g": 50
+      },
+      {
+        "Name": "Frank's Hot Sauce",
+        "Quantity": 100,
+        "Unit": 1,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 20
+      },
+      {
+        "Name": "Butter Melted",
+        "Quantity": 50,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 720
+      },
+      {
+        "Name": "Blue Cheese Dip",
+        "Quantity": 80,
+        "Unit": 0,
+        "PricePerUnit": 0.03,
+        "CaloriesPer100g": 380
+      }
+    ],
+    "Steps": [
+      "Pat chicken wings completely dry with paper towels and toss with baking powder and salt for crispy skin.",
+      "Bake on a wire rack at 210°C for 35 minutes until browned and crispy.",
+      "Whisk warm hot sauce with melted butter.",
+      "Toss hot wings in a large bowl with the Buffalo sauce until fully coated.",
+      "Serve with celery sticks and cool blue cheese dipping sauce."
+    ]
+  },
+  {
+    "Id": "r-70",
+    "DisplayName": "Classic Caesar Salad with Grilled Chicken",
+    "Kind": "nocook",
+    "Cuisine": "American",
+    "TotalTimeMinutes": 20,
+    "Servings": 2,
+    "Difficulty": 0,
+    "PrepTimeMinutes": 20,
+    "CookTimeMinutes": 0,
+    "RequiresChilling": false,
+    "EstimatedCost": 15.0,
+    "Nutrition": {
+      "Calories": 460,
+      "ProteinGrams": 36,
+      "CarbsGrams": 18,
+      "FatGrams": 28
+    },
+    "DietTags": 0,
+    "PhotoPath": "caesar-salad.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "Romaine Lettuce Hearts",
+        "Quantity": 300,
+        "Unit": 0,
+        "PricePerUnit": 0.01,
+        "CaloriesPer100g": 17
+      },
+      {
+        "Name": "Grilled Chicken Breast",
+        "Quantity": 250,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 165
+      },
+      {
+        "Name": "Garlic Croutons",
+        "Quantity": 60,
+        "Unit": 0,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 400
+      },
+      {
+        "Name": "Caesar Dressing with Anchovy",
+        "Quantity": 60,
+        "Unit": 1,
+        "PricePerUnit": 0.03,
+        "CaloriesPer100g": 450
+      },
+      {
+        "Name": "Shaved Parmesan",
+        "Quantity": 40,
+        "Unit": 0,
+        "PricePerUnit": 0.035,
+        "CaloriesPer100g": 430
+      }
+    ],
+    "Steps": [
+      "Tear crisp Romaine lettuce hearts into bite-sized pieces in a chilled bowl.",
+      "Pour creamy Caesar dressing made with Parmesan, egg, garlic, and anchovy.",
+      "Toss thoroughly so every leaf is coated in dressing.",
+      "Top with warm sliced grilled chicken breast.",
+      "Garnish with garlic croutons and shaved Parmesan ribbons."
+    ]
+  },
+  {
+    "Id": "r-71",
+    "DisplayName": "American Chocolate Chip Cookies",
+    "Kind": "baked",
+    "Cuisine": "American",
+    "TotalTimeMinutes": 25,
+    "Servings": 6,
+    "Difficulty": 0,
+    "PrepTimeMinutes": 15,
+    "CookTimeMinutes": 10,
+    "OvenTemperature": 180,
+    "EstimatedCost": 9.5,
+    "Nutrition": {
+      "Calories": 310,
+      "ProteinGrams": 4,
+      "CarbsGrams": 42,
+      "FatGrams": 15
+    },
+    "DietTags": 1,
+    "PhotoPath": "cookies.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Flour",
+        "Quantity": 220,
+        "Unit": 0,
+        "PricePerUnit": 0.005,
+        "CaloriesPer100g": 360
+      },
+      {
+        "Name": "Butter Softened",
+        "Quantity": 110,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 720
+      },
+      {
+        "Name": "Brown Sugar",
+        "Quantity": 100,
+        "Unit": 0,
+        "PricePerUnit": 0.008,
+        "CaloriesPer100g": 380
+      },
+      {
+        "Name": "Egg",
+        "Quantity": 1,
+        "Unit": 2,
+        "PricePerUnit": 0.5,
+        "CaloriesPer100g": 140
+      },
+      {
+        "Name": "Dark Chocolate Chips",
+        "Quantity": 150,
+        "Unit": 0,
+        "PricePerUnit": 0.025,
+        "CaloriesPer100g": 520
+      }
+    ],
+    "Steps": [
+      "Cream softened butter with brown sugar and white sugar until fluffy.",
+      "Beat in egg and vanilla, then fold in flour and baking soda.",
+      "Stir in dark chocolate chips.",
+      "Drop rounded scoops of dough onto parchment-lined baking sheets.",
+      "Bake at 180°C for 9-11 minutes until golden around edges but soft in center."
+    ]
+  },
+  {
+    "Id": "r-72",
+    "DisplayName": "Traditional Greek Moussaka",
+    "Kind": "baked",
+    "Cuisine": "Greek",
+    "TotalTimeMinutes": 75,
+    "Servings": 6,
+    "Difficulty": 2,
+    "PrepTimeMinutes": 35,
+    "CookTimeMinutes": 40,
+    "OvenTemperature": 190,
+    "EstimatedCost": 25.0,
+    "Nutrition": {
+      "Calories": 590,
+      "ProteinGrams": 32,
+      "CarbsGrams": 36,
+      "FatGrams": 35
+    },
+    "DietTags": 0,
+    "PhotoPath": "moussaka.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Eggplants Sliced",
+        "Quantity": 2,
+        "Unit": 2,
+        "PricePerUnit": 1.2,
+        "CaloriesPer100g": 25
+      },
+      {
+        "Name": "Minced Lamb or Beef",
+        "Quantity": 500,
+        "Unit": 0,
+        "PricePerUnit": 0.025,
+        "CaloriesPer100g": 250
+      },
+      {
+        "Name": "Potatoes Sliced",
+        "Quantity": 300,
+        "Unit": 0,
+        "PricePerUnit": 0.003,
+        "CaloriesPer100g": 85
+      },
+      {
+        "Name": "Tomato Sauce with Cinnamon",
+        "Quantity": 300,
+        "Unit": 1,
+        "PricePerUnit": 0.01,
+        "CaloriesPer100g": 40
+      },
+      {
+        "Name": "Thick Bechamel with Egg",
+        "Quantity": 400,
+        "Unit": 0,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 180
+      },
+      {
+        "Name": "Kefalotyri or Parmesan Cheese",
+        "Quantity": 80,
+        "Unit": 0,
+        "PricePerUnit": 0.035,
+        "CaloriesPer100g": 410
+      }
+    ],
+    "Steps": [
+      "Roast sliced potatoes and eggplants in olive oil until golden and tender.",
+      "Cook minced meat with onions, garlic, tomatoes, and a pinch of cinnamon.",
+      "Layer roasted potatoes on bottom of baking dish, then eggplant, meat sauce, and more eggplant.",
+      "Pour thick egg-enriched béchamel sauce over top.",
+      "Sprinkle with grated cheese and bake at 190°C for 40 minutes until golden brown."
+    ]
+  },
+  {
+    "Id": "r-73",
+    "DisplayName": "Chicken Souvlaki with Pita Bread",
+    "Kind": "stovetop",
+    "Cuisine": "Greek",
+    "TotalTimeMinutes": 30,
+    "Servings": 4,
+    "Difficulty": 0,
+    "PrepTimeMinutes": 15,
+    "CookTimeMinutes": 15,
+    "HeatLevel": "High",
+    "EstimatedCost": 16.0,
+    "Nutrition": {
+      "Calories": 480,
+      "ProteinGrams": 38,
+      "CarbsGrams": 42,
+      "FatGrams": 18
+    },
+    "DietTags": 0,
+    "PhotoPath": "souvlaki.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Chicken Breast Cubes",
+        "Quantity": 600,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 165
+      },
+      {
+        "Name": "Greek Pita Breads",
+        "Quantity": 4,
+        "Unit": 2,
+        "PricePerUnit": 0.5,
+        "CaloriesPer100g": 260
+      },
+      {
+        "Name": "Olive Oil, Lemon & Oregano",
+        "Quantity": 40,
+        "Unit": 1,
+        "PricePerUnit": 0.03,
+        "CaloriesPer100g": 800
+      },
+      {
+        "Name": "Tzatziki Sauce",
+        "Quantity": 150,
+        "Unit": 0,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 120
+      },
+      {
+        "Name": "Tomato & Red Onion Slices",
+        "Quantity": 150,
+        "Unit": 0,
+        "PricePerUnit": 0.01,
+        "CaloriesPer100g": 30
+      }
+    ],
+    "Steps": [
+      "Marinate chicken breast cubes in olive oil, lemon juice, garlic, and dried oregano.",
+      "Thread chicken onto skewers and grill over high heat for 10-12 minutes, turning frequently.",
+      "Warm Greek pita flatbreads on the grill.",
+      "Fill pitas with grilled chicken, cold tzatziki, sliced tomatoes, and red onions."
+    ]
+  },
+  {
+    "Id": "r-74",
+    "DisplayName": "Authentic Greek Tzatziki",
+    "Kind": "nocook",
+    "Cuisine": "Greek",
+    "TotalTimeMinutes": 15,
+    "Servings": 4,
+    "Difficulty": 0,
+    "PrepTimeMinutes": 15,
+    "CookTimeMinutes": 0,
+    "RequiresChilling": true,
+    "EstimatedCost": 7.5,
+    "Nutrition": {
+      "Calories": 130,
+      "ProteinGrams": 8,
+      "CarbsGrams": 6,
+      "FatGrams": 9
+    },
+    "DietTags": 5,
+    "PhotoPath": "tzatziki.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Authentic Greek Yogurt 10%",
+        "Quantity": 400,
+        "Unit": 0,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 130
+      },
+      {
+        "Name": "Cucumber Grated & Squeezed",
+        "Quantity": 1,
+        "Unit": 2,
+        "PricePerUnit": 0.6,
+        "CaloriesPer100g": 15
+      },
+      {
+        "Name": "Garlic Cloves Minced",
+        "Quantity": 2,
+        "Unit": 2,
+        "PricePerUnit": 0.2,
+        "CaloriesPer100g": 140
+      },
+      {
+        "Name": "Extra Virgin Olive Oil",
+        "Quantity": 25,
+        "Unit": 1,
+        "PricePerUnit": 0.03,
+        "CaloriesPer100g": 880
+      },
+      {
+        "Name": "Fresh Dill Chopped",
+        "Quantity": 15,
+        "Unit": 0,
+        "PricePerUnit": 0.05,
+        "CaloriesPer100g": 40
+      }
+    ],
+    "Steps": [
+      "Grate cucumber, salt lightly, and squeeze firmly in a towel to remove all moisture.",
+      "Stir drained cucumber into thick Greek yogurt with minced garlic and chopped fresh dill.",
+      "Whisk in extra virgin olive oil and a dash of white wine vinegar.",
+      "Refrigerate for at least 30 minutes before serving with warm pita bread."
+    ]
+  },
+  {
+    "Id": "r-75",
+    "DisplayName": "Traditional Greek Village Salad (Horiatiki)",
+    "Kind": "nocook",
+    "Cuisine": "Greek",
+    "TotalTimeMinutes": 12,
+    "Servings": 4,
+    "Difficulty": 0,
+    "PrepTimeMinutes": 12,
+    "CookTimeMinutes": 0,
+    "RequiresChilling": false,
+    "EstimatedCost": 12.0,
+    "Nutrition": {
+      "Calories": 280,
+      "ProteinGrams": 11,
+      "CarbsGrams": 14,
+      "FatGrams": 20
+    },
+    "DietTags": 5,
+    "PhotoPath": "greek-salad.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "Tomatoes",
+        "Quantity": 3,
+        "Unit": 2,
+        "PricePerUnit": 0.4,
+        "CaloriesPer100g": 20
+      },
+      {
+        "Name": "Cucumber",
+        "Quantity": 1,
+        "Unit": 2,
+        "PricePerUnit": 0.6,
+        "CaloriesPer100g": 15
+      },
+      {
+        "Name": "Feta Cheese Block",
+        "Quantity": 200,
+        "Unit": 0,
+        "PricePerUnit": 0.025,
+        "CaloriesPer100g": 260
+      },
+      {
+        "Name": "Kalamata Olives",
+        "Quantity": 80,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 115
+      },
+      {
+        "Name": "Red Onion & Green Pepper",
+        "Quantity": 100,
+        "Unit": 0,
+        "PricePerUnit": 0.01,
+        "CaloriesPer100g": 30
+      },
+      {
+        "Name": "Extra Virgin Olive Oil & Oregano",
+        "Quantity": 30,
+        "Unit": 1,
+        "PricePerUnit": 0.03,
+        "CaloriesPer100g": 880
+      }
+    ],
+    "Steps": [
+      "Cut ripe tomatoes and peeled cucumbers into chunky rustic wedges.",
+      "Add sliced bell peppers, red onion slivers, and Kalamata olives.",
+      "Place a whole block of Greek feta cheese on top of the salad.",
+      "Dust with dried oregano and pour generous extra virgin olive oil over top."
+    ]
+  },
+  {
+    "Id": "r-76",
+    "DisplayName": "Spanakopita (Spinach & Feta Pie)",
+    "Kind": "baked",
+    "Cuisine": "Greek",
+    "TotalTimeMinutes": 60,
+    "Servings": 6,
+    "Difficulty": 1,
+    "PrepTimeMinutes": 25,
+    "CookTimeMinutes": 35,
+    "OvenTemperature": 190,
+    "EstimatedCost": 15.0,
+    "Nutrition": {
+      "Calories": 360,
+      "ProteinGrams": 12,
+      "CarbsGrams": 30,
+      "FatGrams": 22
+    },
+    "DietTags": 1,
+    "PhotoPath": "spanakopita.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "Phyllo Pastry Sheets",
+        "Quantity": 10,
+        "Unit": 2,
+        "PricePerUnit": 0.25,
+        "CaloriesPer100g": 290
+      },
+      {
+        "Name": "Fresh Spinach Chopped",
+        "Quantity": 500,
+        "Unit": 0,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 23
+      },
+      {
+        "Name": "Feta Cheese Crumbled",
+        "Quantity": 250,
+        "Unit": 0,
+        "PricePerUnit": 0.025,
+        "CaloriesPer100g": 260
+      },
+      {
+        "Name": "Eggs",
+        "Quantity": 2,
+        "Unit": 2,
+        "PricePerUnit": 0.5,
+        "CaloriesPer100g": 140
+      },
+      {
+        "Name": "Green Onions and Dill",
+        "Quantity": 50,
+        "Unit": 0,
+        "PricePerUnit": 0.03,
+        "CaloriesPer100g": 30
+      },
+      {
+        "Name": "Melted Butter / Olive Oil",
+        "Quantity": 80,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 720
+      }
+    ],
+    "Steps": [
+      "Sauté spinach and green onions until liquid evaporates; cool completely.",
+      "Mix cooled spinach with crumbled feta cheese, beaten eggs, dill, and nutmeg.",
+      "Layer buttered phyllo sheets in a baking pan, spread spinach filling, and top with more buttered phyllo.",
+      "Score top layers into squares and bake at 190°C for 35 minutes until golden and flaky."
+    ]
+  },
+  {
+    "Id": "r-77",
+    "DisplayName": "Skillet Pork Gyros",
+    "Kind": "stovetop",
+    "Cuisine": "Greek",
+    "TotalTimeMinutes": 30,
+    "Servings": 4,
+    "Difficulty": 0,
+    "PrepTimeMinutes": 15,
+    "CookTimeMinutes": 15,
+    "HeatLevel": "High",
+    "EstimatedCost": 17.0,
+    "Nutrition": {
+      "Calories": 540,
+      "ProteinGrams": 35,
+      "CarbsGrams": 42,
+      "FatGrams": 24
+    },
+    "DietTags": 0,
+    "PhotoPath": "gyros.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Pork Shoulder Thin Strips",
+        "Quantity": 500,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 220
+      },
+      {
+        "Name": "Gyros Seasoning",
+        "Quantity": 20,
+        "Unit": 0,
+        "PricePerUnit": 0.05,
+        "CaloriesPer100g": 280
+      },
+      {
+        "Name": "Greek Pitas",
+        "Quantity": 4,
+        "Unit": 2,
+        "PricePerUnit": 0.5,
+        "CaloriesPer100g": 260
+      },
+      {
+        "Name": "Crispy Fries",
+        "Quantity": 200,
+        "Unit": 0,
+        "PricePerUnit": 0.008,
+        "CaloriesPer100g": 280
+      },
+      {
+        "Name": "Tzatziki",
+        "Quantity": 150,
+        "Unit": 0,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 120
+      }
+    ],
+    "Steps": [
+      "Marinate pork strips in olive oil, garlic, oregano, paprika, and lemon juice.",
+      "Sear meat over high heat in a cast-iron skillet until edges are crispy and charred.",
+      "Warm pita flatbreads on a dry skillet.",
+      "Roll up pork, crispy fries, cold tzatziki, sliced tomatoes, and onions inside the warm pita."
+    ]
+  },
+  {
+    "Id": "r-78",
+    "DisplayName": "Seafood Paella Valenciana",
+    "Kind": "stovetop",
+    "Cuisine": "Spanish",
+    "TotalTimeMinutes": 45,
+    "Servings": 4,
+    "Difficulty": 2,
+    "PrepTimeMinutes": 15,
+    "CookTimeMinutes": 30,
+    "HeatLevel": "Medium",
+    "EstimatedCost": 28.0,
+    "Nutrition": {
+      "Calories": 550,
+      "ProteinGrams": 34,
+      "CarbsGrams": 68,
+      "FatGrams": 16
+    },
+    "DietTags": 4,
+    "PhotoPath": "paella.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Bomba Rice",
+        "Quantity": 300,
+        "Unit": 0,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 350
+      },
+      {
+        "Name": "Mussels and Prawns",
+        "Quantity": 400,
+        "Unit": 0,
+        "PricePerUnit": 0.035,
+        "CaloriesPer100g": 85
+      },
+      {
+        "Name": "Fish / Seafood Broth",
+        "Quantity": 800,
+        "Unit": 1,
+        "PricePerUnit": 0.008,
+        "CaloriesPer100g": 25
+      },
+      {
+        "Name": "Saffron Threads",
+        "Quantity": 1,
+        "Unit": 2,
+        "PricePerUnit": 2.0,
+        "CaloriesPer100g": 310
+      },
+      {
+        "Name": "Tomato & Bell Pepper Sofrito",
+        "Quantity": 150,
+        "Unit": 0,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 45
+      }
+    ],
+    "Steps": [
+      "Heat paella pan with olive oil and sauté onions, garlic, peppers, and tomatoes to form sofrito.",
+      "Add Bomba rice and stir 2 minutes to coat grains in aromatic sofrito.",
+      "Pour in saffron-infused hot seafood broth and spread rice evenly.",
+      "Simmer for 20 minutes without stirring to create the caramelized bottom crust (socarrat).",
+      "Add shrimp and mussels in the last 8 minutes; rest under a clean towel before serving with lemon."
+    ]
+  },
+  {
+    "Id": "r-79",
+    "DisplayName": "Spanish Potato Omelette (Tortilla de Patatas)",
+    "Kind": "stovetop",
+    "Cuisine": "Spanish",
+    "TotalTimeMinutes": 35,
+    "Servings": 4,
+    "Difficulty": 1,
+    "PrepTimeMinutes": 15,
+    "CookTimeMinutes": 20,
+    "HeatLevel": "Medium",
+    "EstimatedCost": 7.5,
+    "Nutrition": {
+      "Calories": 340,
+      "ProteinGrams": 12,
+      "CarbsGrams": 28,
+      "FatGrams": 20
+    },
+    "DietTags": 5,
+    "PhotoPath": "tortilla-patatas.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Potatoes Thinly Sliced",
+        "Quantity": 500,
+        "Unit": 0,
+        "PricePerUnit": 0.003,
+        "CaloriesPer100g": 85
+      },
+      {
+        "Name": "Eggs",
+        "Quantity": 6,
+        "Unit": 2,
+        "PricePerUnit": 0.5,
+        "CaloriesPer100g": 140
+      },
+      {
+        "Name": "Onion Sliced",
+        "Quantity": 1,
+        "Unit": 2,
+        "PricePerUnit": 0.3,
+        "CaloriesPer100g": 40
+      },
+      {
+        "Name": "Olive Oil for Confit",
+        "Quantity": 150,
+        "Unit": 1,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 880
+      }
+    ],
+    "Steps": [
+      "Slowly confit thinly sliced potatoes and onions in olive oil over low heat until very soft.",
+      "Drain potatoes and onions, reserving the oil.",
+      "Beat eggs with salt, fold in warm potatoes, and let soak for 10 minutes.",
+      "Cook in a non-stick pan on medium heat for 4 minutes, shaking pan gently.",
+      "Flip using a flat plate and cook 2 minutes on the other side, keeping the center tender and moist."
+    ]
+  },
+  {
+    "Id": "r-80",
+    "DisplayName": "Chilled Andalusian Gazpacho",
+    "Kind": "nocook",
+    "Cuisine": "Spanish",
+    "TotalTimeMinutes": 15,
+    "Servings": 4,
+    "Difficulty": 0,
+    "PrepTimeMinutes": 15,
+    "CookTimeMinutes": 0,
+    "RequiresChilling": true,
+    "EstimatedCost": 9.0,
+    "Nutrition": {
+      "Calories": 160,
+      "ProteinGrams": 3,
+      "CarbsGrams": 14,
+      "FatGrams": 11
+    },
+    "DietTags": 7,
+    "PhotoPath": "gazpacho.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "Ripe Tomatoes",
+        "Quantity": 800,
+        "Unit": 0,
+        "PricePerUnit": 0.008,
+        "CaloriesPer100g": 20
+      },
+      {
+        "Name": "Cucumber",
+        "Quantity": 1,
+        "Unit": 2,
+        "PricePerUnit": 0.6,
+        "CaloriesPer100g": 15
+      },
+      {
+        "Name": "Green Bell Pepper",
+        "Quantity": 1,
+        "Unit": 2,
+        "PricePerUnit": 0.5,
+        "CaloriesPer100g": 20
+      },
+      {
+        "Name": "Garlic",
+        "Quantity": 1,
+        "Unit": 2,
+        "PricePerUnit": 0.2,
+        "CaloriesPer100g": 140
+      },
+      {
+        "Name": "Extra Virgin Olive Oil",
+        "Quantity": 50,
+        "Unit": 1,
+        "PricePerUnit": 0.03,
+        "CaloriesPer100g": 880
+      },
+      {
+        "Name": "Sherry Vinegar",
+        "Quantity": 20,
+        "Unit": 1,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 20
+      }
+    ],
+    "Steps": [
+      "Combine ripe tomatoes, peeled cucumber, green pepper, and garlic in a blender.",
+      "Blend at high speed until completely liquefied and smooth.",
+      "Slowly drizzle in extra virgin olive oil to emulsify the soup into a creamy texture.",
+      "Season with Sherry vinegar and sea salt; strain through a fine sieve.",
+      "Chill in refrigerator for 2 hours and serve ice cold."
+    ]
+  },
+  {
+    "Id": "r-81",
+    "DisplayName": "Spanish Garlic Shrimp (Gambas al Ajillo)",
+    "Kind": "stovetop",
+    "Cuisine": "Spanish",
+    "TotalTimeMinutes": 15,
+    "Servings": 2,
+    "Difficulty": 0,
+    "PrepTimeMinutes": 5,
+    "CookTimeMinutes": 10,
+    "HeatLevel": "High",
+    "EstimatedCost": 18.0,
+    "Nutrition": {
+      "Calories": 320,
+      "ProteinGrams": 26,
+      "CarbsGrams": 3,
+      "FatGrams": 22
+    },
+    "DietTags": 4,
+    "PhotoPath": "gambas-ajillo.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Raw Peeled Shrimp",
+        "Quantity": 300,
+        "Unit": 0,
+        "PricePerUnit": 0.045,
+        "CaloriesPer100g": 85
+      },
+      {
+        "Name": "Garlic Cloves Sliced",
+        "Quantity": 6,
+        "Unit": 2,
+        "PricePerUnit": 0.1,
+        "CaloriesPer100g": 140
+      },
+      {
+        "Name": "Dried Cayenne Pepper",
+        "Quantity": 2,
+        "Unit": 2,
+        "PricePerUnit": 0.3,
+        "CaloriesPer100g": 40
+      },
+      {
+        "Name": "Extra Virgin Olive Oil",
+        "Quantity": 60,
+        "Unit": 1,
+        "PricePerUnit": 0.03,
+        "CaloriesPer100g": 880
+      },
+      {
+        "Name": "Fresh Parsley & White Wine",
+        "Quantity": 25,
+        "Unit": 1,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 60
+      }
+    ],
+    "Steps": [
+      "Heat extra virgin olive oil in a skillet or clay dish.",
+      "Sauté sliced garlic and red cayenne pepper until garlic is fragrant and pale golden.",
+      "Add peeled raw shrimp and cook over high heat for 2-3 minutes until pink and plump.",
+      "Splash with dry white wine and sprinkle chopped fresh parsley.",
+      "Serve immediately sizzling hot with crusty bread."
+    ]
+  },
+  {
+    "Id": "r-82",
+    "DisplayName": "Crispy Patatas Bravas with Spicy Sauce",
+    "Kind": "stovetop",
+    "Cuisine": "Spanish",
+    "TotalTimeMinutes": 35,
+    "Servings": 4,
+    "Difficulty": 1,
+    "PrepTimeMinutes": 15,
+    "CookTimeMinutes": 20,
+    "HeatLevel": "Medium",
+    "EstimatedCost": 8.0,
+    "Nutrition": {
+      "Calories": 360,
+      "ProteinGrams": 5,
+      "CarbsGrams": 48,
+      "FatGrams": 18
+    },
+    "DietTags": 7,
+    "PhotoPath": "patatas-bravas.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "Potatoes Cut in Chunks",
+        "Quantity": 600,
+        "Unit": 0,
+        "PricePerUnit": 0.003,
+        "CaloriesPer100g": 85
+      },
+      {
+        "Name": "Olive Oil for Frying",
+        "Quantity": 200,
+        "Unit": 1,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 880
+      },
+      {
+        "Name": "Spicy Tomato Salsa Brava",
+        "Quantity": 120,
+        "Unit": 0,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 60
+      },
+      {
+        "Name": "Garlic Aioli",
+        "Quantity": 60,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 480
+      }
+    ],
+    "Steps": [
+      "Cut potatoes into 2-3 cm chunks.",
+      "Par-fry potatoes in olive oil at 140°C until tender inside, then drain.",
+      "Increase heat to 190°C and fry again for 3 minutes until deep golden and crispy.",
+      "Drain and toss with sea salt.",
+      "Serve hot smothered in spicy tomato salsa brava and creamy garlic aioli."
+    ]
+  },
+  {
+    "Id": "r-83",
+    "DisplayName": "Spanish Churros with Thick Hot Chocolate",
+    "Kind": "stovetop",
+    "Cuisine": "Spanish",
+    "TotalTimeMinutes": 30,
+    "Servings": 4,
+    "Difficulty": 1,
+    "PrepTimeMinutes": 15,
+    "CookTimeMinutes": 15,
+    "HeatLevel": "Medium",
+    "EstimatedCost": 8.5,
+    "Nutrition": {
+      "Calories": 420,
+      "ProteinGrams": 6,
+      "CarbsGrams": 58,
+      "FatGrams": 18
+    },
+    "DietTags": 1,
+    "PhotoPath": "churros-spanish.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "Flour",
+        "Quantity": 200,
+        "Unit": 0,
+        "PricePerUnit": 0.005,
+        "CaloriesPer100g": 360
+      },
+      {
+        "Name": "Water",
+        "Quantity": 250,
+        "Unit": 1,
+        "PricePerUnit": 0.001,
+        "CaloriesPer100g": 0
+      },
+      {
+        "Name": "Sugar and Cinnamon",
+        "Quantity": 60,
+        "Unit": 0,
+        "PricePerUnit": 0.01,
+        "CaloriesPer100g": 390
+      },
+      {
+        "Name": "Spanish Thick Hot Chocolate",
+        "Quantity": 200,
+        "Unit": 1,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 180
+      }
+    ],
+    "Steps": [
+      "Boil water with a pinch of salt and butter; stir in flour all at once until dough pulls away from pot.",
+      "Pipe fluted ribbons of dough into hot oil (180°C) and fry until crisp and golden.",
+      "Dust with cinnamon sugar.",
+      "Serve hot with thick Spanish dipping chocolate."
+    ]
+  },
+  {
+    "Id": "r-84",
+    "DisplayName": "Shakshuka with Feta Cheese",
+    "Kind": "stovetop",
+    "Cuisine": "Middle Eastern",
+    "TotalTimeMinutes": 25,
+    "Servings": 2,
+    "Difficulty": 0,
+    "PrepTimeMinutes": 10,
+    "CookTimeMinutes": 15,
+    "HeatLevel": "Medium",
+    "EstimatedCost": 10.5,
+    "Nutrition": {
+      "Calories": 360,
+      "ProteinGrams": 19,
+      "CarbsGrams": 22,
+      "FatGrams": 22
+    },
+    "DietTags": 5,
+    "PhotoPath": "shakshuka.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Whole Peeled Tomatoes",
+        "Quantity": 400,
+        "Unit": 0,
+        "PricePerUnit": 0.008,
+        "CaloriesPer100g": 25
+      },
+      {
+        "Name": "Bell Pepper Sliced",
+        "Quantity": 1,
+        "Unit": 2,
+        "PricePerUnit": 0.5,
+        "CaloriesPer100g": 25
+      },
+      {
+        "Name": "Eggs",
+        "Quantity": 4,
+        "Unit": 2,
+        "PricePerUnit": 0.5,
+        "CaloriesPer100g": 140
+      },
+      {
+        "Name": "Feta Cheese Crumbled",
+        "Quantity": 80,
+        "Unit": 0,
+        "PricePerUnit": 0.025,
+        "CaloriesPer100g": 260
+      },
+      {
+        "Name": "Cumin, Paprika & Garlic",
+        "Quantity": 15,
+        "Unit": 0,
+        "PricePerUnit": 0.04,
+        "CaloriesPer100g": 250
+      }
+    ],
+    "Steps": [
+      "Sauté sliced bell peppers and garlic in olive oil until softened.",
+      "Add crushed tomatoes, cumin, paprika, and simmer 10 minutes until sauce thickens.",
+      "Make 4 small wells in the sauce and crack an egg into each.",
+      "Scatter crumbled feta cheese and cover pan for 5-6 minutes until egg whites are set and yolks are runny.",
+      "Garnish with fresh parsley and serve directly from skillet with warm bread."
+    ]
+  },
+  {
+    "Id": "r-85",
+    "DisplayName": "Smooth Classic Hummus with Tahini",
+    "Kind": "nocook",
+    "Cuisine": "Middle Eastern",
+    "TotalTimeMinutes": 15,
+    "Servings": 4,
+    "Difficulty": 0,
+    "PrepTimeMinutes": 15,
+    "CookTimeMinutes": 0,
+    "RequiresChilling": false,
+    "EstimatedCost": 8.0,
+    "Nutrition": {
+      "Calories": 290,
+      "ProteinGrams": 11,
+      "CarbsGrams": 28,
+      "FatGrams": 16
+    },
+    "DietTags": 7,
+    "PhotoPath": "hummus.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Cooked Chickpeas Peeled",
+        "Quantity": 400,
+        "Unit": 0,
+        "PricePerUnit": 0.006,
+        "CaloriesPer100g": 160
+      },
+      {
+        "Name": "Tahini Paste",
+        "Quantity": 100,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 590
+      },
+      {
+        "Name": "Fresh Lemon Juice",
+        "Quantity": 40,
+        "Unit": 1,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 25
+      },
+      {
+        "Name": "Garlic Clove",
+        "Quantity": 1,
+        "Unit": 2,
+        "PricePerUnit": 0.2,
+        "CaloriesPer100g": 140
+      },
+      {
+        "Name": "Ice Cubes",
+        "Quantity": 3,
+        "Unit": 2,
+        "PricePerUnit": 0.01,
+        "CaloriesPer100g": 0
+      },
+      {
+        "Name": "Olive Oil & Paprika",
+        "Quantity": 20,
+        "Unit": 1,
+        "PricePerUnit": 0.03,
+        "CaloriesPer100g": 800
+      }
+    ],
+    "Steps": [
+      "Blend tahini paste with fresh lemon juice and minced garlic in a food processor until light and fluffy.",
+      "Add cooked chickpeas and salt; purée on high speed.",
+      "Add 2-3 ice cubes while blending to create an ultra-smooth, creamy texture.",
+      "Swirl onto a plate using the back of a spoon.",
+      "Drizzle with olive oil and dust with paprika and whole chickpeas."
+    ]
+  },
+  {
+    "Id": "r-86",
+    "DisplayName": "Crispy Fresh Herb Falafel",
+    "Kind": "stovetop",
+    "Cuisine": "Middle Eastern",
+    "TotalTimeMinutes": 40,
+    "Servings": 4,
+    "Difficulty": 1,
+    "PrepTimeMinutes": 25,
+    "CookTimeMinutes": 15,
+    "HeatLevel": "Medium",
+    "EstimatedCost": 8.5,
+    "Nutrition": {
+      "Calories": 360,
+      "ProteinGrams": 14,
+      "CarbsGrams": 44,
+      "FatGrams": 16
+    },
+    "DietTags": 7,
+    "PhotoPath": "falafel.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Dry Chickpeas Soaked Overnight",
+        "Quantity": 350,
+        "Unit": 0,
+        "PricePerUnit": 0.005,
+        "CaloriesPer100g": 360
+      },
+      {
+        "Name": "Fresh Parsley & Cilantro",
+        "Quantity": 80,
+        "Unit": 0,
+        "PricePerUnit": 0.04,
+        "CaloriesPer100g": 30
+      },
+      {
+        "Name": "Onion & Garlic",
+        "Quantity": 120,
+        "Unit": 0,
+        "PricePerUnit": 0.01,
+        "CaloriesPer100g": 45
+      },
+      {
+        "Name": "Cumin & Coriander Powder",
+        "Quantity": 15,
+        "Unit": 0,
+        "PricePerUnit": 0.04,
+        "CaloriesPer100g": 320
+      },
+      {
+        "Name": "Sesame Seeds",
+        "Quantity": 20,
+        "Unit": 0,
+        "PricePerUnit": 0.03,
+        "CaloriesPer100g": 570
+      }
+    ],
+    "Steps": [
+      "Grind soaked raw chickpeas (never cooked) with parsley, cilantro, onion, and spices in a food processor until grainy.",
+      "Chill mixture for 30 minutes, then shape into small patties.",
+      "Press lightly into sesame seeds.",
+      "Deep-fry in oil at 180°C for 4-5 minutes until dark golden brown outside and bright green inside."
+    ]
+  },
+  {
+    "Id": "r-87",
+    "DisplayName": "Parsley and Pomegranate Tabbouleh",
+    "Kind": "nocook",
+    "Cuisine": "Middle Eastern",
+    "TotalTimeMinutes": 20,
+    "Servings": 4,
+    "Difficulty": 0,
+    "PrepTimeMinutes": 20,
+    "CookTimeMinutes": 0,
+    "RequiresChilling": false,
+    "EstimatedCost": 11.0,
+    "Nutrition": {
+      "Calories": 190,
+      "ProteinGrams": 4,
+      "CarbsGrams": 22,
+      "FatGrams": 10
+    },
+    "DietTags": 3,
+    "PhotoPath": "tabbouleh.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "Fresh Flat Parsley Leaves",
+        "Quantity": 200,
+        "Unit": 0,
+        "PricePerUnit": 0.03,
+        "CaloriesPer100g": 35
+      },
+      {
+        "Name": "Fine Bulgur",
+        "Quantity": 50,
+        "Unit": 0,
+        "PricePerUnit": 0.008,
+        "CaloriesPer100g": 340
+      },
+      {
+        "Name": "Firm Tomatoes Diced",
+        "Quantity": 2,
+        "Unit": 2,
+        "PricePerUnit": 0.4,
+        "CaloriesPer100g": 20
+      },
+      {
+        "Name": "Fresh Mint",
+        "Quantity": 25,
+        "Unit": 0,
+        "PricePerUnit": 0.05,
+        "CaloriesPer100g": 40
+      },
+      {
+        "Name": "Extra Virgin Olive Oil & Lemon",
+        "Quantity": 40,
+        "Unit": 1,
+        "PricePerUnit": 0.03,
+        "CaloriesPer100g": 750
+      },
+      {
+        "Name": "Pomegranate Arils",
+        "Quantity": 50,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 80
+      }
+    ],
+    "Steps": [
+      "Soak fine bulgur wheat in warm water for 10 minutes until soft.",
+      "Wash and dry parsley leaves thoroughly, then chop very finely with a sharp knife.",
+      "Finely dice tomatoes and mince fresh mint.",
+      "Toss parsley, mint, tomatoes, and bulgur together in a bowl.",
+      "Dress with lemon juice, extra virgin olive oil, and scatter sweet ruby pomegranate seeds."
+    ]
+  },
+  {
+    "Id": "r-88",
+    "DisplayName": "Smoky Roasted Eggplant Baba Ganoush",
+    "Kind": "nocook",
+    "Cuisine": "Middle Eastern",
+    "TotalTimeMinutes": 20,
+    "Servings": 4,
+    "Difficulty": 0,
+    "PrepTimeMinutes": 20,
+    "CookTimeMinutes": 0,
+    "RequiresChilling": true,
+    "EstimatedCost": 10.0,
+    "Nutrition": {
+      "Calories": 180,
+      "ProteinGrams": 4,
+      "CarbsGrams": 14,
+      "FatGrams": 13
+    },
+    "DietTags": 7,
+    "PhotoPath": "baba-ganoush.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "Roasted Eggplants Drained",
+        "Quantity": 500,
+        "Unit": 0,
+        "PricePerUnit": 0.012,
+        "CaloriesPer100g": 35
+      },
+      {
+        "Name": "Tahini Paste",
+        "Quantity": 60,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 590
+      },
+      {
+        "Name": "Lemon Juice",
+        "Quantity": 30,
+        "Unit": 1,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 25
+      },
+      {
+        "Name": "Garlic Minced",
+        "Quantity": 1,
+        "Unit": 2,
+        "PricePerUnit": 0.2,
+        "CaloriesPer100g": 140
+      },
+      {
+        "Name": "Pomegranate Molasses",
+        "Quantity": 15,
+        "Unit": 1,
+        "PricePerUnit": 0.04,
+        "CaloriesPer100g": 200
+      }
+    ],
+    "Steps": [
+      "Finely chop roasted, drained eggplant pulp.",
+      "Stir with tahini, minced garlic, lemon juice, and salt.",
+      "Mix gently with a fork, preserving the rustic texture.",
+      "Spread onto a shallow bowl, drizzle with olive oil and tart pomegranate molasses."
+    ]
+  },
+  {
+    "Id": "r-89",
+    "DisplayName": "Chicken Shawarma Platter",
+    "Kind": "stovetop",
+    "Cuisine": "Middle Eastern",
+    "TotalTimeMinutes": 35,
+    "Servings": 4,
+    "Difficulty": 1,
+    "PrepTimeMinutes": 20,
+    "CookTimeMinutes": 15,
+    "HeatLevel": "High",
+    "EstimatedCost": 18.0,
+    "Nutrition": {
+      "Calories": 580,
+      "ProteinGrams": 42,
+      "CarbsGrams": 48,
+      "FatGrams": 24
+    },
+    "DietTags": 0,
+    "PhotoPath": "shawarma.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Chicken Thighs Boneless",
+        "Quantity": 600,
+        "Unit": 0,
+        "PricePerUnit": 0.018,
+        "CaloriesPer100g": 190
+      },
+      {
+        "Name": "Shawarma Spice Blend",
+        "Quantity": 20,
+        "Unit": 0,
+        "PricePerUnit": 0.04,
+        "CaloriesPer100g": 290
+      },
+      {
+        "Name": "Garlic Toum Sauce",
+        "Quantity": 100,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 520
+      },
+      {
+        "Name": "Pickled Cucumbers",
+        "Quantity": 100,
+        "Unit": 0,
+        "PricePerUnit": 0.01,
+        "CaloriesPer100g": 15
+      },
+      {
+        "Name": "Arabic Pita Breads",
+        "Quantity": 4,
+        "Unit": 2,
+        "PricePerUnit": 0.4,
+        "CaloriesPer100g": 260
+      }
+    ],
+    "Steps": [
+      "Marinate chicken thighs in shawarma spice blend, lemon juice, and olive oil.",
+      "Sear chicken on a screaming-hot skillet until charred and cooked through.",
+      "Warm flatbreads on a griddle.",
+      "Assemble platters with spiced chicken, garlic toum sauce, pickled cucumbers, and flatbread."
+    ]
+  },
+  {
+    "Id": "r-90",
+    "DisplayName": "Honey Pistachio Baklava",
+    "Kind": "baked",
+    "Cuisine": "Middle Eastern",
+    "TotalTimeMinutes": 70,
+    "Servings": 12,
+    "Difficulty": 2,
+    "PrepTimeMinutes": 30,
+    "CookTimeMinutes": 40,
+    "OvenTemperature": 170,
+    "EstimatedCost": 26.0,
+    "Nutrition": {
+      "Calories": 440,
+      "ProteinGrams": 7,
+      "CarbsGrams": 52,
+      "FatGrams": 24
+    },
+    "DietTags": 1,
+    "PhotoPath": "baklava.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Phyllo Sheets",
+        "Quantity": 20,
+        "Unit": 2,
+        "PricePerUnit": 0.2,
+        "CaloriesPer100g": 290
+      },
+      {
+        "Name": "Pistachios Ground",
+        "Quantity": 350,
+        "Unit": 0,
+        "PricePerUnit": 0.04,
+        "CaloriesPer100g": 560
+      },
+      {
+        "Name": "Clarified Butter Ghee",
+        "Quantity": 200,
+        "Unit": 0,
+        "PricePerUnit": 0.025,
+        "CaloriesPer100g": 880
+      },
+      {
+        "Name": "Honey & Orange Blossom Syrup",
+        "Quantity": 250,
+        "Unit": 1,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 300
+      }
+    ],
+    "Steps": [
+      "Layer 10 buttered phyllo sheets in a baking pan.",
+      "Spread ground pistachios mixed with cinnamon evenly over the pastry.",
+      "Cover with 10 more buttered phyllo sheets and cut into diamond patterns with a sharp knife.",
+      "Bake at 170°C for 40 minutes, then immediately pour cooled honey orange-blossom syrup over hot baklava."
+    ]
+  },
+  {
+    "Id": "r-91",
+    "DisplayName": "Classic Shepherd's Pie",
+    "Kind": "baked",
+    "Cuisine": "British",
+    "TotalTimeMinutes": 60,
+    "Servings": 6,
+    "Difficulty": 1,
+    "PrepTimeMinutes": 25,
+    "CookTimeMinutes": 35,
+    "OvenTemperature": 200,
+    "EstimatedCost": 22.0,
+    "Nutrition": {
+      "Calories": 520,
+      "ProteinGrams": 32,
+      "CarbsGrams": 42,
+      "FatGrams": 25
+    },
+    "DietTags": 4,
+    "PhotoPath": "shepherds-pie.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "Minced Lamb",
+        "Quantity": 600,
+        "Unit": 0,
+        "PricePerUnit": 0.025,
+        "CaloriesPer100g": 260
+      },
+      {
+        "Name": "Potatoes for Mash",
+        "Quantity": 800,
+        "Unit": 0,
+        "PricePerUnit": 0.003,
+        "CaloriesPer100g": 85
+      },
+      {
+        "Name": "Peas & Carrots",
+        "Quantity": 200,
+        "Unit": 0,
+        "PricePerUnit": 0.008,
+        "CaloriesPer100g": 60
+      },
+      {
+        "Name": "Worcestershire Sauce & Broth",
+        "Quantity": 250,
+        "Unit": 1,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 40
+      },
+      {
+        "Name": "Butter & Milk for Mash",
+        "Quantity": 100,
+        "Unit": 0,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 350
+      }
+    ],
+    "Steps": [
+      "Brown minced lamb with onions, carrots, and peas.",
+      "Stir in tomato paste, Worcestershire sauce, and broth; simmer 15 minutes until rich and thick.",
+      "Boil potatoes and mash with butter and warm milk until creamy.",
+      "Transfer meat to a baking dish, top with mashed potatoes, and flute with a fork.",
+      "Bake at 200°C for 25-30 minutes until potato peaks are nicely browned."
+    ]
+  },
+  {
+    "Id": "r-92",
+    "DisplayName": "Crispy Beer-Battered Fish and Chips",
+    "Kind": "stovetop",
+    "Cuisine": "British",
+    "TotalTimeMinutes": 35,
+    "Servings": 2,
+    "Difficulty": 1,
+    "PrepTimeMinutes": 15,
+    "CookTimeMinutes": 20,
+    "HeatLevel": "Medium",
+    "EstimatedCost": 18.0,
+    "Nutrition": {
+      "Calories": 690,
+      "ProteinGrams": 36,
+      "CarbsGrams": 72,
+      "FatGrams": 30
+    },
+    "DietTags": 0,
+    "PhotoPath": "fish-and-chips.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Fresh Cod Fillets",
+        "Quantity": 400,
+        "Unit": 0,
+        "PricePerUnit": 0.025,
+        "CaloriesPer100g": 85
+      },
+      {
+        "Name": "Flour & Cornstarch",
+        "Quantity": 150,
+        "Unit": 0,
+        "PricePerUnit": 0.006,
+        "CaloriesPer100g": 360
+      },
+      {
+        "Name": "Cold Ale Beer",
+        "Quantity": 200,
+        "Unit": 1,
+        "PricePerUnit": 0.008,
+        "CaloriesPer100g": 45
+      },
+      {
+        "Name": "Thick Cut Chips Potatoes",
+        "Quantity": 500,
+        "Unit": 0,
+        "PricePerUnit": 0.003,
+        "CaloriesPer100g": 85
+      },
+      {
+        "Name": "Mushy Peas & Tartar Sauce",
+        "Quantity": 150,
+        "Unit": 0,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 110
+      }
+    ],
+    "Steps": [
+      "Double-fry chunky potato chips: first at 140°C until tender, then at 190°C until golden and crunchy.",
+      "Whisk flour with cold ale beer and baking powder to make a light batter.",
+      "Dredge fresh cod fillets in dry flour, dip into beer batter, and deep-fry at 180°C for 6-7 minutes.",
+      "Drain on a rack and serve hot with malt vinegar, tartar sauce, and warm mushy peas."
+    ]
+  },
+  {
+    "Id": "r-93",
+    "DisplayName": "Classic Beef Wellington",
+    "Kind": "baked",
+    "Cuisine": "British",
+    "TotalTimeMinutes": 75,
+    "Servings": 6,
+    "Difficulty": 2,
+    "PrepTimeMinutes": 40,
+    "CookTimeMinutes": 35,
+    "OvenTemperature": 200,
+    "EstimatedCost": 48.0,
+    "Nutrition": {
+      "Calories": 680,
+      "ProteinGrams": 48,
+      "CarbsGrams": 32,
+      "FatGrams": 38
+    },
+    "DietTags": 0,
+    "PhotoPath": "beef-wellington.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Beef Tenderloin Center Cut",
+        "Quantity": 800,
+        "Unit": 0,
+        "PricePerUnit": 0.045,
+        "CaloriesPer100g": 200
+      },
+      {
+        "Name": "Puff Pastry Sheet",
+        "Quantity": 1,
+        "Unit": 2,
+        "PricePerUnit": 2.5,
+        "CaloriesPer100g": 400
+      },
+      {
+        "Name": "Mushroom Duxelles Finely Chopped",
+        "Quantity": 350,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 35
+      },
+      {
+        "Name": "Prosciutto Crudo Slices",
+        "Quantity": 8,
+        "Unit": 2,
+        "PricePerUnit": 0.6,
+        "CaloriesPer100g": 260
+      },
+      {
+        "Name": "Dijon Mustard",
+        "Quantity": 20,
+        "Unit": 0,
+        "PricePerUnit": 0.03,
+        "CaloriesPer100g": 90
+      },
+      {
+        "Name": "Egg Yolk for Wash",
+        "Quantity": 2,
+        "Unit": 2,
+        "PricePerUnit": 0.5,
+        "CaloriesPer100g": 320
+      }
+    ],
+    "Steps": [
+      "Sear beef tenderloin on all sides for 1 minute, then brush with Dijon mustard while hot.",
+      "Cook finely chopped mushrooms in a dry pan until all liquid evaporates (duxelles).",
+      "Layer plastic wrap with prosciutto, spread mushroom duxelles, and roll tightly around beef; chill 20 minutes.",
+      "Wrap beef roll in puff pastry, brush with egg yolk wash, and score decoratively.",
+      "Bake at 200°C for 30-35 minutes until pastry is deep golden and beef is medium-rare."
+    ]
+  },
+  {
+    "Id": "r-94",
+    "DisplayName": "Full English Breakfast",
+    "Kind": "stovetop",
+    "Cuisine": "British",
+    "TotalTimeMinutes": 25,
+    "Servings": 2,
+    "Difficulty": 0,
+    "PrepTimeMinutes": 5,
+    "CookTimeMinutes": 20,
+    "HeatLevel": "Medium",
+    "EstimatedCost": 15.0,
+    "Nutrition": {
+      "Calories": 780,
+      "ProteinGrams": 42,
+      "CarbsGrams": 46,
+      "FatGrams": 48
+    },
+    "DietTags": 0,
+    "PhotoPath": "full-english.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Pork Sausages",
+        "Quantity": 4,
+        "Unit": 2,
+        "PricePerUnit": 0.8,
+        "CaloriesPer100g": 280
+      },
+      {
+        "Name": "Back Bacon Rashers",
+        "Quantity": 4,
+        "Unit": 2,
+        "PricePerUnit": 0.6,
+        "CaloriesPer100g": 250
+      },
+      {
+        "Name": "Eggs",
+        "Quantity": 2,
+        "Unit": 2,
+        "PricePerUnit": 0.5,
+        "CaloriesPer100g": 140
+      },
+      {
+        "Name": "Baked Beans in Tomato Sauce",
+        "Quantity": 200,
+        "Unit": 0,
+        "PricePerUnit": 0.006,
+        "CaloriesPer100g": 80
+      },
+      {
+        "Name": "Button Mushrooms & Grilled Tomatoes",
+        "Quantity": 150,
+        "Unit": 0,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 25
+      },
+      {
+        "Name": "Toast with Butter",
+        "Quantity": 2,
+        "Unit": 2,
+        "PricePerUnit": 0.3,
+        "CaloriesPer100g": 280
+      }
+    ],
+    "Steps": [
+      "Pan-fry pork sausages over medium heat until browned and cooked through (12-15 minutes).",
+      "Fry bacon rashers until edges are crispy.",
+      "Grill halved tomatoes and button mushrooms in the pan drippings.",
+      "Heat baked beans in tomato sauce in a small pot.",
+      "Fry fresh eggs sunny-side up and serve everything hot on a platter with buttered toast."
+    ]
+  },
+  {
+    "Id": "r-95",
+    "DisplayName": "Warm Apple Crumble",
+    "Kind": "baked",
+    "Cuisine": "British",
+    "TotalTimeMinutes": 45,
+    "Servings": 6,
+    "Difficulty": 0,
+    "PrepTimeMinutes": 15,
+    "CookTimeMinutes": 30,
+    "OvenTemperature": 180,
+    "EstimatedCost": 12.0,
+    "Nutrition": {
+      "Calories": 420,
+      "ProteinGrams": 6,
+      "CarbsGrams": 62,
+      "FatGrams": 16
+    },
+    "DietTags": 1,
+    "PhotoPath": "apple-crumble.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "Bramley Cooking Apples",
+        "Quantity": 4,
+        "Unit": 2,
+        "PricePerUnit": 0.6,
+        "CaloriesPer100g": 50
+      },
+      {
+        "Name": "Flour",
+        "Quantity": 200,
+        "Unit": 0,
+        "PricePerUnit": 0.005,
+        "CaloriesPer100g": 360
+      },
+      {
+        "Name": "Cold Butter Cubed",
+        "Quantity": 100,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 720
+      },
+      {
+        "Name": "Brown Sugar",
+        "Quantity": 100,
+        "Unit": 0,
+        "PricePerUnit": 0.008,
+        "CaloriesPer100g": 380
+      },
+      {
+        "Name": "Ground Cinnamon",
+        "Quantity": 5,
+        "Unit": 0,
+        "PricePerUnit": 0.04,
+        "CaloriesPer100g": 250
+      }
+    ],
+    "Steps": [
+      "Peel, core, and slice cooking apples into a baking dish with brown sugar and cinnamon.",
+      "Rub cold cubed butter into flour and sugar with fingertips until crumbly.",
+      "Scatter crumble mixture evenly over apples without packing down.",
+      "Bake at 180°C for 35 minutes until topping is crisp and fruit is bubbling; serve with custard."
+    ]
+  },
+  {
+    "Id": "r-96",
+    "DisplayName": "British Scones with Jam & Clotted Cream",
+    "Kind": "baked",
+    "Cuisine": "British",
+    "TotalTimeMinutes": 30,
+    "Servings": 6,
+    "Difficulty": 0,
+    "PrepTimeMinutes": 15,
+    "CookTimeMinutes": 15,
+    "OvenTemperature": 210,
+    "EstimatedCost": 11.0,
+    "Nutrition": {
+      "Calories": 340,
+      "ProteinGrams": 6,
+      "CarbsGrams": 46,
+      "FatGrams": 14
+    },
+    "DietTags": 1,
+    "PhotoPath": "scones.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Self Raising Flour",
+        "Quantity": 350,
+        "Unit": 0,
+        "PricePerUnit": 0.006,
+        "CaloriesPer100g": 350
+      },
+      {
+        "Name": "Cold Butter",
+        "Quantity": 85,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 720
+      },
+      {
+        "Name": "Milk & Lemon Juice",
+        "Quantity": 175,
+        "Unit": 1,
+        "PricePerUnit": 0.004,
+        "CaloriesPer100g": 60
+      },
+      {
+        "Name": "Strawberry Jam",
+        "Quantity": 120,
+        "Unit": 0,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 260
+      },
+      {
+        "Name": "Clotted Cream",
+        "Quantity": 150,
+        "Unit": 0,
+        "PricePerUnit": 0.025,
+        "CaloriesPer100g": 520
+      }
+    ],
+    "Steps": [
+      "Rub cold butter into self-rising flour with fingertips until crumbly.",
+      "Stir in warm milk quickly to form a soft dough without overworking.",
+      "Roll out to 3 cm thickness and cut rounds with a cutter.",
+      "Brush tops with milk and bake at 210°C for 12-14 minutes until tall and golden.",
+      "Split warm scones by hand and dollop with clotted cream and strawberry jam."
+    ]
+  },
+  {
+    "Id": "r-97",
+    "DisplayName": "Vietnamese Beef Pho (Pho Bo)",
+    "Kind": "stovetop",
+    "Cuisine": "Asian",
+    "TotalTimeMinutes": 90,
+    "Servings": 4,
+    "Difficulty": 2,
+    "PrepTimeMinutes": 20,
+    "CookTimeMinutes": 70,
+    "HeatLevel": "Medium",
+    "EstimatedCost": 22.0,
+    "Nutrition": {
+      "Calories": 450,
+      "ProteinGrams": 36,
+      "CarbsGrams": 55,
+      "FatGrams": 10
+    },
+    "DietTags": 4,
+    "PhotoPath": "pho-bo.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Beef Bones & Flank Broth",
+        "Quantity": 1200,
+        "Unit": 1,
+        "PricePerUnit": 0.006,
+        "CaloriesPer100g": 30
+      },
+      {
+        "Name": "Flat Rice Noodles",
+        "Quantity": 300,
+        "Unit": 0,
+        "PricePerUnit": 0.01,
+        "CaloriesPer100g": 350
+      },
+      {
+        "Name": "Raw Beef Sirloin Thinly Sliced",
+        "Quantity": 250,
+        "Unit": 0,
+        "PricePerUnit": 0.035,
+        "CaloriesPer100g": 180
+      },
+      {
+        "Name": "Star Anise & Cinnamon",
+        "Quantity": 10,
+        "Unit": 0,
+        "PricePerUnit": 0.05,
+        "CaloriesPer100g": 280
+      },
+      {
+        "Name": "Bean Sprouts & Thai Basil",
+        "Quantity": 100,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 30
+      }
+    ],
+    "Steps": [
+      "Char whole onions and fresh ginger over an open flame until blackened and aromatic.",
+      "Simmer beef bones and brisket with toasted star anise, cinnamon, and cloves for at least 1 hour.",
+      "Boil flat rice noodles and place into deep bowls.",
+      "Lay paper-thin slices of raw beef sirloin directly over the noodles.",
+      "Pour boiling beef broth over the meat to cook it instantly; garnish with bean sprouts, Thai basil, and lime."
+    ]
+  },
+  {
+    "Id": "r-98",
+    "DisplayName": "Vietnamese Pork Banh Mi",
+    "Kind": "nocook",
+    "Cuisine": "Asian",
+    "TotalTimeMinutes": 20,
+    "Servings": 2,
+    "Difficulty": 0,
+    "PrepTimeMinutes": 20,
+    "CookTimeMinutes": 0,
+    "RequiresChilling": false,
+    "EstimatedCost": 12.0,
+    "Nutrition": {
+      "Calories": 520,
+      "ProteinGrams": 28,
+      "CarbsGrams": 58,
+      "FatGrams": 18
+    },
+    "DietTags": 0,
+    "PhotoPath": "banh-mi.jpg",
+    "IsFavorite": false,
+    "Ingredients": [
+      {
+        "Name": "Crispy French Baguettes",
+        "Quantity": 2,
+        "Unit": 2,
+        "PricePerUnit": 0.6,
+        "CaloriesPer100g": 260
+      },
+      {
+        "Name": "Cooked Pork Belly / Cha Lua",
+        "Quantity": 200,
+        "Unit": 0,
+        "PricePerUnit": 0.025,
+        "CaloriesPer100g": 260
+      },
+      {
+        "Name": "Liver Pâté",
+        "Quantity": 60,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 320
+      },
+      {
+        "Name": "Pickled Daikon & Carrots (Do Chua)",
+        "Quantity": 100,
+        "Unit": 0,
+        "PricePerUnit": 0.015,
+        "CaloriesPer100g": 35
+      },
+      {
+        "Name": "Cucumber, Cilantro & Jalapeno",
+        "Quantity": 60,
+        "Unit": 0,
+        "PricePerUnit": 0.02,
+        "CaloriesPer100g": 25
+      }
+    ],
+    "Steps": [
+      "Toast French baguettes until crust is crackly and interior is warm and airy.",
+      "Slice baguettes open and spread liver pâté on one side and mayonnaise on the other.",
+      "Layer sliced cooked pork belly.",
+      "Stuff with crunchy pickled daikon and carrot matchsticks.",
+      "Finish with fresh cucumber spears, cilantro sprigs, and sliced jalapeño."
+    ]
+  },
+  {
+    "Id": "r-99",
+    "DisplayName": "Authentic Viennese Veal Schnitzel",
+    "Kind": "stovetop",
+    "Cuisine": "American",
+    "TotalTimeMinutes": 25,
+    "Servings": 2,
+    "Difficulty": 1,
+    "PrepTimeMinutes": 15,
+    "CookTimeMinutes": 10,
+    "HeatLevel": "Medium",
+    "EstimatedCost": 24.0,
+    "Nutrition": {
+      "Calories": 610,
+      "ProteinGrams": 44,
+      "CarbsGrams": 32,
+      "FatGrams": 32
+    },
+    "DietTags": 0,
+    "PhotoPath": "wiener-schnitzel.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Veal Cutlets (Escalopes)",
+        "Quantity": 2,
+        "Unit": 2,
+        "PricePerUnit": 6.0,
+        "CaloriesPer100g": 160
+      },
+      {
+        "Name": "Flour",
+        "Quantity": 60,
+        "Unit": 0,
+        "PricePerUnit": 0.005,
+        "CaloriesPer100g": 360
+      },
+      {
+        "Name": "Eggs Lightly Beaten",
+        "Quantity": 2,
+        "Unit": 2,
+        "PricePerUnit": 0.5,
+        "CaloriesPer100g": 140
+      },
+      {
+        "Name": "Fine Breadcrumbs",
+        "Quantity": 100,
+        "Unit": 0,
+        "PricePerUnit": 0.01,
+        "CaloriesPer100g": 360
+      },
+      {
+        "Name": "Clarified Butter for Frying",
+        "Quantity": 150,
+        "Unit": 0,
+        "PricePerUnit": 0.025,
+        "CaloriesPer100g": 880
+      },
+      {
+        "Name": "Lemon Wedges",
+        "Quantity": 2,
+        "Unit": 2,
+        "PricePerUnit": 0.4,
+        "CaloriesPer100g": 25
+      }
+    ],
+    "Steps": [
+      "Pound veal escalopes between plastic wrap until evenly 3-4 mm thin.",
+      "Season with salt and dredge in flour, beaten egg, and fine breadcrumbs without pressing.",
+      "Melt clarified butter in a wide skillet over medium heat.",
+      "Fry schnitzel while constantly swirling the pan so hot butter washes over top, puffing the crust.",
+      "Drain on paper towels and serve immediately with lemon wedges and warm potato salad."
+    ]
+  },
+  {
+    "Id": "r-100",
+    "DisplayName": "Traditional Hungarian Beef Goulash",
+    "Kind": "stovetop",
+    "Cuisine": "Romanian",
+    "TotalTimeMinutes": 110,
+    "Servings": 6,
+    "Difficulty": 1,
+    "PrepTimeMinutes": 20,
+    "CookTimeMinutes": 90,
+    "HeatLevel": "Low",
+    "EstimatedCost": 26.0,
+    "Nutrition": {
+      "Calories": 520,
+      "ProteinGrams": 42,
+      "CarbsGrams": 34,
+      "FatGrams": 24
+    },
+    "DietTags": 4,
+    "PhotoPath": "goulash.jpg",
+    "IsFavorite": true,
+    "Ingredients": [
+      {
+        "Name": "Beef Chuck Cut in Cubes",
+        "Quantity": 800,
+        "Unit": 0,
+        "PricePerUnit": 0.022,
+        "CaloriesPer100g": 240
+      },
+      {
+        "Name": "Onions Chopped",
+        "Quantity": 400,
+        "Unit": 0,
+        "PricePerUnit": 0.003,
+        "CaloriesPer100g": 40
+      },
+      {
+        "Name": "Sweet Hungarian Paprika",
+        "Quantity": 30,
+        "Unit": 0,
+        "PricePerUnit": 0.03,
+        "CaloriesPer100g": 280
+      },
+      {
+        "Name": "Potatoes Cut in Chunks",
+        "Quantity": 500,
+        "Unit": 0,
+        "PricePerUnit": 0.003,
+        "CaloriesPer100g": 85
+      },
+      {
+        "Name": "Carrots & Parsnips",
+        "Quantity": 200,
+        "Unit": 0,
+        "PricePerUnit": 0.005,
+        "CaloriesPer100g": 45
+      },
+      {
+        "Name": "Caraway Seeds & Garlic",
+        "Quantity": 10,
+        "Unit": 0,
+        "PricePerUnit": 0.04,
+        "CaloriesPer100g": 330
+      }
+    ],
+    "Steps": [
+      "Slowly sauté onions in lard or oil over low heat until golden and sweet.",
+      "Remove from heat and stir in sweet Hungarian paprika so it doesn't burn.",
+      "Add beef chuck cubes, crushed caraway seeds, minced garlic, and a splash of water; simmer covered on low for 60 minutes.",
+      "Add carrots, parsnip, and potato chunks, covering with water.",
+      "Simmer for another 25-30 minutes until beef is tender and soup is rich and hearty; serve with crusty bread."
+    ]
+  }
+]

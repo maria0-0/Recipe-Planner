@@ -1,4 +1,5 @@
 using System.Text.Json;
+using System.Text.Json.Serialization;
 using Capstone.Core.Models;
 using SharpQuest.Contracts;
 
@@ -33,7 +34,8 @@ public class RecipeMapper : IItemMapper
     public static readonly JsonSerializerOptions JsonOptions = new()
     {
         PropertyNameCaseInsensitive = true,
-        WriteIndented = true
+        WriteIndented = true,
+        Converters = { new JsonStringEnumConverter() }
     };
 
     public static RecipeDto ToDto(IItem item) => item switch

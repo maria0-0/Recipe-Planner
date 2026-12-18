@@ -1,9 +1,42 @@
 using Capstone.Core;
+using Capstone.Core.Checks;
 using Capstone.Core.Models;
 using Capstone.Core.Storage;
 using SharpQuest.Contracts;
 
 var savePath = Path.Combine(Directory.GetCurrentDirectory(), "saved-recipes.json");
+
+if (args.Contains("--check"))
+{
+    var results = CheckRunner.RunAll(typeof(RecipeChecks).Assembly, typeof(CheckAttribute));
+    foreach (var result in results)
+    {
+        Console.WriteLine($"{result.Outcome}: {result.Fixture}.{result.Check}{(result.Message is null ? "" : $" — {result.Message}")}");
+    }
+    if (results.Any(result => result.Outcome == CheckOutcome.Failed)) Environment.ExitCode = 1;
+    return;
+}
+
+if (args.Contains("--show"))
+{
+    var recipes = new RecipeStore();
+    recipes.Add(new StovetopRecipe("r-1", "Spaghetti Carbonara", cuisine: "Italian"));
+    recipes.Add(new BakedRecipe("r-2", "Apple Crumble", cuisine: "British"));
+    recipes.Add(new NoCookRecipe("r-3", "Greek Salad", cuisine: "Greek"));
+    var index = Array.IndexOf(args, "--show");
+    var id = index + 1 < args.Length ? args[index + 1] : "r-1";
+    var recipe = recipes.FindById(id);
+    if (recipe is null)
+    {
+        Console.Error.WriteLine($"Recipe '{id}' not found. Sample IDs: r-1, r-2, r-3.");
+        Environment.ExitCode = 1;
+        return;
+    }
+
+    foreach (var row in RecipeDetails.Describe(recipe))
+        Console.WriteLine($"{row.Label}: {row.Value}");
+    return;
+}
 
 if (args.Contains("--save"))
 {

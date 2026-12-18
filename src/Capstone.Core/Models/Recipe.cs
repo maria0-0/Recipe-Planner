@@ -2,17 +2,19 @@ using System.ComponentModel;
 
 namespace Capstone.Core.Models;
 
-/// <summary>
-/// A recipe representing an item in the meal planner.
-/// </summary>
+
 public abstract class Recipe : IRecipe, INotifyPropertyChanged
 {
     private bool _isFavorite;
 
     public string Id { get; }
+    [Show("Recipe")]
     public string DisplayName { get; }
+    [Show("Cuisine")]
     public string Cuisine { get; }
+    [Show("Time (minutes)")]
     public int TotalTimeMinutes { get; }
+    [Show("Servings")]
     public int Servings { get; }
     public IReadOnlyList<IngredientLine> Ingredients { get; }
     public IReadOnlyList<string> Steps { get; }

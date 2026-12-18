@@ -180,11 +180,12 @@ public sealed partial class CatalogueViewModel
             };
 
             _store.Add(created);
+            if (_store is not RecipeStore) OnItemAdded(created);
             Selected = created;
             NewRecipeName = "";
             NewRecipePhotoPath = "";
             StatusMessage = $"Added '{created.DisplayName}' & saved at {DateTime.Now:HH:mm:ss}";
-            _ = Storage.RecipeFile.SaveAsync(_store);
+            if (_store is not IItemDatabase) _ = Storage.RecipeFile.SaveAsync(_store);
         }, _ => !string.IsNullOrWhiteSpace(NewRecipeName));
     }
 

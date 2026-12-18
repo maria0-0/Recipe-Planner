@@ -247,6 +247,25 @@
                                                  FontSize="12"
                                                  ToolTip.Tip="Search by ingredient (e.g. Eggs, Pasta)" />
                                     </Grid>
+                                    <TextBlock Text="Category filter" Classes="labelMuted" />
+                                    <ComboBox ItemsSource="{ReflectionBinding Categories}"
+                                              SelectedItem="{ReflectionBinding SelectedCategoryFilter, Mode=TwoWay}"
+                                              HorizontalAlignment="Stretch"
+                                              FontSize="12" />
+                                    <Grid ColumnDefinitions="*,Auto,Auto" ColumnSpacing="8">
+                                        <TextBox Grid.Column="0"
+                                                 PlaceholderText="New category name"
+                                                 Text="{ReflectionBinding NewCategoryName, Mode=TwoWay}"
+                                                 FontSize="12" />
+                                        <Button Grid.Column="1" Classes="secondary" Content="Add"
+                                                Command="{ReflectionBinding AddCategoryCommand}" />
+                                        <Button Grid.Column="2" Classes="secondary" Content="Delete selected"
+                                                IsEnabled="{ReflectionBinding CategoriesAvailable}"
+                                                Command="{ReflectionBinding DeleteCategoryCommand}"
+                                                ToolTip.Tip="Select a category other than All categories to delete it" />
+                                    </Grid>
+                                    <TextBlock Text="Deleting a category preserves its recipes."
+                                               Classes="labelMuted" TextWrapping="Wrap" />
                                 </StackPanel>
                             </Border>
 
@@ -386,7 +405,23 @@
                                                             </StackPanel>
                                                         </Button>
                                                     </Grid>
+                                                    <StackPanel Spacing="4">
+                                                        <TextBlock Text="Select a recipe and category to assign" Classes="labelMuted" />
+                                                        <Grid ColumnDefinitions="*,Auto" ColumnSpacing="8">
+                                                            <ComboBox Grid.Column="0"
+                                                                      ItemsSource="{ReflectionBinding #RootWindow.DataContext.AssignmentCategories}"
+                                                                      SelectedItem="{ReflectionBinding #RootWindow.DataContext.SelectedAssignmentCategory, Mode=TwoWay}"
+                                                                      HorizontalAlignment="Stretch"
+                                                                      PlaceholderText="Select category" />
+                                                            <Button Grid.Column="1" Classes="secondary" Content="Assign category"
+                                                                    Command="{ReflectionBinding #RootWindow.DataContext.AssignCategoryCommand}" />
+                                                        </Grid>
+                                                    </StackPanel>
                                                     <WrapPanel Margin="0,2,0,0">
+                                                        <Border Background="#F3E8FF" CornerRadius="10" Padding="12,5" Margin="0,0,8,6"
+                                                                IsVisible="{Binding #RootWindow.((vm:CatalogueViewModel)DataContext).SelectedCategory, Converter={x:Static StringConverters.IsNotNullOrEmpty}}">
+                                                            <TextBlock Text="{Binding #RootWindow.((vm:CatalogueViewModel)DataContext).SelectedCategory, StringFormat='Category: {0}'}" FontSize="12" FontWeight="Bold" Foreground="#7C3AED" />
+                                                        </Border>
                                                         <Border Background="#EFF6FF" CornerRadius="10" Padding="12,5" Margin="0,0,8,6">
                                                             <TextBlock Text="{Binding Cuisine, StringFormat='Cuisine: {0}'}" FontSize="12" FontWeight="Bold" Foreground="#2563EB" />
                                                         </Border>

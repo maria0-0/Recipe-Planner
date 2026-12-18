@@ -5,6 +5,7 @@ using Avalonia;
 using Avalonia.Controls.ApplicationLifetimes;
 using Avalonia.Markup.Xaml;
 using Capstone.Core;
+using Capstone.Core.Data;
 using Capstone.Core.Models;
 using Capstone.Core.Storage;
 using Capstone.Core.ViewModels;
@@ -25,51 +26,14 @@ public partial class App : Application
         if (ApplicationLifetime is IClassicDesktopStyleApplicationLifetime desktop)
         {
             var wiring = new Lab09Wiring();
-            var store = wiring.CreateStore();
+            var databasePath = FindDatabasePath();
+            IItemStore store = databasePath is null ? wiring.CreateStore() : RecipeDatabase.Open(databasePath);
 
-            var recipesPath = RecipeFile.DefaultPath;
-            if (!File.Exists(recipesPath))
-            {
-                var candidate = Path.Combine(Directory.GetCurrentDirectory(), "src", "Capstone.Ui", "recipes.json");
-                if (File.Exists(candidate)) recipesPath = candidate;
-                else if (File.Exists("recipes.json")) recipesPath = "recipes.json";
-            }
-
-            if (File.Exists(recipesPath))
-            {
-                try
-                {
-                    var json = File.ReadAllText(recipesPath);
-                    var dtos = JsonSerializer.Deserialize<List<RecipeDto>>(json, RecipeMapper.JsonOptions);
-                    if (dtos != null)
-                    {
-                        foreach (var dto in dtos)
-                        {
-                            if (RecipeMapper.ToItem(dto) is { } item)
-                            {
-                                store.Add(item);
-                            }
-                        }
-                    }
-                }
-                catch
-                {
-                    SeedDefaultRecipes(store);
-                }
-            }
-
-            if (!store.All().Any())
-            {
-                SeedDefaultRecipes(store);
-                try
-                {
-                    var dtos = store.All().Select(RecipeMapper.ToDto).ToList();
-                    File.WriteAllText(RecipeFile.DefaultPath, JsonSerializer.Serialize(dtos, RecipeMapper.JsonOptions));
-                }
-                catch { }
-            }
+            if (databasePath is null) LoadJsonRecipes(store);
 
             var vm = (CatalogueViewModel)wiring.CreateViewModel(store);
+            if (databasePath is null)
+                vm.StatusMessage = "SQLite database not found; showing local JSON recipes without categories.";
 
             if (File.Exists(RecipeFile.DefaultWeeklyPlanPath))
             {
@@ -149,6 +113,65 @@ public partial class App : Application
         }
 
         base.OnFrameworkInitializationCompleted();
+    }
+
+    private static void LoadJsonRecipes(IItemStore store)
+    {
+        var recipesPath = RecipeFile.DefaultPath;
+        if (!File.Exists(recipesPath))
+        {
+            var candidate = Path.Combine(Directory.GetCurrentDirectory(), "src", "Capstone.Ui", "recipes.json");
+            if (File.Exists(candidate)) recipesPath = candidate;
+            else if (File.Exists("recipes.json")) recipesPath = "recipes.json";
+        }
+
+        if (File.Exists(recipesPath))
+        {
+            try
+            {
+                var json = File.ReadAllText(recipesPath);
+                var dtos = JsonSerializer.Deserialize<List<RecipeDto>>(json, RecipeMapper.JsonOptions);
+                if (dtos != null)
+                {
+                    foreach (var dto in dtos)
+                    {
+                        if (RecipeMapper.ToItem(dto) is { } item)
+                        {
+                            store.Add(item);
+                        }
+                    }
+                }
+            }
+            catch
+            {
+                SeedDefaultRecipes(store);
+            }
+        }
+
+        if (!store.All().Any())
+        {
+            SeedDefaultRecipes(store);
+            try
+            {
+                var dtos = store.All().Select(RecipeMapper.ToDto).ToList();
+                File.WriteAllText(RecipeFile.DefaultPath, JsonSerializer.Serialize(dtos, RecipeMapper.JsonOptions));
+            }
+            catch { }
+        }
+    }
+
+    private static string? FindDatabasePath()
+    {
+        foreach (var start in new[] { Directory.GetCurrentDirectory(), AppContext.BaseDirectory })
+        {
+            for (var directory = new DirectoryInfo(start); directory is not null; directory = directory.Parent)
+            {
+                var candidate = Path.Combine(directory.FullName, "src", "Capstone.Api", "data", "recipes.db");
+                if (File.Exists(candidate)) return candidate;
+            }
+        }
+
+        return null;
     }
 
     private static void SeedDefaultRecipes(IItemStore store)

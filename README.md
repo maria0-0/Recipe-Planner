@@ -44,6 +44,11 @@ You build a recipe book that plans: recipes with their ingredients, a week of me
 - **What they do:** Persist recipes and their kinds in SQLite, with a one-to-many category relationship; deleting a category leaves its recipes ungrouped.
 - **Where you'll see it working:** In the Lab 11 SQLite contract tests, which reopen the database file and inspect its migration history and foreign key.
 
+### Session 12 — Reflection
+- **Classes added/changed:** `Recipe`, `ShowAttribute`, `RecipeDetails`, `CheckAttribute`, `CheckRunner`, `RecipeChecks`, and `Lab12Wiring`.
+- **What they do:** Label recipe properties for reflection-based details and discover and run checks of the recipe model.
+- **Where you'll see it working:** Run `dotnet run --project src/Capstone.App -- --check` or `dotnet run --project src/Capstone.App -- --show`.
+
 ### Run the API with SQLite
 - `src/Capstone.Api/appsettings.json` configures `Capstone:Database` as `data/recipes.db`; relative paths are resolved from the API content root and migrations are applied when the API first uses the store.
 - Set `Capstone__ApiKey` in the environment before running the API; POST and DELETE require this key in the `X-Api-Key` header. On macOS/Linux: `Capstone__ApiKey=dev-key dotnet run --project src/Capstone.Api --launch-profile http`.

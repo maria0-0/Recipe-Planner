@@ -87,6 +87,19 @@ public sealed class RecipeDatabase : IItemDatabase
         return true;
     }
 
+    public void Update(IItem item)
+    {
+        ArgumentNullException.ThrowIfNull(item);
+        using var db = Connect();
+        var existing = db.Recipes.FirstOrDefault(row => row.Id == item.Id)
+                       ?? throw new ArgumentException($"No item with Id '{item.Id}' exists.", nameof(item));
+        var updated = ToRow(item);
+        updated.Position = existing.Position;
+        updated.CategoryPosition = existing.CategoryPosition;
+        db.Entry(existing).CurrentValues.SetValues(updated);
+        db.SaveChanges();
+    }
+
     public IItem? FindById(string id)
     {
         if (string.IsNullOrEmpty(id))

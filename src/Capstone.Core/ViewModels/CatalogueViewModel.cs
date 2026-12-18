@@ -2,6 +2,7 @@ using System.Collections.ObjectModel;
 using System.ComponentModel;
 using System.Runtime.CompilerServices;
 using System.Windows.Input;
+using Capstone.Core.Data;
 using Capstone.Core.Models;
 using SharpQuest.Contracts;
 
@@ -41,6 +42,7 @@ public sealed partial class CatalogueViewModel : ICatalogueViewModel
             if (p is IItem item)
             {
                 _store.Add(item);
+                if (_store is not RecipeStore) OnItemAdded(item);
             }
         });
 
@@ -53,7 +55,7 @@ public sealed partial class CatalogueViewModel : ICatalogueViewModel
                 _store.Remove(id);
                 OnItemRemoved(id);
                 StatusMessage = $"Deleted '{name}' at {DateTime.Now:HH:mm:ss}";
-                _ = Storage.RecipeFile.SaveAsync(_store);
+                if (_store is not IItemDatabase) _ = Storage.RecipeFile.SaveAsync(_store);
             }
         }, _ => _selected is not null);
 
@@ -67,13 +69,15 @@ public sealed partial class CatalogueViewModel : ICatalogueViewModel
                 _store.Remove(id);
                 OnItemRemoved(id);
                 StatusMessage = $"Deleted '{name}' at {DateTime.Now:HH:mm:ss}";
-                _ = Storage.RecipeFile.SaveAsync(_store);
+                if (_store is not IItemDatabase) _ = Storage.RecipeFile.SaveAsync(_store);
             }
         });
 
         ToggleFavoriteCommand = new RelayCommand(p =>
         {
             var target = p as Recipe ?? SelectedRecipe;
+            if (target is not null && SelectedRecipe is { } selected && target.Id == selected.Id)
+                target = selected;
             if (target != null)
             {
                 if (_store is RecipeStore rs)
@@ -83,7 +87,11 @@ public sealed partial class CatalogueViewModel : ICatalogueViewModel
                 else
                 {
                     target.IsFavorite = !target.IsFavorite;
+                    if (_store is RecipeDatabase database) database.Update(target);
                 }
+
+                if (_displayedRecipe is not null && _displayedRecipe.Id == target.Id)
+                    _displayedRecipe.IsFavorite = target.IsFavorite;
 
                 StatusMessage = target.IsFavorite
                     ? $"Added '{target.DisplayName}' to favorites"
@@ -95,14 +103,14 @@ public sealed partial class CatalogueViewModel : ICatalogueViewModel
                 {
                     Refill();
                 }
-                _ = Storage.RecipeFile.SaveAsync(_store);
+                if (_store is not IItemDatabase) _ = Storage.RecipeFile.SaveAsync(_store);
             }
         });
 
         SaveCommand = new RelayCommand(async _ =>
         {
             StatusMessage = "Saving changes to disk...";
-            await Storage.RecipeFile.SaveAsync(_store);
+            if (_store is not IItemDatabase) await Storage.RecipeFile.SaveAsync(_store);
             await Storage.RecipeFile.SaveMealPlanAsync(CurrentMealPlan);
             await Storage.RecipeFile.SaveFridgeAsync(FridgeItems);
             await Storage.RecipeFile.SaveCookingHistoryAsync(CookingHistory);
@@ -114,6 +122,7 @@ public sealed partial class CatalogueViewModel : ICatalogueViewModel
         InitializeMealPlan();
         InitializeCookingHistory();
         InitializeNavigationAndScaling();
+        InitializeCategories();
 
         UpdateAvailableCuisines();
         Refill();
@@ -165,6 +174,7 @@ public sealed partial class CatalogueViewModel : ICatalogueViewModel
             OnPropertyChanged();
             OnPropertyChanged(nameof(Details));
             OnPropertyChanged(nameof(SelectedRecipe));
+            OnPropertyChanged(nameof(SelectedCategory));
             OnPropertyChanged(nameof(ActiveServings));
             OnPropertyChanged(nameof(DisplayedRecipe));
             OnPropertyChanged(nameof(CurrentPageNumber));
@@ -174,10 +184,15 @@ public sealed partial class CatalogueViewModel : ICatalogueViewModel
             ((RelayCommand)MarkAsCookedCommand).RaiseCanExecuteChanged();
             ((RelayCommand)NextPageCommand).RaiseCanExecuteChanged();
             ((RelayCommand)PreviousPageCommand).RaiseCanExecuteChanged();
+            ((RelayCommand)AssignCategoryCommand).RaiseCanExecuteChanged();
         }
     }
 
     public Recipe? SelectedRecipe => _selected as Recipe;
+
+    public string? SelectedCategory => _selected is not null && _store is IItemDatabase database
+        ? database.GroupOf(_selected.Id)
+        : null;
 
     public string Details
     {
@@ -221,6 +236,12 @@ public sealed partial class CatalogueViewModel : ICatalogueViewModel
     private void OnItemAdded(IItem item)
     {
         UpdateAvailableCuisines();
+        if (SelectedCategoryFilter != AllCategories)
+        {
+            Refill();
+            UpdateFridgeMatches();
+            return;
+        }
         if (MatchesFilter(item))
         {
             _shown.Add(item);
@@ -250,16 +271,24 @@ public sealed partial class CatalogueViewModel : ICatalogueViewModel
 
     private void Refill()
     {
+        var selectedId = _store is IItemDatabase ? _selected?.Id : null;
+        var categoryIds = _store is IItemDatabase database && SelectedCategoryFilter != AllCategories
+            ? database.ItemsIn(SelectedCategoryFilter).Select(item => item.Id).ToHashSet()
+            : null;
         _shown.Clear();
         foreach (var item in _store.All())
         {
-            if (MatchesFilter(item))
+            if ((categoryIds is null || categoryIds.Contains(item.Id)) && MatchesFilter(item))
             {
                 _shown.Add(item);
             }
         }
 
-        if (_selected is not null && !_shown.Contains(_selected))
+        if (selectedId is not null)
+        {
+            Selected = _shown.FirstOrDefault(item => item.Id == selectedId);
+        }
+        else if (_selected is not null && !_shown.Contains(_selected))
         {
             Selected = null;
         }
